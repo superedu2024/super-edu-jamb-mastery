@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Super Edu JAMB Science Mastery — Biology &amp; Chemistry, 2027 Edition</title>
+<meta name="description" content="Free JAMB UTME Biology and Chemistry preparation: topic notes, practice questions with explanations, and realistic timed CBT examinations. Super Edu, 2027 edition.">
+<meta name="theme-color" content="#0B2342">
+<link rel="icon" href="assets/icons/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<a href="#main" class="visually-hidden">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#home">
+      <img src="assets/logo.png" alt="">
+      <span class="brand-text">
+        <span class="brand-name">SUPER EDU</span>
+        <span class="brand-sub">JAMB Science Mastery</span>
+      </span>
+    </a>
+    <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+      Menu
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><button data-view="home">Home</button></li>
+        <li><button data-view="subjects">Subjects</button></li>
+        <li><button data-view="syllabus" id="nav-syllabus">Syllabus &amp; Notes</button></li>
+        <li><button data-view="dashboard">My Progress</button></li>
+        <li><button data-view="help">Help</button></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+
+    <div id="loading" class="card" style="margin-top:30px">
+      <p style="margin:0">Loading the question bank…</p>
+    </div>
+
+    <div id="app" style="display:none">
+
+      <!-- ============================================================ HOME -->
+      <section class="view" id="view-home">
+        <div class="hero">
+          <span class="hero-badge">2027 Edition</span>
+          <h1>Learn. Practise. Test. Master.</h1>
+          <p>Free Biology and Chemistry preparation for the 2027 JAMB UTME. Study the topics,
+             practise with worked explanations, then sit a realistic timed CBT examination and
+             find out exactly where you stand.</p>
+          <div class="btn-row">
+            <button class="btn btn-gold" data-view="subjects">Start practising</button>
+            <button class="btn btn-ghost" data-view="subjects">Take a CBT examination</button>
+            <button class="btn btn-ghost" data-view="dashboard">View my progress</button>
+          </div>
+        </div>
+
+        <div id="home-resume"></div>
+
+        <h2>Choose your subject</h2>
+        <p style="color:var(--ink-soft)" id="home-counts"></p>
+        <div class="grid two">
+          <div class="subject-card biology">
+            <div class="subject-icon" aria-hidden="true">🧬</div>
+            <h3>Biology</h3>
+            <p>Cells, nutrition, transport, genetics, ecology and more, across the full UTME syllabus.</p>
+            <div class="meta" id="bio-count"></div>
+            <div class="btn-row" style="margin-top:14px">
+              <button class="btn btn-gold btn-sm" data-subject-practice="biology">Practise</button>
+              <button class="btn btn-ghost btn-sm" data-subject-exam="biology">CBT exam</button>
+              <button class="btn btn-ghost btn-sm" data-subject-syllabus="biology">Notes</button>
+            </div>
+          </div>
+          <div class="subject-card chemistry">
+            <div class="subject-icon" aria-hidden="true">⚗️</div>
+            <h3>Chemistry</h3>
+            <p>Atomic structure, the mole, acids and bases, electrolysis, organic chemistry and more.</p>
+            <div class="meta" id="chm-count"></div>
+            <div class="btn-row" style="margin-top:14px">
+              <button class="btn btn-gold btn-sm" data-subject-practice="chemistry">Practise</button>
+              <button class="btn btn-ghost btn-sm" data-subject-exam="chemistry">CBT exam</button>
+              <button class="btn btn-ghost btn-sm" data-subject-syllabus="chemistry">Notes</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:18px">
+          <h2>How to use this platform</h2>
+          <div class="grid two">
+            <div class="how-step"><div class="num">1</div><div>
+              <h4>Read the topic first</h4>
+              <p>Open <strong>Syllabus &amp; Notes</strong> and read the topic you are about to
+                 attempt. Answering questions on material you have not studied teaches very little.</p>
+            </div></div>
+            <div class="how-step"><div class="num">2</div><div>
+              <h4>Practise that one topic</h4>
+              <p>Use Practice mode on a single topic. You see the correct answer and the reason
+                 immediately, which is how the learning actually happens.</p>
+            </div></div>
+            <div class="how-step"><div class="num">3</div><div>
+              <h4>Sit a timed examination</h4>
+              <p>Once several topics are covered, sit a CBT paper over the whole syllabus. Keep to
+                 the clock. Pacing is a skill in itself.</p>
+            </div></div>
+            <div class="how-step"><div class="num">4</div><div>
+              <h4>Review every wrong answer</h4>
+              <p>The answer review is the most valuable page on this site. Work through it before
+                 sitting another paper.</p>
+            </div></div>
+            <div class="how-step"><div class="num">5</div><div>
+              <h4>Attack your weak topics</h4>
+              <p>Your progress page names the topics you score lowest in. Go back to the notes for
+                 those, then practise them alone.</p>
+            </div></div>
+            <div class="how-step"><div class="num">6</div><div>
+              <h4>Keep a steady streak</h4>
+              <p>Thirty focused minutes a day beats six hours once a week. Set a daily goal on your
+                 progress page and keep the streak alive.</p>
+            </div></div>
+          </div>
+        </div>
+
+        <div class="notice info" style="margin-top:18px">
+          <strong>About Super Edu</strong>
+          Super Edu is an independent educational platform. It is not affiliated with, approved by
+          or endorsed by the Joint Admissions and Matriculation Board. Always confirm the current
+          syllabus and examination arrangements through JAMB's own official channels.
+        </div>
+      </section>
+
+      <!-- ======================================================== SUBJECTS -->
+      <section class="view" id="view-subjects">
+        <div class="page-head">
+          <div class="eyebrow">Choose a subject</div>
+          <h1>Biology or Chemistry</h1>
+          <p>Each subject has its own notes, practice questions and examinations.</p>
+        </div>
+        <div class="grid two">
+          <div class="card">
+            <h2>🧬 Biology</h2>
+            <p style="color:var(--ink-soft)">Eighteen topics from the characteristics of living
+               things through to microorganisms and disease.</p>
+            <div class="btn-row">
+              <button class="btn btn-primary" data-subject-practice="biology">Practice questions</button>
+              <button class="btn btn-gold" data-subject-exam="biology">CBT examination</button>
+              <button class="btn btn-ghost" data-subject-syllabus="biology">Syllabus &amp; notes</button>
+            </div>
+          </div>
+          <div class="card">
+            <h2>⚗️ Chemistry</h2>
+            <p style="color:var(--ink-soft)">Eighteen topics from separation of mixtures through to
+               organic chemistry and industry.</p>
+            <div class="btn-row">
+              <button class="btn btn-primary" data-subject-practice="chemistry">Practice questions</button>
+              <button class="btn btn-gold" data-subject-exam="chemistry">CBT examination</button>
+              <button class="btn btn-ghost" data-subject-syllabus="chemistry">Syllabus &amp; notes</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================== PRACTICE -->
+      <section class="view" id="view-practice">
+        <div id="practice-setup"></div>
+        <div id="practice-run" style="display:none"></div>
+      </section>
+
+      <!-- ============================================================ EXAM -->
+      <section class="view" id="view-exam">
+        <div id="exam-setup"></div>
+        <div id="exam-run" style="display:none"></div>
+      </section>
+
+      <!-- ========================================================= RESULTS -->
+      <section class="view" id="view-results">
+        <div class="page-head">
+          <div class="eyebrow">Examination report</div>
+          <h1>Your result</h1>
+        </div>
+        <div id="results-body"></div>
+      </section>
+
+      <!-- ======================================================== SYLLABUS -->
+      <section class="view" id="view-syllabus">
+        <div id="syllabus-body"></div>
+      </section>
+
+      <!-- ======================================================= DASHBOARD -->
+      <section class="view" id="view-dashboard">
+        <div class="page-head">
+          <div class="eyebrow">Student dashboard</div>
+          <h1>My progress</h1>
+          <p>Everything recorded from your practice sessions and examinations.</p>
+        </div>
+        <div id="dashboard-body"></div>
+      </section>
+
+      <!-- ============================================================ HELP -->
+      <section class="view" id="view-help">
+        <div class="page-head">
+          <div class="eyebrow">Help</div>
+          <h1>How the platform works</h1>
+        </div>
+
+        <div class="card">
+          <h3>Do I need to create an account?</h3>
+          <p>No. There is no sign-up, no password and no email address required. Open the site and
+             start working.</p>
+
+          <h3>Where is my progress stored?</h3>
+          <p>In your browser, on the device you are using, through a feature called local storage.
+             Nothing is sent anywhere. This has one important consequence: your progress will
+             <strong>not</strong> follow you to another phone, computer or browser, and clearing
+             your browsing data will erase it. Use <em>Download my progress</em> on the progress
+             page to keep a copy, and <em>Restore from a file</em> to load it elsewhere.</p>
+
+          <h3>What is the difference between Practice and the CBT examination?</h3>
+          <p>In Practice you see the correct answer and the explanation immediately after each
+             question, and there is no clock. In the CBT examination the clock runs, nothing is
+             revealed until you submit, and the paper submits itself when time expires. Practice
+             is for learning; the examination is for testing yourself under pressure.</p>
+
+          <h3>Can I use it without internet?</h3>
+          <p>After the first successful visit, yes, on most modern phones and browsers. The site
+             stores itself for offline use. If you add it to your home screen it behaves much like
+             an installed app.</p>
+
+          <h3>Keyboard shortcuts during an examination</h3>
+          <p>Press <strong>1–4</strong> or <strong>A–D</strong> to choose an option, and the
+             <strong>left</strong> and <strong>right arrow keys</strong> to move between questions.</p>
+
+          <h3>Is this an official JAMB product?</h3>
+          <p>No. Super Edu is an independent educational platform with no affiliation to, approval
+             from or endorsement by JAMB. The topics follow the published UTME syllabus, and all
+             questions here were written by Super Edu; they are not past examination papers.
+             Always confirm current arrangements through JAMB's own official channels.</p>
+
+          <h3>I found a question I believe is wrong</h3>
+          <p>Please tell us, and say which question and why. Scientific accuracy matters more to us
+             than the size of the question bank. Write to
+             <a href="mailto:superedu2024@gmail.com">superedu2024@gmail.com</a>.</p>
+        </div>
+
+        <div class="card">
+          <h3>Advice that actually raises scores</h3>
+          <ul>
+            <li><strong>Read the notes before the questions.</strong> Testing yourself on material
+                you have never studied measures your ignorance rather than reducing it.</li>
+            <li><strong>Review every wrong answer the same day.</strong> A question you got wrong
+                and understood is worth more than ten you guessed correctly.</li>
+            <li><strong>Practise against the clock.</strong> Many candidates know enough but run
+                out of time. Timed papers train pace as well as knowledge.</li>
+            <li><strong>Work on weak topics, not comfortable ones.</strong> Your progress page names
+                them. It is more pleasant to revise what you already know, and far less useful.</li>
+            <li><strong>Attempt every question in the real examination.</strong> There is no penalty
+                for a wrong answer, so an unanswered question is a wasted one.</li>
+          </ul>
+        </div>
+      </section>
+
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Super Edu</h4>
+        <p>JAMB Science Mastery, 2027 Edition.<br>Learn. Practise. Test. Master.</p>
+        <p><a href="mailto:superedu2024@gmail.com">superedu2024@gmail.com</a></p>
+      </div>
+      <div>
+        <h4>Study</h4>
+        <ul>
+          <li><a href="#subjects">Biology &amp; Chemistry</a></li>
+          <li><a href="#syllabus">Syllabus and notes</a></li>
+          <li><a href="#dashboard">My progress</a></li>
+          <li><a href="#help">Help</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Important</h4>
+        <ul>
+          <li>Independent platform</li>
+          <li>Not endorsed by JAMB</li>
+          <li>Progress saved in your browser only</li>
+          <li>Free to use</li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <p>Super Edu is an independent educational platform. It is not affiliated with, approved by
+         or endorsed by the Joint Admissions and Matriculation Board (JAMB). All questions were
+         written by Super Edu and are not reproduced from any past examination paper. Topic
+         structure follows the published UTME syllabus; confirm current requirements through
+         JAMB's official channels.</p>
+      <p>&copy; <span id="year">2027</span> Super Edu. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-backdrop" id="modal"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/storage.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/questions.js"></script>
+<script src="js/practice.js"></script>
+<script src="js/exam.js"></script>
+<script src="js/results.js"></script>
+<script src="js/dashboard.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

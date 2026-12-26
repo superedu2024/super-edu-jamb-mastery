@@ -1,0 +1,304 @@
+{
+  "subject": "Chemistry",
+  "notes": {
+    "chm-01": {
+      "objectives": ["Choose the right separation method for a given mixture", "Describe each technique and its principle", "State the criteria for purity"],
+      "summary": "Every separation method exploits a difference in physical property: solubility, boiling point, particle size, magnetism or the ability to sublime. Identify the difference and the method follows.",
+      "sections": [
+        {"heading": "Choosing a method", "body": "Filtration separates an insoluble solid from a liquid. Evaporation and crystallisation recover a dissolved solid. Simple distillation recovers the solvent from a solution. Fractional distillation separates miscible liquids with different boiling points. A separating funnel handles immiscible liquids. Sublimation separates substances that turn directly from solid to vapour, such as iodine and ammonium chloride. Chromatography separates and identifies the components of a mixture of solutes. Magnetic separation works where one component is magnetic."},
+        {"heading": "Distillation in detail", "body": "In simple distillation the mixture is heated, the vapour passes into a condenser, and the distillate is collected. The thermometer bulb must be level with the side arm so that it reads the vapour temperature. In fractional distillation a packed column allows repeated vaporisation and condensation, so liquids with close boiling points can be separated. Petroleum refining and the separation of ethanol from water are the standard examples."},
+        {"heading": "Criteria for purity", "body": "A pure solid has a sharp, fixed melting point, and a pure liquid a sharp, fixed boiling point. Impurities lower and broaden the melting point and raise the boiling point. This is why salt is spread on icy roads and why a radiator coolant boils above 100 degrees Celsius."}
+      ],
+      "definitions": [
+        {"term": "Filtrate", "meaning": "The liquid that passes through the filter paper."},
+        {"term": "Residue", "meaning": "The solid left behind on the filter paper."},
+        {"term": "Sublimation", "meaning": "The direct change of a solid to vapour without passing through the liquid state."},
+        {"term": "Miscible", "meaning": "Describing liquids that mix completely in all proportions."}
+      ],
+      "examples": ["Sand and water: filtration.", "Salt from sea water: evaporation or distillation if the water is wanted.", "Iodine and sand: sublimation.", "Ethanol and water: fractional distillation."],
+      "tips": ["Read the question for the property that differs. That property names the method.", "If the question wants the water as well as the salt, distillation is needed, not evaporation.", "Thermometer position in distillation is a frequent diagram question."]
+    },
+    "chm-02": {
+      "objectives": ["Distinguish elements, compounds and mixtures", "State the laws of chemical combination", "Write formulae from valencies"],
+      "summary": "An element contains one kind of atom. A compound contains different elements chemically combined in a fixed ratio. A mixture contains substances merely put together, in any proportion.",
+      "sections": [
+        {"heading": "Compounds against mixtures", "body": "A compound has a fixed composition, new properties unlike its components, and can be separated only by chemical means. Energy is usually absorbed or released when it forms. A mixture has a variable composition, keeps the properties of its components, and is separated physically. Iron and sulphur mixed can still be separated by a magnet; once heated to form iron(II) sulphide, they cannot."},
+        {"heading": "Laws of chemical combination", "body": "The law of conservation of mass states that matter is neither created nor destroyed in a chemical reaction. The law of definite proportions states that a pure compound always contains the same elements in the same proportion by mass. The law of multiple proportions applies when two elements form more than one compound: the masses of one element combining with a fixed mass of the other are in a simple whole-number ratio."},
+        {"heading": "Formulae and valency", "body": "Valency is the combining power of an atom or radical. To write a formula, balance the charges. Calcium is 2+ and chloride 1-, so calcium chloride is CaCl2. Aluminium is 3+ and sulphate 2-, so aluminium sulphate is Al2(SO4)3. Learn the common radicals: sulphate SO4 2-, carbonate CO3 2-, nitrate NO3 -, hydroxide OH -, ammonium NH4 +."}
+      ],
+      "definitions": [
+        {"term": "Element", "meaning": "A substance that cannot be split into simpler substances by chemical means."},
+        {"term": "Compound", "meaning": "A substance containing two or more elements chemically combined in a fixed ratio."},
+        {"term": "Valency", "meaning": "The combining power of an element or radical."}
+      ],
+      "examples": ["Air, brass and sea water are mixtures.", "Water, carbon dioxide and common salt are compounds.", "The iron and sulphur experiment distinguishes a mixture from a compound."],
+      "tips": ["IUPAC names appear in Nigerian examinations: trioxocarbonate(IV) is carbonate, tetraoxosulphate(VI) is sulphate.", "Learn the common radicals and their charges. Formula questions become automatic.", "Fixed composition means compound. Variable composition means mixture."]
+    },
+    "chm-03": {
+      "objectives": ["Describe atomic structure", "Write electron configurations", "Compare types of chemical bond"],
+      "summary": "An atom is a nucleus of protons and neutrons surrounded by electrons in shells. Chemistry is almost entirely the behaviour of the outermost electrons.",
+      "sections": [
+        {"heading": "Subatomic particles", "body": "The proton has a charge of +1 and a mass of 1; the neutron is neutral with a mass of 1; the electron has a charge of -1 and negligible mass. Atomic number is the number of protons and defines the element. Mass number is protons plus neutrons. Number of neutrons equals mass number minus atomic number."},
+        {"heading": "Electron configuration", "body": "Shells fill in the order 2, 8, 8 for the first twenty elements. Sodium with 11 electrons is 2, 8, 1; chlorine with 17 is 2, 8, 7; calcium with 20 is 2, 8, 8, 2. The number of outermost electrons gives the group, and the number of occupied shells gives the period."},
+        {"heading": "Isotopes", "body": "Isotopes are atoms of the same element with the same number of protons but different numbers of neutrons. Chlorine-35 and chlorine-37 occur in the ratio 3 to 1, giving a relative atomic mass of 35.5. Isotopes have identical chemical properties because they have the same electron configuration."},
+        {"heading": "Bonding", "body": "Ionic bonding transfers electrons from metal to non-metal, giving ions held by electrostatic attraction. Ionic compounds have high melting points, dissolve in water and conduct when molten or in solution. Covalent bonding shares electrons between non-metals, giving molecules with low melting points that do not conduct. Metallic bonding is the attraction between a lattice of positive ions and a sea of delocalised electrons, which explains why metals conduct and are malleable. Hydrogen bonding, a weak attraction involving hydrogen bonded to nitrogen, oxygen or fluorine, explains the high boiling point of water."}
+      ],
+      "definitions": [
+        {"term": "Atomic number", "meaning": "The number of protons in the nucleus of an atom."},
+        {"term": "Isotopes", "meaning": "Atoms of the same element with the same atomic number but different mass numbers."},
+        {"term": "Electrovalent bond", "meaning": "A bond formed by the transfer of electrons from one atom to another."}
+      ],
+      "examples": ["Sodium chloride is ionic; it conducts when molten but not when solid.", "Diamond is a giant covalent structure and is extremely hard.", "Water boils at 100 degrees Celsius because of hydrogen bonding."],
+      "tips": ["Metal plus non-metal gives ionic. Non-metal plus non-metal gives covalent. This one rule answers many questions.", "To find neutrons, subtract atomic number from mass number.", "Isotopes differ in neutrons only, never in protons."]
+    },
+    "chm-04": {
+      "objectives": ["Relate position in the periodic table to electron configuration", "Explain periodic trends", "State the properties of transition elements"],
+      "summary": "The periodic table arranges elements by increasing atomic number. Elements in the same group have the same number of outer electrons and therefore similar chemistry.",
+      "sections": [
+        {"heading": "Groups and periods", "body": "Group number equals the number of outermost electrons; period number equals the number of occupied shells. Group I are the alkali metals, Group II the alkaline earth metals, Group VII the halogens and Group VIII (or 0) the noble gases."},
+        {"heading": "Trends across a period", "body": "Nuclear charge increases while electrons enter the same shell, so atomic radius decreases, ionisation energy increases, electronegativity increases, and the elements change from metallic to non-metallic."},
+        {"heading": "Trends down a group", "body": "Each element has one more shell, so atomic radius increases, ionisation energy decreases and electropositive character increases. Group I metals therefore become more reactive down the group, while Group VII non-metals become less reactive."},
+        {"heading": "Transition elements", "body": "They have high melting points and densities, form coloured compounds, show variable oxidation states, act as catalysts and form complex ions. Iron, copper, zinc, manganese and chromium are common examples."}
+      ],
+      "definitions": [
+        {"term": "Ionisation energy", "meaning": "The energy required to remove one mole of electrons from one mole of gaseous atoms."},
+        {"term": "Electronegativity", "meaning": "The tendency of an atom to attract the shared pair of electrons in a covalent bond."},
+        {"term": "Periodicity", "meaning": "The repeating pattern of properties across the periods of the periodic table."}
+      ],
+      "examples": ["Potassium reacts more violently with water than sodium does.", "Fluorine displaces chlorine from a chloride solution.", "Iron(II) salts are green and iron(III) salts are brown."],
+      "tips": ["Atomic radius decreases across a period but increases down a group. Candidates often reverse this.", "Noble gases are unreactive because their outer shells are full, not because they are gases.", "Low melting point is never a property of transition metals."]
+    },
+    "chm-05": {
+      "objectives": ["Use the mole in calculations", "Determine empirical and molecular formulae", "Apply equations to reacting masses and volumes"],
+      "summary": "The mole is the chemist's counting unit. One mole contains 6.02 x 10^23 particles, has a mass in grams equal to the relative formula mass, and occupies 22.4 dm3 if it is a gas at standard temperature and pressure.",
+      "sections": [
+        {"heading": "The three mole formulae", "body": "Number of moles equals mass divided by molar mass. Number of moles equals volume of gas divided by 22.4 dm3 at s.t.p. Number of moles equals concentration multiplied by volume in dm3. Almost every calculation question uses one of these three."},
+        {"heading": "Empirical and molecular formulae", "body": "Divide the percentage or mass of each element by its relative atomic mass, then divide all the answers by the smallest to get the simplest whole-number ratio. That is the empirical formula. The molecular formula is a whole-number multiple of it, found by comparing the empirical formula mass with the known relative molecular mass."},
+        {"heading": "Reacting masses and volumes", "body": "Write a balanced equation first. The coefficients give the mole ratio. Convert the known quantity to moles, use the ratio, then convert back to the unit asked for. For gases reacting at the same temperature and pressure, volumes are in the same ratio as the moles, by Avogadro's law."}
+      ],
+      "definitions": [
+        {"term": "Mole", "meaning": "The amount of substance containing 6.02 x 10^23 particles."},
+        {"term": "Molar volume", "meaning": "The volume occupied by one mole of any gas, 22.4 dm3 at standard temperature and pressure."},
+        {"term": "Empirical formula", "meaning": "The formula showing the simplest whole-number ratio of atoms in a compound."}
+      ],
+      "examples": ["44 g of carbon dioxide is one mole.", "11.2 dm3 of any gas at s.t.p. is 0.5 mole.", "CH2O is the empirical formula of glucose, whose molecular formula is C6H12O6."],
+      "tips": ["Always balance the equation before using mole ratios.", "Convert cm3 to dm3 by dividing by 1000. This single slip costs many marks.", "Standard temperature is 273 K (0 degrees Celsius), not 25 degrees Celsius."]
+    },
+    "chm-06": {
+      "objectives": ["Describe the kinetic theory", "Apply the gas laws", "Use Graham's law of diffusion"],
+      "summary": "Gas particles move rapidly and randomly with negligible forces between them. The gas laws describe how pressure, volume and temperature are related.",
+      "sections": [
+        {"heading": "Boyle's law", "body": "At constant temperature, the volume of a fixed mass of gas is inversely proportional to its pressure: P1V1 = P2V2. Squeeze a gas into half the volume and the pressure doubles."},
+        {"heading": "Charles's law", "body": "At constant pressure, the volume of a fixed mass of gas is directly proportional to its absolute temperature: V1/T1 = V2/T2. Temperature must be in kelvin, obtained by adding 273 to the Celsius value."},
+        {"heading": "The general gas equation", "body": "Combining the two gives P1V1/T1 = P2V2/T2. Use this whenever two of the three quantities change. Standard temperature and pressure are 273 K and 760 mmHg, equivalent to 1 atmosphere or 101325 Pa."},
+        {"heading": "Graham's law", "body": "The rate of diffusion of a gas is inversely proportional to the square root of its density or molar mass. A gas four times heavier diffuses half as fast. Hydrogen, the lightest gas, diffuses fastest."}
+      ],
+      "definitions": [
+        {"term": "Diffusion", "meaning": "The spreading of a gas to occupy all the space available to it."},
+        {"term": "Absolute zero", "meaning": "The lowest possible temperature, 0 K or -273 degrees Celsius, at which particle motion is at a minimum."},
+        {"term": "Standard temperature and pressure", "meaning": "273 K and 1 atmosphere pressure."}
+      ],
+      "examples": ["A balloon expands as it rises because the external pressure falls.", "The smell of ammonia reaches the far end of a room before the smell of hydrogen chloride.", "A tyre becomes harder on a hot afternoon."],
+      "tips": ["Always convert Celsius to kelvin before using Charles's law or the general gas equation. This is the single commonest error.", "If temperature is constant, only Boyle's law is needed.", "In Graham's law, remember the square root. Forgetting it gives a wrong but plausible answer."]
+    },
+    "chm-07": {
+      "objectives": ["Calculate concentration in different units", "Interpret solubility curves", "Perform titration calculations"],
+      "summary": "A solution is a solute dissolved in a solvent. Concentration tells you how much solute is present in a given volume.",
+      "sections": [
+        {"heading": "Concentration", "body": "Concentration in mol/dm3 equals moles of solute divided by volume in dm3. Concentration in g/dm3 equals mass of solute divided by volume in dm3. To convert between them, multiply or divide by the molar mass."},
+        {"heading": "Solubility", "body": "Solubility is the maximum mass of solute that dissolves in 100 g of solvent at a stated temperature to give a saturated solution. For most solids solubility increases with temperature; for gases it decreases. A solubility curve allows you to read off how much solute crystallises when a saturated solution is cooled."},
+        {"heading": "Titration", "body": "In volumetric analysis a standard solution of known concentration is used to find an unknown concentration. Use CAVA/CBVB = nA/nB, where n values come from the balanced equation. Work in consistent units and always use the average of concordant titres, those agreeing within 0.1 cm3."}
+      ],
+      "definitions": [
+        {"term": "Solute", "meaning": "The substance that dissolves in a solvent."},
+        {"term": "Saturated solution", "meaning": "A solution that can dissolve no more solute at a given temperature."},
+        {"term": "Standard solution", "meaning": "A solution of accurately known concentration."}
+      ],
+      "examples": ["4 g of NaOH in 500 cm3 gives 0.2 mol/dm3.", "Cooling a saturated solution of potassium nitrate yields crystals.", "Fish die in warm water partly because dissolved oxygen is lower."],
+      "tips": ["Write the balanced equation before any titration calculation, to get the mole ratio right.", "Volumes in cm3 must be divided by 1000.", "Only concordant titres are averaged. Discard a rough titre."]
+    },
+    "chm-08": {
+      "objectives": ["Describe the properties of acids, bases and salts", "Use the pH scale and indicators", "Prepare salts by appropriate methods"],
+      "summary": "An acid produces hydrogen ions in water; a base accepts them. When they react, salt and water are formed.",
+      "sections": [
+        {"heading": "Properties", "body": "Acids taste sour, turn blue litmus red, have a pH below 7, react with metals to give hydrogen, with carbonates to give carbon dioxide, and with bases to give salt and water. Bases feel soapy, turn red litmus blue, have a pH above 7, and neutralise acids. A soluble base is called an alkali."},
+        {"heading": "Strength and concentration", "body": "A strong acid ionises completely in water, as hydrochloric, sulphuric and nitric acids do. A weak acid ionises only partially, as ethanoic and carbonic acids do. Strength is not the same as concentration: a dilute solution of a strong acid is still a strong acid."},
+        {"heading": "Indicators", "body": "Litmus is red in acid and blue in alkali. Methyl orange is red in acid and yellow in alkali, changing in the acidic range, so it suits strong acid against weak base. Phenolphthalein is colourless in acid and pink in alkali, changing in the alkaline range, so it suits weak acid against strong base. For strong acid against strong base, either will serve."},
+        {"heading": "Preparing salts", "body": "Soluble salts are made by reacting an acid with a metal, a base, or a carbonate, then evaporating and crystallising. Insoluble salts are made by precipitation, mixing two solutions and filtering off the product. Remember the solubility rules: all nitrates, and all sodium, potassium and ammonium salts, are soluble."},
+        {"heading": "Hydrolysis of salts", "body": "A salt of a strong acid and strong base, such as sodium chloride, gives a neutral solution. A salt of a strong base and weak acid, such as sodium carbonate, gives a basic solution. A salt of a strong acid and weak base, such as ammonium chloride, gives an acidic solution."}
+      ],
+      "definitions": [
+        {"term": "Alkali", "meaning": "A base that is soluble in water."},
+        {"term": "Neutralisation", "meaning": "The reaction between an acid and a base to form salt and water only."},
+        {"term": "Amphoteric", "meaning": "Able to react with both acids and bases, as aluminium oxide and zinc oxide do."}
+      ],
+      "examples": ["Zinc oxide dissolves in both hydrochloric acid and sodium hydroxide, so it is amphoteric.", "Barium sulphate is made by precipitation because it is insoluble.", "Ammonium chloride solution turns blue litmus red."],
+      "tips": ["Strong and concentrated are different ideas. Examiners test the difference.", "Learn the solubility rules. They decide which preparation method to use.", "Match indicator to titration type. Methyl orange for weak base, phenolphthalein for weak acid."]
+    },
+    "chm-09": {
+      "objectives": ["Assign oxidation numbers", "Identify redox reactions", "Name oxidising and reducing agents"],
+      "summary": "Oxidation is loss of electrons and reduction is gain of electrons. Remember OIL RIG. If one substance is oxidised, another must be reduced in the same reaction.",
+      "sections": [
+        {"heading": "Rules for oxidation numbers", "body": "An uncombined element is 0. A simple ion equals its charge. Hydrogen is +1 except in metal hydrides where it is -1. Oxygen is -2 except in peroxides where it is -1. The sum for a neutral compound is 0, and for an ion it equals the charge on the ion."},
+        {"heading": "Identifying redox", "body": "Compare oxidation numbers before and after. An increase means oxidation, a decrease means reduction. Neutralisation and precipitation are not redox reactions, because no oxidation number changes."},
+        {"heading": "Oxidising and reducing agents", "body": "The oxidising agent accepts electrons and is itself reduced. The reducing agent donates electrons and is itself oxidised. Common oxidising agents are potassium tetraoxomanganate(VII), potassium heptaoxodichromate(VI), chlorine and concentrated nitric acid. Common reducing agents are hydrogen, carbon, carbon monoxide and hydrogen sulphide."}
+      ],
+      "definitions": [
+        {"term": "Oxidation", "meaning": "The loss of electrons or an increase in oxidation number."},
+        {"term": "Reduction", "meaning": "The gain of electrons or a decrease in oxidation number."},
+        {"term": "Redox reaction", "meaning": "A reaction in which oxidation and reduction occur simultaneously."}
+      ],
+      "examples": ["In Mg + 2HCl, magnesium goes from 0 to +2 and hydrogen from +1 to 0.", "Sulphur in H2SO4 has an oxidation number of +6.", "Manganese in KMnO4 has an oxidation number of +7."],
+      "tips": ["The agent is the opposite of what happens to it. The oxidising agent is reduced.", "Work oxidation numbers out algebraically rather than guessing.", "If no oxidation number changes, the reaction is not redox, however dramatic it looks."]
+    },
+    "chm-10": {
+      "objectives": ["Distinguish electrolytes from non-electrolytes", "Predict the products of electrolysis", "Apply Faraday's laws"],
+      "summary": "Electrolysis is the decomposition of a compound by electricity. It requires mobile ions, so the substance must be molten or in solution.",
+      "sections": [
+        {"heading": "Electrolytes", "body": "A strong electrolyte ionises completely, as sodium chloride solution and dilute sulphuric acid do. A weak electrolyte ionises partially, as ethanoic acid and ammonia solution do. A non-electrolyte, such as sugar solution, petrol or kerosene, does not ionise at all."},
+        {"heading": "At the electrodes", "body": "Cations move to the cathode, the negative electrode, where they gain electrons and are reduced. Anions move to the anode, the positive electrode, where they lose electrons and are oxidised. Which ion is discharged depends on its position in the electrochemical series, its concentration and the nature of the electrode."},
+        {"heading": "Common examples", "body": "Electrolysing acidified water gives hydrogen at the cathode and oxygen at the anode, in a volume ratio of two to one. Electrolysing concentrated sodium chloride solution gives hydrogen at the cathode and chlorine at the anode, leaving sodium hydroxide in solution. Electrolysing molten sodium chloride gives sodium at the cathode and chlorine at the anode."},
+        {"heading": "Faraday's laws", "body": "The mass discharged is proportional to the quantity of electricity, Q = It. One faraday, 96500 coulombs, is the charge on one mole of electrons and discharges one mole of a singly charged ion, half a mole of a doubly charged ion, and so on."}
+      ],
+      "definitions": [
+        {"term": "Electrolysis", "meaning": "The decomposition of an electrolyte by the passage of an electric current."},
+        {"term": "Cathode", "meaning": "The negative electrode, at which reduction occurs."},
+        {"term": "Faraday", "meaning": "The quantity of electricity carried by one mole of electrons, 96500 coulombs."}
+      ],
+      "examples": ["Electroplating coats a cheap metal with a more attractive or resistant one.", "Aluminium is extracted by electrolysing molten alumina in cryolite.", "Rusting is prevented by galvanising, which coats iron with the more reactive zinc."],
+      "tips": ["Reduction always happens at the cathode. AN OX and RED CAT is worth memorising.", "In concentrated chloride solutions chlorine is released in preference to oxygen. Concentration matters.", "Q = It, and charge divided by 96500 gives moles of electrons."]
+    },
+    "chm-11": {
+      "objectives": ["Classify reactions as exothermic or endothermic", "Define the types of enthalpy change", "Relate entropy to spontaneity"],
+      "summary": "Chemical reactions involve energy changes. Bond breaking absorbs energy; bond making releases it. The net result decides whether the reaction heats or cools its surroundings.",
+      "sections": [
+        {"heading": "Exothermic and endothermic", "body": "An exothermic reaction gives out heat and has a negative enthalpy change; the products have less energy than the reactants. Combustion, neutralisation, respiration and most displacement reactions are exothermic. An endothermic reaction absorbs heat and has a positive enthalpy change. Photosynthesis, thermal decomposition, melting and evaporation are endothermic."},
+        {"heading": "Types of enthalpy change", "body": "Heat of combustion is the heat released when one mole of a substance burns completely in oxygen. Heat of neutralisation is the heat released when one mole of water is formed from acid and alkali; for strong acid and strong base it is about -57.3 kJ/mol. Heat of formation is the heat change when one mole of a compound forms from its elements. Heat of solution is the heat change when one mole dissolves in a large volume of solvent."},
+        {"heading": "Entropy and spontaneity", "body": "Entropy measures disorder. It increases when a solid melts, a liquid vaporises or a gas is produced. A reaction tends to be spontaneous when it releases energy and increases disorder. The combination is expressed by the free energy change: a reaction is spontaneous when that change is negative."}
+      ],
+      "definitions": [
+        {"term": "Enthalpy change", "meaning": "The heat change of a reaction carried out at constant pressure."},
+        {"term": "Entropy", "meaning": "A measure of the degree of disorder or randomness in a system."},
+        {"term": "Exothermic", "meaning": "Describing a reaction that releases heat to the surroundings."}
+      ],
+      "examples": ["Dissolving ammonium chloride in water cools the beaker: endothermic.", "Adding concentrated sulphuric acid to water heats it strongly: exothermic.", "Heating limestone to give quicklime is endothermic."],
+      "tips": ["Negative enthalpy change means exothermic. Positive means endothermic. Do not reverse the signs.", "Heat of neutralisation for strong acid and strong base is almost constant, because the reaction is always H+ plus OH- giving water.", "Entropy increases in the order solid, liquid, gas."]
+    },
+    "chm-12": {
+      "objectives": ["State the factors affecting reaction rate", "Explain rate using collision theory", "Describe the action of a catalyst"],
+      "summary": "Rate of reaction measures how quickly reactants are used up or products formed. Anything that increases the frequency of successful collisions increases the rate.",
+      "sections": [
+        {"heading": "Factors affecting rate", "body": "Raising the temperature gives particles more energy, so collisions are more frequent and a greater proportion exceed the activation energy. Increasing concentration or pressure brings particles closer, so collisions are more frequent. Increasing the surface area of a solid by powdering it exposes more particles. A catalyst lowers the activation energy. Light affects some reactions, such as photosynthesis and the decomposition of silver salts."},
+        {"heading": "Collision theory", "body": "For a reaction to occur, particles must collide with at least the activation energy and in the correct orientation. Most collisions are unsuccessful. This is why reactions are not instantaneous even though collisions are extremely frequent."},
+        {"heading": "Catalysts", "body": "A catalyst provides an alternative pathway with a lower activation energy, so a greater fraction of collisions succeed. It is not used up and does not change the position of equilibrium; it only helps the system reach equilibrium faster. Enzymes are biological catalysts."}
+      ],
+      "definitions": [
+        {"term": "Rate of reaction", "meaning": "The change in concentration of a reactant or product per unit time."},
+        {"term": "Activation energy", "meaning": "The minimum energy colliding particles must possess for a reaction to occur."},
+        {"term": "Catalyst", "meaning": "A substance that alters the rate of a reaction without being used up."}
+      ],
+      "examples": ["Powdered calcium carbonate reacts with acid faster than marble chips.", "Food keeps longer in a refrigerator because reactions are slower when cold.", "Manganese(IV) oxide catalyses the decomposition of hydrogen peroxide."],
+      "tips": ["A catalyst changes the rate, never the yield at equilibrium. This distinction is commonly tested.", "Pressure affects only reactions involving gases.", "Surface area matters only for solids. Powdering a liquid is meaningless."]
+    },
+    "chm-13": {
+      "objectives": ["Describe dynamic equilibrium", "Apply Le Chatelier's principle", "Relate equilibrium to industrial processes"],
+      "summary": "In a reversible reaction, forward and backward reactions occur at the same time. At equilibrium their rates are equal, so the concentrations stay constant even though both reactions continue.",
+      "sections": [
+        {"heading": "Dynamic equilibrium", "body": "Equilibrium is reached only in a closed system. The concentrations of reactants and products remain constant but are not necessarily equal. Nothing has stopped: both reactions proceed at equal rates."},
+        {"heading": "Le Chatelier's principle", "body": "If a change is imposed on a system at equilibrium, the system shifts to oppose that change. Increasing concentration of a reactant shifts the equilibrium towards the products. Increasing pressure shifts it towards the side with fewer gas molecules. Increasing temperature shifts it in the endothermic direction. A catalyst changes neither position nor yield."},
+        {"heading": "Industrial applications", "body": "The Haber process makes ammonia from nitrogen and hydrogen over finely divided iron at about 450 degrees Celsius and 200 atmospheres. The forward reaction is exothermic, so a low temperature would improve yield, but the rate would be too slow; a compromise temperature is used. The Contact process makes sulphuric acid, oxidising sulphur(IV) oxide over vanadium(V) oxide."}
+      ],
+      "definitions": [
+        {"term": "Reversible reaction", "meaning": "A reaction that can proceed in both the forward and backward directions."},
+        {"term": "Dynamic equilibrium", "meaning": "The state in which the rates of the forward and backward reactions are equal."},
+        {"term": "Le Chatelier's principle", "meaning": "When a constraint is applied to a system at equilibrium, the system adjusts to oppose that constraint."}
+      ],
+      "examples": ["Adding more hydrogen to the Haber process increases the yield of ammonia.", "Increasing pressure favours ammonia because four moles of gas become two.", "Raising the temperature of an exothermic reaction lowers the yield."],
+      "tips": ["Count moles of gas on each side before answering a pressure question.", "For temperature, decide first whether the forward reaction is exothermic or endothermic.", "A catalyst never changes the yield. Say so confidently."]
+    },
+    "chm-14": {
+      "objectives": ["Describe the preparation and properties of common non-metals", "Carry out tests for common gases", "Explain the trends in Group VII"],
+      "summary": "The non-metals and their compounds supply a large share of examination questions, especially the laboratory tests for gases.",
+      "sections": [
+        {"heading": "Tests for gases", "body": "Hydrogen burns with a pop when a lighted splint is applied. Oxygen relights a glowing splint. Carbon dioxide turns lime water milky. Ammonia turns damp red litmus blue and gives dense white fumes with hydrogen chloride. Chlorine bleaches damp litmus and is greenish-yellow. Sulphur(IV) oxide turns acidified potassium heptaoxodichromate(VI) from orange to green and has a choking smell. Hydrogen sulphide smells of rotten eggs and blackens lead ethanoate paper."},
+        {"heading": "Nitrogen and its compounds", "body": "Ammonia is prepared by heating an ammonium salt with an alkali, is dried with quicklime and collected by downward delivery because it is less dense than air. It is very soluble, shown by the fountain experiment. Nitric acid is a strong oxidising agent, which is why it rarely gives hydrogen with metals."},
+        {"heading": "Halogens", "body": "Reactivity decreases down the group, so a halogen higher in the group displaces one lower down from its salt solution. Chlorine displaces bromine and iodine; bromine displaces iodine only. Chlorine is used to disinfect water and to bleach."},
+        {"heading": "Carbon and its oxides", "body": "Carbon has allotropes: diamond, graphite and amorphous forms. Diamond is hard because of its three-dimensional covalent network; graphite is soft and conducts because its layers slide and it has delocalised electrons. Carbon monoxide is a poisonous, neutral, reducing gas; carbon dioxide is acidic and does not support ordinary combustion."}
+      ],
+      "definitions": [
+        {"term": "Allotropy", "meaning": "The existence of an element in two or more different forms in the same physical state."},
+        {"term": "Drying agent", "meaning": "A substance used to remove moisture from a gas without reacting with it."}
+      ],
+      "examples": ["Ammonia is dried with quicklime, not with concentrated sulphuric acid, because it is basic.", "Chlorine water bleaches litmus rather than simply turning it red.", "Graphite is used as a lubricant and as an electrode."],
+      "tips": ["Learn the gas tests as a table. They are nearly guaranteed marks.", "Match each gas to a drying agent that will not react with it.", "Displacement in Group VII goes downwards only: the higher halogen displaces the lower."]
+    },
+    "chm-15": {
+      "objectives": ["Use the reactivity series", "Describe the extraction of common metals", "Identify alloys and their uses"],
+      "summary": "Metals differ in how readily they lose electrons. The reactivity series orders them and explains extraction, displacement and corrosion.",
+      "sections": [
+        {"heading": "The reactivity series", "body": "A useful order is potassium, sodium, calcium, magnesium, aluminium, zinc, iron, lead, hydrogen, copper, mercury, silver, gold. A metal above another will displace it from its salt solution. Metals above hydrogen displace hydrogen from dilute acids; copper, silver and gold do not."},
+        {"heading": "Extraction", "body": "The method depends on reactivity. Very reactive metals such as potassium, sodium, calcium, magnesium and aluminium are obtained by electrolysis of their molten compounds. Moderately reactive metals such as zinc, iron and lead are reduced with carbon or carbon monoxide in a furnace. Unreactive metals such as gold and silver occur native and need only physical separation."},
+        {"heading": "Corrosion", "body": "Rusting needs both oxygen and water, and is faster in salty conditions. It is prevented by painting, greasing, galvanising with zinc, electroplating, and alloying to form stainless steel. Galvanising works even when scratched, because zinc is more reactive and corrodes sacrificially."},
+        {"heading": "Alloys", "body": "Brass is copper and zinc; bronze is copper and tin; steel is iron and carbon; stainless steel adds chromium and nickel; solder is lead and tin; duralumin is aluminium with copper and magnesium. Alloys are usually harder and more resistant to corrosion than the pure metals."}
+      ],
+      "definitions": [
+        {"term": "Alloy", "meaning": "A mixture of a metal with one or more other elements."},
+        {"term": "Ore", "meaning": "A naturally occurring mineral from which a metal can be extracted profitably."},
+        {"term": "Sacrificial protection", "meaning": "Protecting a metal by attaching a more reactive metal that corrodes instead of it."}
+      ],
+      "examples": ["Copper does not react with dilute hydrochloric acid because it is below hydrogen.", "Iron is extracted in a blast furnace using coke and limestone.", "Sodium is stored under kerosene to keep air and moisture away."],
+      "tips": ["Carbon cannot reduce oxides of metals above it in the series. That is why aluminium needs electrolysis.", "Both oxygen and water are needed for rusting. Removing either one prevents it.", "Learn the composition of brass, bronze and steel. These are easy marks."]
+    },
+    "chm-16": {
+      "objectives": ["State general formulae of hydrocarbon families", "Distinguish saturated from unsaturated compounds", "Name simple organic compounds"],
+      "summary": "Organic chemistry is the chemistry of carbon compounds. Carbon forms four bonds and bonds to itself in chains and rings, which is why its compounds are so numerous.",
+      "sections": [
+        {"heading": "Homologous series", "body": "Alkanes are CnH2n+2 and saturated, with single bonds only. Alkenes are CnH2n with a carbon-carbon double bond. Alkynes are CnH2n-2 with a triple bond. Members of a series differ by CH2, have similar chemical properties and show a gradual change in physical properties."},
+        {"heading": "Saturated and unsaturated", "body": "Alkanes are saturated and react mainly by substitution, as when methane reacts with chlorine in sunlight. Alkenes and alkynes are unsaturated and react by addition. Bromine water is the standard test: it is decolourised by an unsaturated compound but not by an alkane."},
+        {"heading": "Isomerism", "body": "Isomers share a molecular formula but differ in structure. Butane, C4H10, has two isomers: n-butane and 2-methylpropane. Pentane, C5H12, has three. Chain, position and functional group isomerism all occur."},
+        {"heading": "Petroleum", "body": "Crude oil is separated by fractional distillation into gases, petrol, kerosene, diesel, lubricating oil and bitumen, in order of increasing boiling point. Cracking breaks long chains into shorter alkanes and alkenes, which are in greater demand. Benzene, C6H6, has delocalised electrons that make it stable, so it undergoes substitution rather than addition."}
+      ],
+      "definitions": [
+        {"term": "Homologous series", "meaning": "A family of organic compounds with the same general formula, differing by CH2."},
+        {"term": "Isomers", "meaning": "Compounds with the same molecular formula but different structural formulae."},
+        {"term": "Cracking", "meaning": "The breaking down of long-chain hydrocarbons into shorter, more useful molecules."}
+      ],
+      "examples": ["Ethene decolourises bromine water; ethane does not.", "Petrol and kerosene are separated by fractional distillation.", "But-2-ene has the double bond between carbons 2 and 3."],
+      "tips": ["Learn the three general formulae. Many questions need nothing more.", "Bromine water is the test for unsaturation. Say decolourised, not cleared.", "When naming, number the chain from the end that gives the lower locant."]
+    },
+    "chm-17": {
+      "objectives": ["Identify functional groups", "Describe esterification and saponification", "Distinguish addition from condensation polymerisation"],
+      "summary": "The functional group determines how an organic compound behaves. Learn the group and you can predict the chemistry.",
+      "sections": [
+        {"heading": "Functional groups", "body": "Alkanols contain -OH; alkanals contain -CHO; alkanones contain C=O within the chain; alkanoic acids contain -COOH; alkanoates (esters) contain -COO-; amines contain -NH2."},
+        {"heading": "Alkanols", "body": "Ethanol is made industrially by the fermentation of sugar using yeast, or by the hydration of ethene. It reacts with sodium to give hydrogen, is oxidised to ethanoic acid, and burns with a clean flame. Primary, secondary and tertiary alcohols differ in the number of carbons attached to the carbon bearing the -OH group."},
+        {"heading": "Alkanoic acids and esters", "body": "Ethanoic acid is a weak acid that turns litmus red, reacts with carbonates to give carbon dioxide, and with alcohols to form esters. Esterification needs concentrated sulphuric acid as catalyst and gives a sweet-smelling product used in flavourings and perfumes."},
+        {"heading": "Soaps and polymers", "body": "Saponification is the hydrolysis of fats and oils with sodium hydroxide, giving soap and glycerol. Soap cleans because one end of the molecule dissolves in water and the other in grease. Addition polymerisation joins unsaturated monomers with no other product, as ethene gives polythene. Condensation polymerisation eliminates a small molecule, as in nylon and in proteins."}
+      ],
+      "definitions": [
+        {"term": "Functional group", "meaning": "The atom or group of atoms that determines the characteristic reactions of an organic compound."},
+        {"term": "Esterification", "meaning": "The reaction of an alkanoic acid with an alkanol to form an ester and water."},
+        {"term": "Saponification", "meaning": "The alkaline hydrolysis of fats and oils to produce soap and glycerol."}
+      ],
+      "examples": ["Sodium hydrogen carbonate fizzes with ethanoic acid but not with ethanol.", "Polythene is made from ethene by addition polymerisation.", "Hard water wastes soap by forming scum with calcium and magnesium ions."],
+      "tips": ["Use sodium hydrogen carbonate, not sodium metal, to tell an acid from an alcohol. Both react with sodium.", "Addition polymerisation loses nothing; condensation polymerisation loses a small molecule, usually water.", "Esters smell pleasant. That observation is often the clue in a question."]
+    },
+    "chm-18": {
+      "objectives": ["Describe chemical industries in Nigeria", "Explain water treatment", "Discuss chemical pollution and its control"],
+      "summary": "Chemistry is applied all around us: in fertilisers that feed the country, in the water that reaches our taps, and in the pollution we must control.",
+      "sections": [
+        {"heading": "Industries in Nigeria", "body": "Petroleum refining produces fuels and feedstock for petrochemicals. Fertiliser plants make urea and NPK blends from ammonia. Cement manufacture uses limestone and clay. Breweries, soap and detergent factories, paints and plastics all depend on applied chemistry."},
+        {"heading": "Fertilisers", "body": "Nitrogen promotes leaf and stem growth, phosphorus develops roots and encourages flowering, and potassium improves disease resistance and fruit quality. NPK fertilisers supply all three. Overuse causes eutrophication when run-off enriches water bodies and causes algal blooms that deplete oxygen."},
+        {"heading": "Water treatment", "body": "Raw water is screened to remove large debris, then coagulated with alum so that suspended particles clump together, allowed to settle in sedimentation tanks, filtered through sand, and finally chlorinated to kill pathogens. Hard water contains calcium and magnesium ions; temporary hardness is removed by boiling, permanent hardness by adding washing soda or using an ion-exchange resin."},
+        {"heading": "Pollution and control", "body": "Carbon monoxide binds to haemoglobin and starves tissues of oxygen. Sulphur dioxide and oxides of nitrogen cause acid rain that damages crops, buildings and aquatic life. Carbon dioxide intensifies the greenhouse effect. Control measures include catalytic converters, flue-gas desulphurisation, treating industrial effluent and proper waste disposal."}
+      ],
+      "definitions": [
+        {"term": "Eutrophication", "meaning": "The enrichment of water by nutrients, causing excessive algal growth and oxygen depletion."},
+        {"term": "Hard water", "meaning": "Water containing dissolved calcium or magnesium salts that form scum with soap."},
+        {"term": "Coagulation", "meaning": "The clumping together of fine suspended particles so they settle more readily."}
+      ],
+      "examples": ["Alum is added in water works to clarify muddy water.", "Boiling removes temporary hardness by decomposing the hydrogen carbonates.", "Gas flaring in oil-producing areas releases carbon dioxide and other pollutants."],
+      "tips": ["Learn the water treatment stages in order. Chlorination is always last.", "Temporary hardness is removed by boiling; permanent hardness is not.", "Nigerian examples strengthen answers on applied chemistry."]
+    }
+  }
+}

@@ -1,0 +1,313 @@
+{
+  "subject": "Biology",
+  "notes": {
+    "bio-01": {
+      "objectives": ["List the characteristics common to all living things", "Distinguish plants from animals", "Classify organisms into the five kingdoms"],
+      "summary": "Biology begins with a simple question: what makes something alive? Living things carry out seven activities that non-living things do not. Remember them with MR NIGER D: Movement, Respiration, Nutrition, Irritability, Growth, Excretion, Reproduction, and Death. A stone does none of these. A seed, even when dormant, can.",
+      "sections": [
+        {"heading": "Characteristics of living things", "body": "Movement may be of the whole body, as in animals, or of parts only, as when a shoot bends towards light. Respiration releases energy from food in every living cell. Nutrition supplies the raw materials: plants make their own food, animals take it in ready-made. Irritability is the ability to detect and respond to stimuli. Growth is a permanent increase in size and dry mass. Excretion removes the waste products of metabolism, which is not the same as egestion, the removal of undigested food. Reproduction continues the species. Death is the eventual end of all living things."},
+        {"heading": "Plants and animals compared", "body": "Plant cells have a cellulose cell wall, chloroplasts and a large central vacuole; animal cells have none of these. Plants make their own food by photosynthesis and are fixed in one place; animals feed on ready-made organic food and most move about freely. Plant growth continues throughout life at the tips of roots and shoots, while animal growth stops at maturity."},
+        {"heading": "Classification", "body": "Organisms are placed in groups according to shared features. The ranks run kingdom, phylum, class, order, family, genus, species, from the largest group to the smallest. The five kingdoms are Monera (bacteria, which have no nuclear membrane), Protista (single-celled eukaryotes such as Amoeba and Paramecium), Fungi (mushrooms, moulds and yeasts, which feed saprophytically), Plantae and Animalia."},
+        {"heading": "Binomial nomenclature", "body": "Every species has a two-word Latin name. The first word is the genus, written with a capital letter; the second is the species, in lower case. The whole name is italicised or underlined. So the lion is Panthera leo and the cowpea is Vigna unguiculata."}
+      ],
+      "definitions": [
+        {"term": "Species", "meaning": "A group of organisms that can interbreed freely and produce fertile offspring."},
+        {"term": "Irritability", "meaning": "The ability of an organism to detect and respond to changes in its environment."},
+        {"term": "Excretion", "meaning": "The removal of the waste products of metabolism from the body."},
+        {"term": "Taxonomy", "meaning": "The science of classifying and naming living organisms."}
+      ],
+      "examples": ["A mimosa plant folding its leaves when touched shows irritability.", "A tadpole changing into a frog shows growth and development.", "Yeast reproducing by budding shows asexual reproduction."],
+      "tips": ["MR NIGER D will earn you marks almost every year. Learn it cold.", "Examiners like to offer crystallisation, burning and rusting as traps. None of them is a characteristic of life.", "Never confuse excretion with egestion. Faeces is undigested food, not a metabolic waste product."]
+    },
+    "bio-02": {
+      "objectives": ["Describe the structure of plant and animal cells", "Relate each organelle to its function", "State the cell theory"],
+      "summary": "The cell is the basic unit of life. Everything an organism does, some cell somewhere is doing. Learn the organelles as a factory: the nucleus is the manager, the ribosome the assembly line, the mitochondrion the generator, the Golgi body the packaging department, the lysosome the waste disposal unit, and the cell membrane the security gate.",
+      "sections": [
+        {"heading": "The cell theory", "body": "All living organisms are made of one or more cells; the cell is the basic unit of structure and function; and all cells arise from pre-existing cells. The third statement, from Rudolf Virchow, finally disposed of the old idea of spontaneous generation."},
+        {"heading": "Organelles and their functions", "body": "The nucleus contains the chromosomes and controls all cell activities. Mitochondria are the sites of aerobic respiration and release energy as ATP; cells that work hard, such as muscle and sperm cells, contain many of them. Ribosomes build proteins from amino acids. The endoplasmic reticulum transports materials through the cell; where it is studded with ribosomes it is rough, otherwise smooth. The Golgi apparatus modifies, packages and secretes substances. Lysosomes contain digestive enzymes and are called suicide bags because their release destroys the cell. The cell membrane is selectively permeable and controls what enters and leaves."},
+        {"heading": "Plant cells only", "body": "The cell wall is made of cellulose, is fully permeable and gives shape and support. Chloroplasts contain chlorophyll and carry out photosynthesis. The large central vacuole stores cell sap and keeps the cell turgid."},
+        {"heading": "Levels of organisation", "body": "Cells of the same type form a tissue; different tissues working together form an organ; organs working together form a system; systems make up the organism. Learn one clear example: muscle cell, muscle tissue, heart, circulatory system, mammal."}
+      ],
+      "definitions": [
+        {"term": "Organelle", "meaning": "A specialised structure within a cell that performs a particular function."},
+        {"term": "Selectively permeable", "meaning": "Allowing some substances to pass through while preventing others."},
+        {"term": "Protoplasm", "meaning": "The living contents of a cell, comprising the cytoplasm and the nucleus."}
+      ],
+      "examples": ["A sperm cell has many mitochondria in its middle piece to power the tail.", "Root hair cells have no chloroplasts because they receive no light.", "Red blood cells lose their nucleus to carry more haemoglobin."],
+      "tips": ["Questions asking for a structure present in plants but absent in animals almost always want the cell wall, chloroplast or large vacuole.", "If a question mentions high energy demand, the answer usually involves mitochondria.", "The cell wall is fully permeable; it is the cell membrane that is selective. Examiners test this difference often."]
+    },
+    "bio-03": {
+      "objectives": ["Describe the stages of mitosis and meiosis", "Compare the two types of cell division", "Explain their biological significance"],
+      "summary": "There are two ways a cell divides. Mitosis copies a cell exactly and is used for growth and repair. Meiosis halves the chromosome number and shuffles the genes, producing gametes and the variation on which evolution depends.",
+      "sections": [
+        {"heading": "Mitosis", "body": "The stages are prophase, metaphase, anaphase and telophase, often remembered as PMAT. In prophase the chromosomes condense and the nuclear membrane breaks down. In metaphase they line up on the equator. In anaphase the chromatids are pulled to opposite poles. In telophase two new nuclei form. The result is two daughter cells identical to the parent, with the same chromosome number."},
+        {"heading": "Meiosis", "body": "Meiosis involves two divisions and produces four cells, each with half the chromosome number. In prophase I homologous chromosomes pair and exchange segments at the chiasmata, a process called crossing over. This, together with the independent assortment of chromosomes, produces gametes that are all genetically different."},
+        {"heading": "Why it matters", "body": "Mitosis allows an organism to grow from one fertilised egg and to replace worn-out cells. Meiosis keeps the chromosome number constant across generations: if gametes were made by mitosis, the number would double at every fertilisation. Meiosis also creates the variation that natural selection acts upon."}
+      ],
+      "definitions": [
+        {"term": "Homologous chromosomes", "meaning": "A matching pair of chromosomes, one from each parent, carrying genes for the same characteristics."},
+        {"term": "Diploid", "meaning": "Having two sets of chromosomes, written 2n, as in body cells."},
+        {"term": "Haploid", "meaning": "Having one set of chromosomes, written n, as in gametes."},
+        {"term": "Crossing over", "meaning": "The exchange of segments between homologous chromosomes during prophase I of meiosis."}
+      ],
+      "examples": ["A human body cell has 46 chromosomes; a human gamete has 23.", "Healing of a wound occurs by mitosis.", "Pollen grains and ova are formed by meiosis."],
+      "tips": ["If a question says identical daughter cells, the answer is mitosis. If it says variation or half the number, it is meiosis.", "Crossing over happens in prophase I only. This is a favourite single-mark question.", "Practise chromosome number calculations: gametes always have half the body cell number."]
+    },
+    "bio-04": {
+      "objectives": ["Define diffusion, osmosis and active transport", "Compare these processes", "Predict the effect of solutions on cells"],
+      "summary": "Substances get into and out of cells in three ways. Diffusion and osmosis are passive and need no energy; active transport works against the gradient and costs ATP.",
+      "sections": [
+        {"heading": "Diffusion", "body": "Particles move from where they are concentrated to where they are less concentrated, until evenly spread. It is passive. The rate increases with temperature, with a steeper concentration gradient, with a larger surface area and with a shorter distance."},
+        {"heading": "Osmosis", "body": "Osmosis is the movement of water molecules from a region of higher water potential to one of lower water potential through a semi-permeable membrane. Put simply, water moves from the more dilute solution to the more concentrated one."},
+        {"heading": "Active transport", "body": "Substances are moved against their concentration gradient using energy from respiration. Root hair cells absorb mineral salts this way, even when the soil is more dilute than the cell sap. Anything that stops respiration, such as a lack of oxygen or a metabolic poison, stops active transport."},
+        {"heading": "Effects on cells", "body": "A plant cell in pure water takes in water and becomes turgid; the cell wall prevents bursting. In a concentrated solution it loses water and becomes plasmolysed, with the protoplasm pulling away from the wall. An animal cell has no wall: in pure water it bursts, and in a concentrated solution it shrinks and becomes crenated."}
+      ],
+      "definitions": [
+        {"term": "Turgidity", "meaning": "The firm state of a plant cell when it is full of water and the protoplasm presses against the cell wall."},
+        {"term": "Plasmolysis", "meaning": "The shrinking of the protoplasm away from the cell wall when a plant cell loses water."},
+        {"term": "Hypotonic", "meaning": "A solution more dilute than the cell contents."},
+        {"term": "Hypertonic", "meaning": "A solution more concentrated than the cell contents."}
+      ],
+      "examples": ["Wilting of a plant on a hot afternoon is caused by water loss exceeding uptake.", "Salting meat preserves it because bacteria lose water by osmosis and die.", "Root hairs absorb nitrates by active transport."],
+      "tips": ["Osmosis concerns water only. If a question involves a solute moving, it is diffusion or active transport.", "Remember that only active transport requires energy. Questions about cyanide or lack of oxygen are testing this.", "An animal cell bursts in pure water; a plant cell does not, because of its cell wall."]
+    },
+    "bio-05": {
+      "objectives": ["Write the equation for photosynthesis", "State the classes of food and their functions", "Describe digestion in mammals"],
+      "summary": "Nutrition is how organisms obtain the materials and energy they need. Plants are autotrophic: they manufacture food. Animals are heterotrophic: they take it in.",
+      "sections": [
+        {"heading": "Photosynthesis", "body": "Carbon dioxide and water, in the presence of light and chlorophyll, produce glucose and oxygen. The balanced equation is 6CO2 + 6H2O giving C6H12O6 + 6O2. The necessary conditions are light, chlorophyll, carbon dioxide and a suitable temperature. Classic experiments test each one: covering part of a leaf with black paper shows light is needed, a variegated leaf shows chlorophyll is needed, and soda lime absorbing carbon dioxide shows that gas is needed."},
+        {"heading": "Classes of food", "body": "Carbohydrates supply energy. Proteins are needed for growth and repair. Fats and oils supply energy and insulate the body. Vitamins and mineral salts are needed in small amounts for health. Water is a solvent and a medium for reactions. Roughage adds bulk and prevents constipation."},
+        {"heading": "Digestive enzymes", "body": "Ptyalin in saliva begins starch digestion in the alkaline mouth. Pepsin in the acidic stomach breaks proteins into peptides. In the small intestine, amylase, trypsin and lipase complete the work in alkaline conditions. Bile contains no enzyme: it emulsifies fats and neutralises stomach acid."},
+        {"heading": "Absorption", "body": "Digested food is absorbed in the ileum, whose surface is enormously increased by villi. Each villus has a thin wall, a good blood supply and a lacteal for absorbing fatty acids and glycerol."}
+      ],
+      "definitions": [
+        {"term": "Autotrophic nutrition", "meaning": "A mode of nutrition in which an organism manufactures its own organic food."},
+        {"term": "Saprophyte", "meaning": "An organism that feeds on dead and decaying organic matter."},
+        {"term": "Emulsification", "meaning": "The breaking of large fat droplets into smaller ones to increase surface area for enzyme action."},
+        {"term": "Villi", "meaning": "Finger-like projections of the ileum wall that increase the surface area for absorption."}
+      ],
+      "examples": ["Scurvy results from a lack of vitamin C; rickets from a lack of vitamin D.", "Mushrooms feed saprophytically on dead wood.", "Mistletoe is a partial parasite on tree branches."],
+      "tips": ["Learn the photosynthesis equation with correct numbers. Six molecules of oxygen per glucose is a frequent question.", "Bile is not an enzyme. Examiners ask this every year.", "Match each enzyme to its pH: ptyalin alkaline, pepsin acidic, intestinal enzymes alkaline."]
+    },
+    "bio-06": {
+      "objectives": ["Distinguish xylem from phloem", "Explain transpiration and its factors", "Trace the circulation of blood"],
+      "summary": "Large organisms need transport systems because diffusion alone is too slow. Plants use xylem and phloem; mammals use a double circulation driven by the heart.",
+      "sections": [
+        {"heading": "Transport in plants", "body": "Xylem carries water and mineral salts upwards only, in dead, lignified vessels. Phloem carries manufactured food in both directions through living sieve tubes. Water moves up by the transpiration pull, assisted by root pressure and the cohesion of water molecules."},
+        {"heading": "Transpiration", "body": "Transpiration is the loss of water vapour from the aerial parts of a plant, mainly through the stomata. It is increased by high temperature, low humidity, wind and bright light, and reduced by the opposite conditions. It cools the plant and draws water and minerals up from the roots."},
+        {"heading": "Blood", "body": "Plasma is the liquid part and transports dissolved substances. Red blood cells contain haemoglobin and carry oxygen; they have no nucleus. White blood cells fight infection by phagocytosis or by producing antibodies. Platelets help blood to clot."},
+        {"heading": "The heart and circulation", "body": "The mammalian heart has four chambers. Deoxygenated blood enters the right atrium from the vena cava, passes to the right ventricle and is pumped through the pulmonary artery to the lungs. Oxygenated blood returns by the pulmonary vein to the left atrium, then to the left ventricle, and is pumped through the aorta to the body. The left ventricle has the thickest wall because it pumps the furthest."}
+      ],
+      "definitions": [
+        {"term": "Transpiration", "meaning": "The loss of water vapour from the aerial parts of a plant."},
+        {"term": "Double circulation", "meaning": "A system in which blood passes through the heart twice in one complete circuit."},
+        {"term": "Haemoglobin", "meaning": "The red pigment in red blood cells that combines reversibly with oxygen."}
+      ],
+      "examples": ["A wilting plant at noon has lost water faster than its roots can absorb it.", "Anaemia results from too few red blood cells or too little haemoglobin.", "Valves in veins prevent the backflow of blood."],
+      "tips": ["The pulmonary vein is the only vein carrying oxygenated blood, and the pulmonary artery the only artery carrying deoxygenated blood. Expect to be asked.", "Arteries carry blood away from the heart; veins carry it towards the heart. Direction, not oxygen content, defines them.", "Wind increases transpiration; humidity reduces it."]
+    },
+    "bio-07": {
+      "objectives": ["Compare aerobic and anaerobic respiration", "Identify respiratory organs in different organisms", "Describe gaseous exchange"],
+      "summary": "Respiration is the release of energy from food inside living cells. Do not confuse it with breathing, which is only the movement of air.",
+      "sections": [
+        {"heading": "Aerobic respiration", "body": "Glucose is completely oxidised using oxygen, producing carbon dioxide, water and a large amount of energy. It takes place mainly in the mitochondria."},
+        {"heading": "Anaerobic respiration", "body": "Without oxygen, much less energy is released. In animal muscle, glucose becomes lactic acid, which accumulates and causes fatigue, creating an oxygen debt repaid by panting afterwards. In yeast, glucose becomes ethanol and carbon dioxide, a reaction used in brewing and baking."},
+        {"heading": "Respiratory organs", "body": "Simple organisms such as Amoeba use the general body surface. Earthworms use moist skin, insects use tracheae and spiracles, fish use gills, and mammals use lungs. All respiratory surfaces are thin, moist, permeable and have a large surface area with a good blood supply."},
+        {"heading": "Gaseous exchange in plants", "body": "Plants exchange gases through stomata in leaves and lenticels in stems. During the day photosynthesis usually exceeds respiration, so oxygen is released overall; at night only respiration occurs, so carbon dioxide is released."}
+      ],
+      "definitions": [
+        {"term": "Respiration", "meaning": "The release of energy from food substances in living cells."},
+        {"term": "Oxygen debt", "meaning": "The extra oxygen needed after exercise to oxidise the lactic acid that accumulated."},
+        {"term": "Spiracle", "meaning": "A small opening on the body of an insect through which air enters the tracheal system."}
+      ],
+      "examples": ["Cramp after sprinting is caused by lactic acid in the muscles.", "Bread rises because carbon dioxide from yeast is trapped in the dough.", "Fish die out of water because their gill filaments stick together and the surface area collapses."],
+      "tips": ["Breathing is not respiration. Define respiration as energy release in cells and you will not lose the mark.", "Learn both anaerobic equations: lactic acid in animals, ethanol and carbon dioxide in yeast.", "Features of a good respiratory surface are worth memorising as a list of four."]
+    },
+    "bio-08": {
+      "objectives": ["Identify excretory organs and their products", "Describe urine formation", "Explain homeostasis"],
+      "summary": "Excretion removes metabolic waste. Homeostasis keeps the internal environment steady despite changes outside. The kidney does both at once.",
+      "sections": [
+        {"heading": "Excretory organs and products", "body": "The kidneys excrete urea, excess water and salts. The lungs excrete carbon dioxide and water vapour. The skin removes water, salts and a little urea in sweat. The liver produces urea from excess amino acids by deamination and breaks down old red blood cells. In plants, waste leaves through stomata and lenticels, or is stored in leaves that are later shed."},
+        {"heading": "The nephron", "body": "Blood at high pressure in the glomerulus is filtered into the Bowman's capsule. This ultrafiltrate contains water, glucose, salts and urea, but not blood cells or large proteins. As it passes along the tubule, all the glucose and most of the water and salts are reabsorbed into the blood, mainly by active transport. What remains is urine."},
+        {"heading": "Osmoregulation", "body": "Antidiuretic hormone from the pituitary gland increases water reabsorption in the collecting duct. On a hot day, or when little water is drunk, more ADH is secreted and a small volume of concentrated urine is produced."},
+        {"heading": "Temperature regulation", "body": "When too hot, the skin arterioles dilate and sweating increases, so heat is lost. When too cold, the arterioles constrict, sweating stops, hairs are raised and shivering generates heat."}
+      ],
+      "definitions": [
+        {"term": "Homeostasis", "meaning": "The maintenance of a constant internal environment in an organism."},
+        {"term": "Deamination", "meaning": "The removal of the amino group from excess amino acids in the liver, forming urea."},
+        {"term": "Ultrafiltration", "meaning": "Filtration under pressure in the glomerulus that separates small molecules from the blood."}
+      ],
+      "examples": ["Glucose in urine may indicate diabetes mellitus.", "Less urine is produced on a hot day because more water is lost in sweat.", "Deciduous trees shed leaves containing stored waste."],
+      "tips": ["Glucose is filtered but completely reabsorbed. Its presence in urine is abnormal, and this is a common question.", "Egestion is not excretion. Faeces never passed through the body's cells.", "Learn the three responses to heat and the four to cold as paired lists."]
+    },
+    "bio-09": {
+      "objectives": ["Compare types of skeleton", "Classify joints", "Explain how muscles produce movement"],
+      "summary": "Support keeps an organism in shape and allows movement. Animals use skeletons; soft plants use turgor and woody plants use lignified tissue.",
+      "sections": [
+        {"heading": "Types of skeleton", "body": "An exoskeleton, as in insects and crabs, is made of chitin and lies outside the body; it must be moulted for growth. An endoskeleton, as in vertebrates, lies inside and is made of bone and cartilage; it grows with the animal. A hydrostatic skeleton, as in earthworms, uses fluid under pressure."},
+        {"heading": "Joints", "body": "An immovable joint, as in the skull sutures, permits no movement. A hinge joint, at the elbow and knee, allows movement in one plane. A ball and socket joint, at the shoulder and hip, allows movement in many planes. A gliding joint, in the wrist and ankle, allows limited sliding."},
+        {"heading": "Muscles", "body": "Muscles can only pull, never push, so they work in antagonistic pairs. When the biceps contracts the arm bends and the triceps relaxes; when the triceps contracts the arm straightens. Tendons attach muscle to bone and ligaments attach bone to bone."},
+        {"heading": "Support in plants", "body": "Young herbaceous plants rely on turgor pressure, which is why they wilt when short of water. Woody plants are supported by lignified xylem and sclerenchyma. Additional support comes from buttress roots, prop roots and tendrils."}
+      ],
+      "definitions": [
+        {"term": "Antagonistic muscles", "meaning": "A pair of muscles that work in opposition, one contracting while the other relaxes."},
+        {"term": "Tendon", "meaning": "A tough inelastic structure attaching muscle to bone."},
+        {"term": "Ligament", "meaning": "An elastic structure attaching bone to bone at a joint."}
+      ],
+      "examples": ["A crab moults its shell in order to grow.", "The knee is a hinge joint and the hip a ball and socket joint.", "Maize is supported by prop roots."],
+      "tips": ["Tendon joins muscle to bone, ligament joins bone to bone. Candidates mix these up constantly.", "Muscles pull but never push. State this when explaining antagonistic action.", "Wilting is evidence that turgor provides support."]
+    },
+    "bio-10": {
+      "objectives": ["Describe the nervous system and reflex arc", "Match hormones to their glands and effects", "Explain tropisms in plants"],
+      "summary": "Coordination keeps the parts of an organism working together. Animals use two systems: the nervous system, which is fast and short-lived, and the endocrine system, which is slower but longer-lasting. Plants use hormones alone.",
+      "sections": [
+        {"heading": "The nervous system", "body": "The central nervous system is the brain and spinal cord; the peripheral system is the nerves. The neurone is the unit of the system. Sensory neurones carry impulses to the CNS, motor neurones carry them away, and relay neurones connect the two. A synapse is the gap between neurones, crossed by chemical transmitters."},
+        {"heading": "Reflex action", "body": "A reflex is rapid and automatic and does not involve conscious thought. The pathway is receptor, sensory neurone, relay neurone in the spinal cord, motor neurone, effector. Withdrawing the hand from a hot object is the standard example. A conditioned reflex, such as salivating at the smell of food, is learned."},
+        {"heading": "Hormones", "body": "Insulin from the pancreas lowers blood sugar; glucagon raises it. Adrenaline from the adrenal gland prepares the body for fight or flight. Thyroxine from the thyroid controls metabolic rate; too little causes goitre and cretinism. Oestrogen and testosterone control secondary sexual characteristics."},
+        {"heading": "Plant responses", "body": "A tropism is a growth response to a directional stimulus. Shoots are positively phototropic and negatively geotropic; roots are the opposite. Auxin accumulates on the shaded side of a shoot, making that side grow faster so the shoot bends towards light."}
+      ],
+      "definitions": [
+        {"term": "Reflex action", "meaning": "A rapid, automatic response to a stimulus that does not involve the conscious part of the brain."},
+        {"term": "Synapse", "meaning": "The junction between two neurones across which impulses pass chemically."},
+        {"term": "Tropism", "meaning": "A growth movement of a plant part in response to the direction of a stimulus."}
+      ],
+      "examples": ["Blinking when something approaches the eye is a reflex.", "A seedling on a windowsill bends towards the window.", "A diabetic person may need insulin injections."],
+      "tips": ["Learn the reflex arc in order. Questions often give the pathway with one stage missing.", "Nervous responses are fast and brief; hormonal responses are slower and longer lasting. Comparison questions are common.", "Shoots grow towards light and away from gravity. Roots do the reverse."]
+    },
+    "bio-11": {
+      "objectives": ["Compare sexual and asexual reproduction", "Name the parts of a flower", "Describe reproduction in mammals"],
+      "summary": "Reproduction continues the species. Asexual reproduction needs one parent and gives identical offspring; sexual reproduction needs gametes from two parents and gives variation.",
+      "sections": [
+        {"heading": "Asexual reproduction", "body": "Binary fission occurs in Amoeba and bacteria, budding in yeast and Hydra, spore formation in moulds and ferns, and vegetative propagation by runners, suckers, bulbs, corms and stem cuttings. Offspring are genetically identical to the parent."},
+        {"heading": "The flower", "body": "The sepals protect the bud and the petals attract pollinators. The stamen, made of anther and filament, is the male part and produces pollen. The carpel, made of stigma, style and ovary, is the female part and contains the ovules."},
+        {"heading": "Pollination and fertilisation", "body": "Self pollination transfers pollen within the same flower or plant; cross pollination transfers it to another plant of the same species and increases variation. Insect-pollinated flowers are large, brightly coloured, scented and produce nectar with sticky pollen. Wind-pollinated flowers are small and dull, with feathery stigmas and abundant light pollen. After pollination the pollen tube grows down the style and the male nucleus fuses with the egg."},
+        {"heading": "Reproduction in mammals", "body": "The testes produce sperm and the ovaries produce ova. Fertilisation takes place in the oviduct, and the zygote implants in the uterus wall. The placenta allows the exchange of nutrients, oxygen and wastes between mother and foetus without the two bloodstreams mixing. The amnion and amniotic fluid protect the foetus from shock."}
+      ],
+      "definitions": [
+        {"term": "Pollination", "meaning": "The transfer of pollen grains from the anther to the stigma."},
+        {"term": "Fertilisation", "meaning": "The fusion of a male gamete with a female gamete to form a zygote."},
+        {"term": "Placenta", "meaning": "The organ that allows exchange of materials between the mother and the developing foetus."}
+      ],
+      "examples": ["Cassava is propagated by stem cuttings.", "Maize is wind pollinated; hibiscus is insect pollinated.", "Identical twins arise when one zygote splits."],
+      "tips": ["Pollination is not fertilisation. Pollination is transfer; fertilisation is fusion.", "Learn the two lists of pollination adaptations as opposites and you will not confuse them.", "Fertilisation in humans occurs in the oviduct, not the uterus."]
+    },
+    "bio-12": {
+      "objectives": ["State the conditions for germination", "Distinguish epigeal from hypogeal germination", "Interpret a growth curve"],
+      "summary": "Growth is a permanent increase in size and dry mass. Development is the change in form that goes with it.",
+      "sections": [
+        {"heading": "Conditions for germination", "body": "Water softens the testa and activates enzymes; oxygen is needed for respiration; a suitable temperature allows enzymes to work. Light is not generally required, and many seeds germinate best in darkness. A viable seed must also have completed any dormancy period."},
+        {"heading": "Types of germination", "body": "In epigeal germination the hypocotyl elongates and carries the cotyledons above the soil, as in cowpea and castor oil. In hypogeal germination the epicotyl elongates and the cotyledons remain below the soil, as in maize and beans of the Vicia type."},
+        {"heading": "Growth curves", "body": "Plotting size against time gives an S-shaped or sigmoid curve: a slow lag phase, a rapid exponential phase, a slowing phase and a plateau at maturity. In insects with an exoskeleton the curve is stepwise, because growth in size happens only just after each moult."},
+        {"heading": "Metamorphosis", "body": "Complete metamorphosis passes through egg, larva, pupa and adult, as in butterflies, mosquitoes and houseflies. Incomplete metamorphosis passes through egg, nymph and adult, as in grasshoppers and cockroaches; the nymph resembles a small adult."}
+      ],
+      "definitions": [
+        {"term": "Germination", "meaning": "The development of a seed into a seedling under suitable conditions."},
+        {"term": "Dormancy", "meaning": "A period during which a viable seed does not germinate even in suitable conditions."},
+        {"term": "Metamorphosis", "meaning": "The change in form of an animal from the young stage to the adult."}
+      ],
+      "examples": ["A seed boiled before planting will not germinate because its enzymes are denatured.", "Cowpea shows epigeal germination.", "The mosquito larva and pupa both live in water."],
+      "tips": ["Light is NOT a condition for germination of most seeds. This is a frequent trap.", "Remember epi means above and hypo means below, and apply it to the cotyledons.", "Know one example of each germination type and each metamorphosis type."]
+    },
+    "bio-13": {
+      "objectives": ["Apply Mendel's laws to monohybrid crosses", "Explain sex determination and sex linkage", "Distinguish continuous from discontinuous variation"],
+      "summary": "Genetics explains why offspring resemble their parents and yet differ from them. Mendel worked it out with garden peas long before anyone had seen a gene.",
+      "sections": [
+        {"heading": "Basic terms", "body": "A gene is the unit of inheritance; an allele is one of its alternative forms. A dominant allele shows in the phenotype whenever present; a recessive one shows only when both alleles are recessive. An organism with two identical alleles is homozygous, with two different alleles heterozygous. Genotype is the genetic make-up; phenotype is the appearance."},
+        {"heading": "Monohybrid inheritance", "body": "Crossing two heterozygotes, Tt by Tt, gives TT, Tt, Tt and tt. The genotypic ratio is 1:2:1 and the phenotypic ratio is 3:1. Crossing a heterozygote with a homozygous recessive, Tt by tt, gives a 1:1 ratio. The second cross is the test cross, used to find out whether an individual showing the dominant trait is homozygous or heterozygous."},
+        {"heading": "Sex determination and sex linkage", "body": "Females are XX and males XY. All ova carry X, while sperm carry either X or Y, so the father determines the sex of the child. Genes on the X chromosome, such as those for haemophilia and red-green colour blindness, are sex-linked. Males show these recessive conditions more often because they have only one X chromosome."},
+        {"heading": "Variation", "body": "Continuous variation, such as height and weight, shows a range of values controlled by many genes and influenced by the environment. Discontinuous variation, such as blood group, sex and tongue rolling, falls into distinct categories controlled by one or few genes."}
+      ],
+      "definitions": [
+        {"term": "Allele", "meaning": "One of two or more alternative forms of a gene."},
+        {"term": "Test cross", "meaning": "A cross with a homozygous recessive individual to determine an unknown genotype."},
+        {"term": "Phenotype", "meaning": "The observable characteristics of an organism."}
+      ],
+      "examples": ["Blood group AB shows codominance: both alleles are expressed.", "A colour-blind father cannot pass the condition to his sons.", "Sickle cell anaemia is caused by a recessive allele; carriers are heterozygous."],
+      "tips": ["Always draw a Punnett square. It takes thirty seconds and prevents careless mistakes.", "Learn the two key ratios: 3:1 from a heterozygous cross and 1:1 from a test cross.", "Sex-linked questions almost always concern haemophilia or colour blindness. Be ready for both."]
+    },
+    "bio-14": {
+      "objectives": ["Compare the theories of Lamarck and Darwin", "Describe the evidence for evolution", "Explain natural selection with examples"],
+      "summary": "Evolution is the gradual change in organisms over long periods of time. Darwin explained how it happens: those best suited to their surroundings leave the most offspring.",
+      "sections": [
+        {"heading": "Lamarck and Darwin", "body": "Lamarck proposed that organs used frequently develop while unused ones degenerate, and that these acquired characters are inherited. This is not accepted, because changes in body cells are not passed to gametes. Darwin proposed natural selection: organisms overproduce, variation exists, there is a struggle for existence, the fittest survive and pass on their favourable characteristics."},
+        {"heading": "Evidence for evolution", "body": "Fossils provide the most direct evidence, showing how forms changed through time. Comparative anatomy reveals homologous structures with a common plan but different functions, such as the pentadactyl limb. Vestigial structures such as the human appendix are remnants of organs once useful. Comparative embryology shows similar early embryos, and geographical distribution explains the isolated species of islands."},
+        {"heading": "Natural selection today", "body": "Antibiotic resistance in bacteria and insecticide resistance in mosquitoes are natural selection observed within a human lifetime. A few resistant individuals already exist by chance mutation; the chemical kills the rest; the survivors multiply."}
+      ],
+      "definitions": [
+        {"term": "Natural selection", "meaning": "The process by which organisms better adapted to their environment survive and reproduce more successfully."},
+        {"term": "Homologous structures", "meaning": "Structures with a common origin and basic plan but performing different functions."},
+        {"term": "Vestigial structure", "meaning": "A reduced structure that no longer performs its original function."}
+      ],
+      "examples": ["The forelimbs of humans, whales and bats are homologous.", "The wings of birds and insects are analogous: similar function, different origin.", "Mosquito resistance to insecticides is natural selection in action."],
+      "tips": ["Never say that organisms change deliberately in order to survive. Variation comes first, then selection acts on it.", "Homologous means same origin, different function. Analogous means same function, different origin.", "Fossils are the direct evidence; everything else is indirect."]
+    },
+    "bio-15": {
+      "objectives": ["Define the basic ecological terms", "Construct food chains and webs", "Explain energy flow and ecological pyramids"],
+      "summary": "Ecology studies how organisms interact with each other and with their surroundings. Energy enters as sunlight, flows through feeding relationships, and is lost as heat at every step.",
+      "sections": [
+        {"heading": "Terms", "body": "A population is all the individuals of one species in an area. A community is all the populations living together. An ecosystem is the community plus the non-living environment. A habitat is where an organism lives; a niche is the role it plays there. The biosphere is the part of the earth where life exists."},
+        {"heading": "Feeding relationships", "body": "A food chain shows the transfer of energy from producers to consumers: grass, grasshopper, lizard, hawk. Several interlinked chains form a food web, which is a more realistic picture. Decomposers break down dead matter and return nutrients to the soil."},
+        {"heading": "Energy flow", "body": "Energy flow is one way: it enters from the sun and is lost as heat. Only about ten per cent passes from one trophic level to the next, because most is used in respiration or lost in undigested matter. This is why food chains rarely exceed four or five links."},
+        {"heading": "Ecological pyramids", "body": "A pyramid of numbers counts organisms and may be inverted when one large producer supports many consumers. A pyramid of biomass measures dry mass and is usually upright. A pyramid of energy is always upright, because energy always decreases along the chain."}
+      ],
+      "definitions": [
+        {"term": "Ecosystem", "meaning": "A community of organisms together with the non-living components of their environment."},
+        {"term": "Trophic level", "meaning": "The position an organism occupies in a food chain."},
+        {"term": "Niche", "meaning": "The role and position of an organism in its habitat."}
+      ],
+      "examples": ["In a pond, phytoplankton are producers and small fish are secondary consumers.", "A single mango tree supporting thousands of insects gives an inverted pyramid of numbers.", "Termites and fungi are important decomposers in savanna soils."],
+      "tips": ["Count trophic levels carefully: the producer is always the first.", "Energy pyramids are never inverted. Number pyramids sometimes are.", "Arrows in a food chain point in the direction energy flows, that is, towards the feeder."]
+    },
+    "bio-16": {
+      "objectives": ["Describe the carbon and nitrogen cycles", "Classify biological associations", "Relate adaptations to habitat"],
+      "summary": "Matter, unlike energy, is recycled. The same nitrogen atoms have passed through countless organisms. Associations between species shape every community.",
+      "sections": [
+        {"heading": "The carbon cycle", "body": "Carbon dioxide is removed from the air by photosynthesis and returned by respiration, decay and combustion. Burning fossil fuels returns carbon locked away for millions of years, raising atmospheric carbon dioxide."},
+        {"heading": "The nitrogen cycle", "body": "Nitrogen fixation converts atmospheric nitrogen into usable compounds, by Rhizobium in the root nodules of legumes, by free-living Azotobacter, and by lightning. Ammonification releases ammonia from dead matter. Nitrification converts ammonia to nitrites by Nitrosomonas and nitrites to nitrates by Nitrobacter. Denitrification returns nitrogen to the atmosphere."},
+        {"heading": "Associations", "body": "In mutualism both partners benefit, as in lichens and in Rhizobium with legumes. In commensalism one benefits and the other is unaffected, as with epiphytes on tree branches. In parasitism one benefits at the host's expense, as with tapeworms. Predation, competition and saprophytism complete the picture."},
+        {"heading": "Adaptation to habitat", "body": "Xerophytes such as cactus have thick cuticles, sunken stomata and reduced leaves. Hydrophytes such as water lettuce have air spaces for buoyancy and reduced root systems. Halophytes in salty swamps, such as mangroves, have breathing roots."}
+      ],
+      "definitions": [
+        {"term": "Nitrogen fixation", "meaning": "The conversion of atmospheric nitrogen into nitrogen compounds that plants can use."},
+        {"term": "Mutualism", "meaning": "An association between two organisms in which both benefit."},
+        {"term": "Xerophyte", "meaning": "A plant adapted to survive in very dry conditions."}
+      ],
+      "examples": ["Planting cowpea or groundnut enriches soil nitrogen because of Rhizobium.", "A tapeworm in the human intestine is a parasite.", "Mangrove trees have pneumatophores for gaseous exchange in waterlogged mud."],
+      "tips": ["Learn the nitrogen cycle bacteria by name. Nitrosomonas makes nitrites, Nitrobacter makes nitrates.", "Denitrification is the reverse of fixation. Do not mix them up.", "Match each plant adaptation to the problem it solves."]
+    },
+    "bio-17": {
+      "objectives": ["Classify natural resources", "Describe the causes and effects of pollution", "Explain conservation measures"],
+      "summary": "Natural resources support human life, but they can be used faster than they are replaced. Conservation is the wise use of resources so that they remain available.",
+      "sections": [
+        {"heading": "Natural resources", "body": "Renewable resources such as forests, water, wildlife and solar energy can be replaced within a human lifetime if managed properly. Non-renewable resources such as crude oil, coal, natural gas and mineral ores took millions of years to form and cannot be replaced once used."},
+        {"heading": "Pollution", "body": "Air pollution from carbon monoxide, sulphur dioxide and oxides of nitrogen causes respiratory disease and acid rain. Carbon dioxide contributes to the greenhouse effect. Water pollution from sewage, industrial effluent and oil spillage kills aquatic life. Soil pollution from excess fertiliser and pesticide reduces fertility. Noise pollution damages hearing and causes stress."},
+        {"heading": "Conservation measures", "body": "Establishing game reserves and national parks protects wildlife and habitats. Afforestation replaces felled trees. Crop rotation and the use of organic manure maintain soil fertility. Laws against indiscriminate hunting, bush burning and the dumping of waste support all of these. Recycling reduces pressure on resources."},
+        {"heading": "Human population", "body": "Rapid population growth increases demand for housing, food, water, schools and hospitals, and increases waste and pollution. Education, improved healthcare and family planning help to manage it."}
+      ],
+      "definitions": [
+        {"term": "Conservation", "meaning": "The careful management and protection of natural resources to prevent their depletion."},
+        {"term": "Pollution", "meaning": "The introduction of harmful substances into the environment."},
+        {"term": "Afforestation", "meaning": "The planting of trees in an area where there was previously no forest."}
+      ],
+      "examples": ["Oil spillage in the Niger Delta damages fisheries and farmland.", "Yankari Game Reserve protects wildlife in Nigeria.", "Bush burning destroys soil organisms and encourages erosion."],
+      "tips": ["Learn which resources are renewable. Forests are renewable; crude oil is not.", "Link each pollutant to its specific effect. Sulphur dioxide to acid rain, carbon dioxide to the greenhouse effect, carbon monoxide to the blood.", "Nigerian examples make strong answers in longer questions."]
+    },
+    "bio-18": {
+      "objectives": ["Identify groups of microorganisms", "State their beneficial and harmful effects", "Describe types of immunity"],
+      "summary": "Microorganisms are too small to see without a microscope. Most are harmless or useful, and only a minority cause disease.",
+      "sections": [
+        {"heading": "Groups", "body": "Bacteria are prokaryotes classified by shape: cocci are spherical, bacilli rod-shaped, spirilla spiral and vibrios comma-shaped. Viruses are not fully living: they have no cells and reproduce only inside a host. Fungi include yeasts and moulds, and protozoa include Amoeba, Paramecium and Plasmodium."},
+        {"heading": "Beneficial microorganisms", "body": "Yeast ferments sugars in brewing and baking. Lactobacillus turns milk into yoghurt. Rhizobium fixes nitrogen in legume root nodules. Decomposers recycle nutrients. Penicillium produces penicillin, and many bacteria are used in sewage treatment."},
+        {"heading": "Diseases and vectors", "body": "Bacterial diseases include cholera, tuberculosis, typhoid and tetanus. Viral diseases include measles, poliomyelitis, hepatitis and HIV infection. Malaria is caused by the protozoan Plasmodium and transmitted by the female Anopheles mosquito; sleeping sickness is caused by Trypanosoma and transmitted by the tsetse fly. The housefly spreads cholera and typhoid mechanically."},
+        {"heading": "Immunity", "body": "Natural active immunity follows recovery from a disease. Artificial active immunity follows vaccination. Natural passive immunity comes from the mother through the placenta or breast milk. Artificial passive immunity comes from an injection of ready-made antibodies."}
+      ],
+      "definitions": [
+        {"term": "Pathogen", "meaning": "A microorganism that causes disease."},
+        {"term": "Vector", "meaning": "An organism that transmits a pathogen from one host to another."},
+        {"term": "Vaccine", "meaning": "A preparation of weakened or killed pathogens used to stimulate immunity."}
+      ],
+      "examples": ["Penicillin, the first antibiotic, is obtained from a mould.", "Antibiotics do not cure measles because measles is viral.", "Sleeping with a treated net prevents malaria by stopping mosquito bites."],
+      "tips": ["Know which common diseases are bacterial and which are viral. It is asked almost every year.", "Only the female Anopheles mosquito transmits malaria, because only she takes blood.", "Active immunity is made by your own body; passive immunity is received ready-made."]
+    }
+  }
+}

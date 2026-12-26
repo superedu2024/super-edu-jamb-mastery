@@ -1,0 +1,202 @@
+{
+  "meta": {
+    "edition": "2027",
+    "organisation": "Super Edu",
+    "note": "Topic structure follows the published JAMB UTME syllabus for Biology and Chemistry. Super Edu is an independent educational platform and is not affiliated with, approved by, or endorsed by JAMB. Always check the current syllabus at ibass.jamb.gov.ng/e-syllabus before your examination.",
+    "reference": "https://ibass.jamb.gov.ng/e-syllabus"
+  },
+  "biology": {
+    "name": "Biology",
+    "icon": "biology",
+    "description": "The study of living things: how they are built, how they work, how they relate to one another and how they change over time.",
+    "topics": [
+      {
+        "id": "bio-01",
+        "title": "Living and Non-Living Things",
+        "subtopics": ["Characteristics of living things", "Differences between plants and animals", "Classification of living things", "Five kingdoms"]
+      },
+      {
+        "id": "bio-02",
+        "title": "Cell Structure and Function",
+        "subtopics": ["The cell as a living unit", "Plant and animal cells", "Cell organelles", "Cell theory"]
+      },
+      {
+        "id": "bio-03",
+        "title": "Cell Division and the Cell Cycle",
+        "subtopics": ["Mitosis", "Meiosis", "Significance of cell division"]
+      },
+      {
+        "id": "bio-04",
+        "title": "Movement of Substances Across Membranes",
+        "subtopics": ["Diffusion", "Osmosis", "Active transport", "Plasmolysis and turgidity"]
+      },
+      {
+        "id": "bio-05",
+        "title": "Nutrition",
+        "subtopics": ["Photosynthesis", "Modes of nutrition", "Classes of food", "Digestive enzymes", "Mammalian digestive system"]
+      },
+      {
+        "id": "bio-06",
+        "title": "Transport in Living Organisms",
+        "subtopics": ["Xylem and phloem", "Transpiration", "Blood and circulation", "The mammalian heart"]
+      },
+      {
+        "id": "bio-07",
+        "title": "Respiration",
+        "subtopics": ["Aerobic respiration", "Anaerobic respiration", "Respiratory organs", "Gaseous exchange"]
+      },
+      {
+        "id": "bio-08",
+        "title": "Excretion and Homeostasis",
+        "subtopics": ["Excretory organs", "The kidney and nephron", "Osmoregulation", "Temperature regulation"]
+      },
+      {
+        "id": "bio-09",
+        "title": "Support and Movement",
+        "subtopics": ["Skeleton and skeletal materials", "Types of joints", "Muscles", "Support in plants"]
+      },
+      {
+        "id": "bio-10",
+        "title": "Coordination and Control",
+        "subtopics": ["Nervous system", "Reflex action", "Sense organs", "Hormones in animals", "Plant hormones and tropisms"]
+      },
+      {
+        "id": "bio-11",
+        "title": "Reproduction",
+        "subtopics": ["Asexual reproduction", "Reproduction in flowering plants", "Pollination and fertilisation", "Reproduction in mammals"]
+      },
+      {
+        "id": "bio-12",
+        "title": "Growth and Development",
+        "subtopics": ["Germination", "Growth curves", "Metamorphosis"]
+      },
+      {
+        "id": "bio-13",
+        "title": "Heredity and Variation",
+        "subtopics": ["Mendel's work", "Monohybrid inheritance", "Sex determination", "Sex-linked traits", "Variation", "Applications of genetics"]
+      },
+      {
+        "id": "bio-14",
+        "title": "Evolution",
+        "subtopics": ["Evidence of evolution", "Lamarck and Darwin", "Natural selection", "Adaptation"]
+      },
+      {
+        "id": "bio-15",
+        "title": "Ecology: Concepts and Energy Flow",
+        "subtopics": ["Ecological terms", "Food chains and webs", "Energy flow", "Ecological pyramids"]
+      },
+      {
+        "id": "bio-16",
+        "title": "Ecology: Cycles, Associations and Factors",
+        "subtopics": ["Nutrient cycles", "Symbiosis and other associations", "Abiotic and biotic factors", "Adaptation to habitats"]
+      },
+      {
+        "id": "bio-17",
+        "title": "Conservation and the Environment",
+        "subtopics": ["Natural resources", "Pollution", "Conservation measures", "Human population"]
+      },
+      {
+        "id": "bio-18",
+        "title": "Microorganisms and Disease",
+        "subtopics": ["Types of microorganisms", "Beneficial microorganisms", "Diseases and vectors", "Immunity"]
+      }
+    ]
+  },
+  "chemistry": {
+    "name": "Chemistry",
+    "icon": "chemistry",
+    "description": "The study of matter: what substances are made of, how they behave, and how they change into one another.",
+    "topics": [
+      {
+        "id": "chm-01",
+        "title": "Separation of Mixtures and Purification",
+        "subtopics": ["Pure and impure substances", "Filtration and crystallisation", "Distillation and chromatography", "Criteria for purity"]
+      },
+      {
+        "id": "chm-02",
+        "title": "Elements, Compounds and Mixtures",
+        "subtopics": ["Differences between compounds and mixtures", "Laws of chemical combination", "Chemical symbols and formulae"]
+      },
+      {
+        "id": "chm-03",
+        "title": "Atomic Structure and Bonding",
+        "subtopics": ["Atoms, protons, neutrons and electrons", "Electron configuration", "Isotopes", "Ionic, covalent and metallic bonding", "Hydrogen bonding"]
+      },
+      {
+        "id": "chm-04",
+        "title": "The Periodic Table",
+        "subtopics": ["Periods and groups", "Periodic trends", "Metals and non-metals", "Transition elements"]
+      },
+      {
+        "id": "chm-05",
+        "title": "Mole Concept and Stoichiometry",
+        "subtopics": ["Relative atomic mass", "The mole", "Molar volume", "Empirical and molecular formulae", "Reacting masses and volumes"]
+      },
+      {
+        "id": "chm-06",
+        "title": "States of Matter and the Gas Laws",
+        "subtopics": ["Kinetic theory", "Boyle's law", "Charles's law", "General gas equation", "Graham's law of diffusion"]
+      },
+      {
+        "id": "chm-07",
+        "title": "Solutions and Solubility",
+        "subtopics": ["Concentration", "Solubility curves", "Standard solutions", "Volumetric analysis"]
+      },
+      {
+        "id": "chm-08",
+        "title": "Acids, Bases and Salts",
+        "subtopics": ["Properties of acids and bases", "pH and indicators", "Neutralisation", "Preparation of salts", "Hydrolysis of salts"]
+      },
+      {
+        "id": "chm-09",
+        "title": "Oxidation and Reduction",
+        "subtopics": ["Oxidation numbers", "Redox reactions", "Oxidising and reducing agents", "Balancing redox equations"]
+      },
+      {
+        "id": "chm-10",
+        "title": "Electrolysis and Electrochemistry",
+        "subtopics": ["Electrolytes", "Products of electrolysis", "Faraday's laws", "Electrochemical cells", "Corrosion"]
+      },
+      {
+        "id": "chm-11",
+        "title": "Energy Changes in Reactions",
+        "subtopics": ["Exothermic and endothermic reactions", "Enthalpy change", "Heat of combustion and neutralisation", "Entropy and spontaneity"]
+      },
+      {
+        "id": "chm-12",
+        "title": "Rates of Reaction",
+        "subtopics": ["Factors affecting rate", "Collision theory", "Catalysts", "Activation energy"]
+      },
+      {
+        "id": "chm-13",
+        "title": "Chemical Equilibrium",
+        "subtopics": ["Reversible reactions", "Le Chatelier's principle", "Equilibrium constant", "Industrial applications"]
+      },
+      {
+        "id": "chm-14",
+        "title": "Non-Metals and Their Compounds",
+        "subtopics": ["Hydrogen", "Oxygen and sulphur", "Nitrogen and its compounds", "Halogens", "Carbon and its oxides"]
+      },
+      {
+        "id": "chm-15",
+        "title": "Metals and Their Compounds",
+        "subtopics": ["Alkali and alkaline earth metals", "Aluminium, iron, zinc and copper", "Extraction of metals", "Alloys"]
+      },
+      {
+        "id": "chm-16",
+        "title": "Organic Chemistry: Hydrocarbons",
+        "subtopics": ["Alkanes", "Alkenes and alkynes", "Isomerism", "Petroleum and cracking", "Benzene"]
+      },
+      {
+        "id": "chm-17",
+        "title": "Organic Chemistry: Functional Groups",
+        "subtopics": ["Alkanols", "Alkanoic acids", "Alkanoates and esters", "Soaps and detergents", "Polymers"]
+      },
+      {
+        "id": "chm-18",
+        "title": "Chemistry and Industry",
+        "subtopics": ["Chemical industries in Nigeria", "Fertilisers", "Water treatment", "Environmental pollution"]
+      }
+    ]
+  }
+}

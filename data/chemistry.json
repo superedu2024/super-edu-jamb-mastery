@@ -1,0 +1,1608 @@
+{
+ "subject": "Chemistry",
+ "edition": "2027",
+ "author": "Super Edu",
+ "note": "Original questions written for Super Edu against the JAMB UTME Chemistry syllabus. These are not past examination questions and are not reproduced from any examination body.",
+ "questions": [
+  {
+   "id": "CHM-001",
+   "topic": "chm-01",
+   "subtopic": "Filtration and crystallisation",
+   "difficulty": "easy",
+   "question": "The most suitable method for separating a mixture of sand and water is",
+   "options": {
+    "A": "evaporation",
+    "B": "sublimation",
+    "C": "filtration",
+    "D": "chromatography"
+   },
+   "answer": "C",
+   "explanation": "Sand is insoluble in water, so it remains on the filter paper as residue while the water passes through as filtrate.",
+   "objective": "Select appropriate methods for separating mixtures."
+  },
+  {
+   "id": "CHM-002",
+   "topic": "chm-01",
+   "subtopic": "Distillation and chromatography",
+   "difficulty": "medium",
+   "question": "Which method would you use to obtain pure water from sea water?",
+   "options": {
+    "A": "Magnetic separation",
+    "B": "Simple distillation",
+    "C": "Decantation",
+    "D": "Filtration"
+   },
+   "answer": "B",
+   "explanation": "The dissolved salts are not removed by filtration. In simple distillation the water boils off, leaving the salts behind, and the vapour is condensed back to pure water.",
+   "objective": "Apply distillation to the purification of liquids."
+  },
+  {
+   "id": "CHM-003",
+   "topic": "chm-01",
+   "subtopic": "Distillation and chromatography",
+   "difficulty": "medium",
+   "question": "Fractional distillation is used to separate a mixture of two liquids that are",
+   "options": {
+    "A": "immiscible",
+    "B": "of the same boiling point",
+    "C": "both solids at room temperature",
+    "D": "miscible with different boiling points"
+   },
+   "answer": "D",
+   "explanation": "Fractional distillation separates miscible liquids whose boiling points differ. The fractionating column allows repeated vaporisation and condensation, improving the separation.",
+   "objective": "Distinguish between simple and fractional distillation."
+  },
+  {
+   "id": "CHM-004",
+   "topic": "chm-01",
+   "subtopic": "Criteria for purity",
+   "difficulty": "medium",
+   "question": "A pure solid substance is characterised by",
+   "options": {
+    "A": "an inability to dissolve",
+    "B": "a wide melting range",
+    "C": "a variable composition",
+    "D": "a sharp, fixed melting point"
+   },
+   "answer": "D",
+   "explanation": "A pure solid melts sharply at one fixed temperature. Impurities lower the melting point and spread it over a range.",
+   "objective": "State the criteria for determining purity."
+  },
+  {
+   "id": "CHM-005",
+   "topic": "chm-01",
+   "subtopic": "Pure and impure substances",
+   "difficulty": "hard",
+   "question": "A mixture of iodine and sodium chloride is best separated by",
+   "options": {
+    "A": "sublimation",
+    "B": "fractional crystallisation",
+    "C": "filtration",
+    "D": "decantation"
+   },
+   "answer": "A",
+   "explanation": "Iodine sublimes on heating, changing directly from solid to vapour, and can be condensed elsewhere as pure crystals. Sodium chloride does not sublime and remains behind.",
+   "objective": "Apply sublimation to the separation of mixtures."
+  },
+  {
+   "id": "CHM-006",
+   "topic": "chm-02",
+   "subtopic": "Differences between compounds and mixtures",
+   "difficulty": "easy",
+   "question": "Which of the following is a compound?",
+   "options": {
+    "A": "Sea water",
+    "B": "Air",
+    "C": "Brass",
+    "D": "Water"
+   },
+   "answer": "D",
+   "explanation": "Water consists of hydrogen and oxygen chemically combined in a fixed ratio. Air, brass and sea water are mixtures of variable composition.",
+   "objective": "Distinguish between elements, compounds and mixtures."
+  },
+  {
+   "id": "CHM-007",
+   "topic": "chm-02",
+   "subtopic": "Laws of chemical combination",
+   "difficulty": "medium",
+   "question": "The law of conservation of mass states that in a chemical reaction, matter is",
+   "options": {
+    "A": "neither created nor destroyed",
+    "B": "created",
+    "C": "destroyed",
+    "D": "converted into energy"
+   },
+   "answer": "A",
+   "explanation": "The total mass of the reactants equals the total mass of the products. Atoms are only rearranged during an ordinary chemical reaction.",
+   "objective": "State and apply the laws of chemical combination."
+  },
+  {
+   "id": "CHM-008",
+   "topic": "chm-02",
+   "subtopic": "Laws of chemical combination",
+   "difficulty": "hard",
+   "question": "Two oxides of an element contain 50% and 60% oxygen by mass respectively. This observation illustrates the law of",
+   "options": {
+    "A": "definite proportions",
+    "B": "conservation of mass",
+    "C": "mass action",
+    "D": "multiple proportions"
+   },
+   "answer": "D",
+   "explanation": "The law of multiple proportions applies when the same two elements combine in more than one ratio to form different compounds.",
+   "objective": "Identify which law of chemical combination applies to given data."
+  },
+  {
+   "id": "CHM-009",
+   "topic": "chm-03",
+   "subtopic": "Atoms, protons, neutrons and electrons",
+   "difficulty": "easy",
+   "question": "The particle in an atom that carries no electrical charge is the",
+   "options": {
+    "A": "ion",
+    "B": "electron",
+    "C": "proton",
+    "D": "neutron"
+   },
+   "answer": "D",
+   "explanation": "Protons are positively charged, electrons negatively charged, and neutrons carry no charge. All three are subatomic particles, with protons and neutrons in the nucleus.",
+   "objective": "Describe the charges and locations of subatomic particles."
+  },
+  {
+   "id": "CHM-010",
+   "topic": "chm-03",
+   "subtopic": "Isotopes",
+   "difficulty": "medium",
+   "question": "Isotopes of an element have the same number of",
+   "options": {
+    "A": "neutrons",
+    "B": "nucleons",
+    "C": "mass numbers",
+    "D": "protons"
+   },
+   "answer": "D",
+   "explanation": "Isotopes are atoms of the same element, so they have the same atomic number (number of protons) but different numbers of neutrons and therefore different mass numbers.",
+   "objective": "Define isotopy in terms of subatomic particles."
+  },
+  {
+   "id": "CHM-011",
+   "topic": "chm-03",
+   "subtopic": "Electron configuration",
+   "difficulty": "medium",
+   "question": "The electron configuration of an element with atomic number 17 is",
+   "options": {
+    "A": "2, 8, 7",
+    "B": "2, 8, 8",
+    "C": "2, 7, 8",
+    "D": "2, 8, 6"
+   },
+   "answer": "A",
+   "explanation": "Seventeen electrons fill the shells in the order 2, then 8, leaving 7 in the third shell. The element is chlorine, a Group VII element.",
+   "objective": "Write the electron configuration of the first twenty elements."
+  },
+  {
+   "id": "CHM-012",
+   "topic": "chm-03",
+   "subtopic": "Ionic, covalent and metallic bonding",
+   "difficulty": "medium",
+   "question": "The bond formed when electrons are transferred from a metal atom to a non-metal atom is",
+   "options": {
+    "A": "metallic",
+    "B": "covalent",
+    "C": "dative",
+    "D": "ionic"
+   },
+   "answer": "D",
+   "explanation": "The metal loses electrons to form a cation and the non-metal gains them to form an anion. The electrostatic attraction between these oppositely charged ions is the ionic bond.",
+   "objective": "Relate the type of bond formed to the elements involved."
+  },
+  {
+   "id": "CHM-013",
+   "topic": "chm-03",
+   "subtopic": "Hydrogen bonding",
+   "difficulty": "hard",
+   "question": "Water has an unusually high boiling point for a molecule of its size because of",
+   "options": {
+    "A": "ionic bonding between its molecules",
+    "B": "its covalent bonds being very strong",
+    "C": "hydrogen bonding between its molecules",
+    "D": "the presence of free electrons"
+   },
+   "answer": "C",
+   "explanation": "Hydrogen bonds between the slightly positive hydrogen of one molecule and the lone pair on the oxygen of another must be overcome during boiling, requiring extra energy.",
+   "objective": "Explain the effect of hydrogen bonding on physical properties."
+  },
+  {
+   "id": "CHM-014",
+   "topic": "chm-03",
+   "subtopic": "Atoms, protons, neutrons and electrons",
+   "difficulty": "medium",
+   "question": "An atom of an element has 11 protons and 12 neutrons. Its mass number is",
+   "options": {
+    "A": "23",
+    "B": "11",
+    "C": "1",
+    "D": "12"
+   },
+   "answer": "A",
+   "explanation": "The mass number is the total of protons and neutrons: 11 + 12 = 23. The element is sodium.",
+   "objective": "Calculate mass number from subatomic particle counts."
+  },
+  {
+   "id": "CHM-015",
+   "topic": "chm-04",
+   "subtopic": "Periods and groups",
+   "difficulty": "easy",
+   "question": "Elements in the same group of the periodic table have the same number of",
+   "options": {
+    "A": "protons",
+    "B": "energy levels",
+    "C": "outermost electrons",
+    "D": "neutrons"
+   },
+   "answer": "C",
+   "explanation": "Group number corresponds to the number of valence electrons, which is why members of a group show similar chemical properties. Period number corresponds to the number of shells.",
+   "objective": "Relate position in the periodic table to electron configuration."
+  },
+  {
+   "id": "CHM-016",
+   "topic": "chm-04",
+   "subtopic": "Periodic trends",
+   "difficulty": "medium",
+   "question": "Across a period from left to right in the periodic table, atomic radius generally",
+   "options": {
+    "A": "increases",
+    "B": "increases then decreases",
+    "C": "decreases",
+    "D": "remains constant"
+   },
+   "answer": "C",
+   "explanation": "Nuclear charge increases across a period while electrons are added to the same shell, so the stronger attraction pulls the electrons closer and the atom becomes smaller.",
+   "objective": "Explain periodic trends in atomic properties."
+  },
+  {
+   "id": "CHM-017",
+   "topic": "chm-04",
+   "subtopic": "Metals and non-metals",
+   "difficulty": "medium",
+   "question": "Elements of Group VIII (Group 0) are unreactive because they",
+   "options": {
+    "A": "have completely filled outermost shells",
+    "B": "are all gases",
+    "C": "have no electrons",
+    "D": "have very large atoms"
+   },
+   "answer": "A",
+   "explanation": "The noble gases have a stable octet (or duplet in helium) in their outermost shell, so they have no tendency to gain, lose or share electrons.",
+   "objective": "Relate chemical inertness to electron configuration."
+  },
+  {
+   "id": "CHM-018",
+   "topic": "chm-04",
+   "subtopic": "Transition elements",
+   "difficulty": "hard",
+   "question": "Which of the following is NOT a characteristic property of transition elements?",
+   "options": {
+    "A": "Variable oxidation states",
+    "B": "Very low melting points",
+    "C": "Catalytic activity",
+    "D": "Formation of coloured compounds"
+   },
+   "answer": "B",
+   "explanation": "Transition metals have high melting points because of strong metallic bonding. Coloured compounds, variable oxidation states and catalytic activity are all typical of them.",
+   "objective": "State the characteristic properties of transition elements."
+  },
+  {
+   "id": "CHM-019",
+   "topic": "chm-05",
+   "subtopic": "The mole",
+   "difficulty": "easy",
+   "question": "The number of particles in one mole of a substance is approximately",
+   "options": {
+    "A": "6.02 x 10^23",
+    "B": "6.02 x 10^22",
+    "C": "3.01 x 10^23",
+    "D": "1.60 x 10^19"
+   },
+   "answer": "A",
+   "explanation": "Avogadro's number, 6.02 x 10^23, is the number of particles in one mole of any substance.",
+   "objective": "State and use Avogadro's number."
+  },
+  {
+   "id": "CHM-020",
+   "topic": "chm-05",
+   "subtopic": "The mole",
+   "difficulty": "medium",
+   "question": "How many moles are present in 44 g of carbon dioxide? (C = 12, O = 16)",
+   "options": {
+    "A": "0.5 mol",
+    "B": "1.0 mol",
+    "C": "2.0 mol",
+    "D": "4.0 mol"
+   },
+   "answer": "B",
+   "explanation": "The molar mass of CO2 is 12 + (2 x 16) = 44 g/mol. Number of moles = mass divided by molar mass = 44/44 = 1 mole.",
+   "objective": "Calculate the number of moles from mass."
+  },
+  {
+   "id": "CHM-021",
+   "topic": "chm-05",
+   "subtopic": "Molar volume",
+   "difficulty": "medium",
+   "question": "What volume will 0.5 mole of a gas occupy at standard temperature and pressure? (Molar volume = 22.4 dm3)",
+   "options": {
+    "A": "5.6 dm3",
+    "B": "11.2 dm3",
+    "C": "22.4 dm3",
+    "D": "44.8 dm3"
+   },
+   "answer": "B",
+   "explanation": "Volume = number of moles x molar volume = 0.5 x 22.4 = 11.2 dm3.",
+   "objective": "Use molar volume in gas calculations."
+  },
+  {
+   "id": "CHM-022",
+   "topic": "chm-05",
+   "subtopic": "Empirical and molecular formulae",
+   "difficulty": "hard",
+   "question": "A compound contains 40% carbon, 6.7% hydrogen and 53.3% oxygen by mass. Its empirical formula is (C = 12, H = 1, O = 16)",
+   "options": {
+    "A": "CHO",
+    "B": "C2H4O2",
+    "C": "CH3O",
+    "D": "CH2O"
+   },
+   "answer": "D",
+   "explanation": "Dividing by atomic masses gives C: 40/12 = 3.33, H: 6.7/1 = 6.7, O: 53.3/16 = 3.33. Dividing by the smallest, 3.33, gives the ratio 1 : 2 : 1, so the empirical formula is CH2O.",
+   "objective": "Determine empirical formula from percentage composition."
+  },
+  {
+   "id": "CHM-023",
+   "topic": "chm-05",
+   "subtopic": "Reacting masses and volumes",
+   "difficulty": "hard",
+   "question": "In the reaction 2H2 + O2 gives 2H2O, how many moles of water are produced from 4 moles of hydrogen with excess oxygen?",
+   "options": {
+    "A": "2 moles",
+    "B": "4 moles",
+    "C": "6 moles",
+    "D": "8 moles"
+   },
+   "answer": "B",
+   "explanation": "The equation shows that 2 moles of hydrogen produce 2 moles of water, a 1:1 ratio. So 4 moles of hydrogen produce 4 moles of water.",
+   "objective": "Use balanced equations in stoichiometric calculations."
+  },
+  {
+   "id": "CHM-024",
+   "topic": "chm-06",
+   "subtopic": "Boyle's law",
+   "difficulty": "medium",
+   "question": "Boyle's law states that at constant temperature, the volume of a fixed mass of gas is",
+   "options": {
+    "A": "equal to its pressure",
+    "B": "inversely proportional to its pressure",
+    "C": "directly proportional to its pressure",
+    "D": "independent of its pressure"
+   },
+   "answer": "B",
+   "explanation": "Boyle's law gives PV = constant. As pressure increases the volume decreases proportionately, provided temperature and mass are unchanged.",
+   "objective": "State and apply Boyle's law."
+  },
+  {
+   "id": "CHM-025",
+   "topic": "chm-06",
+   "subtopic": "Charles's law",
+   "difficulty": "medium",
+   "question": "A gas occupies 300 cm3 at 27 degrees Celsius. What volume will it occupy at 127 degrees Celsius if the pressure is constant?",
+   "options": {
+    "A": "200 cm3",
+    "B": "300 cm3",
+    "C": "400 cm3",
+    "D": "600 cm3"
+   },
+   "answer": "C",
+   "explanation": "Convert to kelvin: 300 K and 400 K. By Charles's law V1/T1 = V2/T2, so V2 = 300 x 400/300 = 400 cm3.",
+   "objective": "Apply Charles's law using the kelvin scale."
+  },
+  {
+   "id": "CHM-026",
+   "topic": "chm-06",
+   "subtopic": "Graham's law of diffusion",
+   "difficulty": "hard",
+   "question": "According to Graham's law, the rate of diffusion of a gas is inversely proportional to the",
+   "options": {
+    "A": "its molar mass",
+    "B": "square of its molar mass",
+    "C": "square of its density",
+    "D": "square root of its density"
+   },
+   "answer": "D",
+   "explanation": "Graham's law states that the rate of diffusion is inversely proportional to the square root of the density, or equivalently of the molar mass. Lighter gases therefore diffuse faster.",
+   "objective": "State and apply Graham's law of diffusion."
+  },
+  {
+   "id": "CHM-027",
+   "topic": "chm-06",
+   "subtopic": "Kinetic theory",
+   "difficulty": "medium",
+   "question": "The change of a solid directly into vapour without passing through the liquid state is called",
+   "options": {
+    "A": "evaporation",
+    "B": "sublimation",
+    "C": "fusion",
+    "D": "condensation"
+   },
+   "answer": "B",
+   "explanation": "Sublimation occurs in substances such as iodine, ammonium chloride and solid carbon dioxide.",
+   "objective": "Describe changes of state."
+  },
+  {
+   "id": "CHM-028",
+   "topic": "chm-07",
+   "subtopic": "Concentration",
+   "difficulty": "medium",
+   "question": "What is the molar concentration of a solution containing 4 g of sodium hydroxide in 500 cm3 of solution? (NaOH = 40)",
+   "options": {
+    "A": "0.1 mol/dm3",
+    "B": "0.2 mol/dm3",
+    "C": "0.4 mol/dm3",
+    "D": "1.0 mol/dm3"
+   },
+   "answer": "B",
+   "explanation": "Moles of NaOH = 4/40 = 0.1 mol. Volume = 500 cm3 = 0.5 dm3. Concentration = 0.1/0.5 = 0.2 mol/dm3.",
+   "objective": "Calculate molar concentration of solutions."
+  },
+  {
+   "id": "CHM-029",
+   "topic": "chm-07",
+   "subtopic": "Solubility curves",
+   "difficulty": "medium",
+   "question": "The solubility of most solids in water generally",
+   "options": {
+    "A": "decreases with increasing temperature",
+    "B": "depends only on pressure",
+    "C": "is unaffected by temperature",
+    "D": "increases with increasing temperature"
+   },
+   "answer": "D",
+   "explanation": "Dissolution of most solids is endothermic, so raising the temperature increases solubility. Gases behave in the opposite way and become less soluble as temperature rises.",
+   "objective": "Interpret solubility curves."
+  },
+  {
+   "id": "CHM-030",
+   "topic": "chm-07",
+   "subtopic": "Standard solutions",
+   "difficulty": "hard",
+   "question": "A standard solution is one whose",
+   "options": {
+    "A": "concentration is accurately known",
+    "B": "pH is exactly 7",
+    "C": "volume is exactly 1 dm3",
+    "D": "temperature is kept at 25 degrees Celsius"
+   },
+   "answer": "A",
+   "explanation": "A standard solution has an accurately known concentration, usually made by dissolving a weighed mass of a primary standard in a known volume of solvent.",
+   "objective": "Define a standard solution and its role in titration."
+  },
+  {
+   "id": "CHM-031",
+   "topic": "chm-08",
+   "subtopic": "Properties of acids and bases",
+   "difficulty": "easy",
+   "question": "An acid turns blue litmus paper",
+   "options": {
+    "A": "yellow",
+    "B": "green",
+    "C": "colourless",
+    "D": "red"
+   },
+   "answer": "D",
+   "explanation": "Acids turn blue litmus red, while bases turn red litmus blue. This is the simplest test for distinguishing them.",
+   "objective": "Describe the use of indicators to identify acids and bases."
+  },
+  {
+   "id": "CHM-032",
+   "topic": "chm-08",
+   "subtopic": "pH and indicators",
+   "difficulty": "medium",
+   "question": "A solution with a pH of 3 is",
+   "options": {
+    "A": "neutral",
+    "B": "acidic",
+    "C": "strongly basic",
+    "D": "weakly basic"
+   },
+   "answer": "B",
+   "explanation": "pH below 7 indicates an acidic solution, pH 7 is neutral and above 7 is basic. A pH of 3 is distinctly acidic.",
+   "objective": "Interpret the pH scale."
+  },
+  {
+   "id": "CHM-033",
+   "topic": "chm-08",
+   "subtopic": "Neutralisation",
+   "difficulty": "medium",
+   "question": "The reaction between an acid and a base to form salt and water only is called",
+   "options": {
+    "A": "neutralisation",
+    "B": "oxidation",
+    "C": "hydrolysis",
+    "D": "polymerisation"
+   },
+   "answer": "A",
+   "explanation": "In neutralisation the hydrogen ions from the acid combine with hydroxide ions from the base to form water, while the remaining ions form the salt.",
+   "objective": "Define neutralisation and write its equations."
+  },
+  {
+   "id": "CHM-034",
+   "topic": "chm-08",
+   "subtopic": "Preparation of salts",
+   "difficulty": "medium",
+   "question": "Which of the following salts is insoluble in water?",
+   "options": {
+    "A": "Potassium nitrate",
+    "B": "Sodium chloride",
+    "C": "Barium sulphate",
+    "D": "Ammonium chloride"
+   },
+   "answer": "C",
+   "explanation": "Barium sulphate is insoluble and is prepared by precipitation. All sodium, potassium, ammonium salts and all nitrates are soluble in water.",
+   "objective": "Apply solubility rules to salt preparation."
+  },
+  {
+   "id": "CHM-035",
+   "topic": "chm-08",
+   "subtopic": "Hydrolysis of salts",
+   "difficulty": "hard",
+   "question": "An aqueous solution of sodium carbonate is basic because",
+   "options": {
+    "A": "the carbonate ion hydrolyses in water to produce hydroxide ions",
+    "B": "carbonates do not dissolve in water",
+    "C": "it contains free hydroxide ions from sodium hydroxide",
+    "D": "sodium is a reactive metal"
+   },
+   "answer": "A",
+   "explanation": "Sodium carbonate is the salt of a strong base and a weak acid. The carbonate ion reacts with water, removing hydrogen ions and leaving an excess of hydroxide ions, making the solution basic.",
+   "objective": "Explain the hydrolysis of salts and the resulting pH."
+  },
+  {
+   "id": "CHM-036",
+   "topic": "chm-09",
+   "subtopic": "Oxidation numbers",
+   "difficulty": "medium",
+   "question": "The oxidation number of sulphur in H2SO4 is",
+   "options": {
+    "A": "+6",
+    "B": "+4",
+    "C": "+2",
+    "D": "-2"
+   },
+   "answer": "A",
+   "explanation": "Hydrogen is +1 and oxygen is -2. Let sulphur be x: 2(+1) + x + 4(-2) = 0, so 2 + x - 8 = 0 and x = +6.",
+   "objective": "Calculate oxidation numbers in compounds and ions."
+  },
+  {
+   "id": "CHM-037",
+   "topic": "chm-09",
+   "subtopic": "Redox reactions",
+   "difficulty": "medium",
+   "question": "Oxidation can be defined as the",
+   "options": {
+    "A": "decrease in oxidation number",
+    "B": "gain of electrons",
+    "C": "gain of hydrogen",
+    "D": "loss of electrons"
+   },
+   "answer": "D",
+   "explanation": "Oxidation is loss of electrons and reduction is gain of electrons, often remembered as OIL RIG. Oxidation also involves an increase in oxidation number.",
+   "objective": "Define oxidation and reduction in terms of electron transfer."
+  },
+  {
+   "id": "CHM-038",
+   "topic": "chm-09",
+   "subtopic": "Oxidising and reducing agents",
+   "difficulty": "hard",
+   "question": "In the reaction Zn + CuSO4 gives ZnSO4 + Cu, the reducing agent is",
+   "options": {
+    "A": "Cu",
+    "B": "CuSO4",
+    "C": "Zn",
+    "D": "ZnSO4"
+   },
+   "answer": "C",
+   "explanation": "Zinc loses electrons and is itself oxidised, which means it reduces the copper ions. The substance that is oxidised is the reducing agent.",
+   "objective": "Identify oxidising and reducing agents in redox reactions."
+  },
+  {
+   "id": "CHM-039",
+   "topic": "chm-10",
+   "subtopic": "Electrolytes",
+   "difficulty": "easy",
+   "question": "Which of the following will conduct electricity when molten?",
+   "options": {
+    "A": "Sodium chloride",
+    "B": "Petrol",
+    "C": "Sugar",
+    "D": "Candle wax"
+   },
+   "answer": "A",
+   "explanation": "Sodium chloride is ionic. When molten, its ions are free to move and carry charge. Sugar, wax and petrol are covalent and do not form mobile ions.",
+   "objective": "Distinguish between electrolytes and non-electrolytes."
+  },
+  {
+   "id": "CHM-040",
+   "topic": "chm-10",
+   "subtopic": "Products of electrolysis",
+   "difficulty": "medium",
+   "question": "During the electrolysis of acidified water, the gas liberated at the cathode is",
+   "options": {
+    "A": "nitrogen",
+    "B": "chlorine",
+    "C": "hydrogen",
+    "D": "oxygen"
+   },
+   "answer": "C",
+   "explanation": "Hydrogen ions migrate to the negative cathode, where they gain electrons and are discharged as hydrogen gas. Oxygen is released at the anode, in a 2:1 volume ratio.",
+   "objective": "Predict the products of electrolysis."
+  },
+  {
+   "id": "CHM-041",
+   "topic": "chm-10",
+   "subtopic": "Faraday's laws",
+   "difficulty": "hard",
+   "question": "The quantity of electricity required to deposit one mole of a monovalent metal during electrolysis is",
+   "options": {
+    "A": "6.02 x 10^23 C",
+    "B": "96500 C",
+    "C": "9650 C",
+    "D": "1 C"
+   },
+   "answer": "B",
+   "explanation": "One faraday, 96500 coulombs, is the charge carried by one mole of electrons and will discharge one mole of a singly charged ion.",
+   "objective": "Apply Faraday's laws of electrolysis."
+  },
+  {
+   "id": "CHM-042",
+   "topic": "chm-10",
+   "subtopic": "Corrosion",
+   "difficulty": "medium",
+   "question": "The rusting of iron requires the presence of",
+   "options": {
+    "A": "carbon dioxide only",
+    "B": "water only",
+    "C": "oxygen only",
+    "D": "both oxygen and water"
+   },
+   "answer": "D",
+   "explanation": "Rusting is the oxidation of iron in the presence of both air (oxygen) and moisture. Removing either one prevents rusting, which is the basis of painting and greasing.",
+   "objective": "State the conditions necessary for rusting and its prevention."
+  },
+  {
+   "id": "CHM-043",
+   "topic": "chm-11",
+   "subtopic": "Exothermic and endothermic reactions",
+   "difficulty": "easy",
+   "question": "A reaction in which heat is given out to the surroundings is described as",
+   "options": {
+    "A": "endothermic with negative enthalpy change",
+    "B": "exothermic with positive enthalpy change",
+    "C": "exothermic with negative enthalpy change",
+    "D": "endothermic with positive enthalpy change"
+   },
+   "answer": "C",
+   "explanation": "In an exothermic reaction the products have less energy than the reactants, so the enthalpy change is negative and heat is released to the surroundings.",
+   "objective": "Classify reactions as exothermic or endothermic using enthalpy change."
+  },
+  {
+   "id": "CHM-044",
+   "topic": "chm-11",
+   "subtopic": "Heat of combustion and neutralisation",
+   "difficulty": "medium",
+   "question": "Which of the following processes is endothermic?",
+   "options": {
+    "A": "Melting of ice",
+    "B": "Combustion of methane",
+    "C": "Condensation of steam",
+    "D": "Neutralisation of an acid by a base"
+   },
+   "answer": "A",
+   "explanation": "Melting absorbs heat from the surroundings to overcome the forces holding the particles in the solid lattice. Combustion, neutralisation and condensation all release heat.",
+   "objective": "Identify endothermic and exothermic processes."
+  },
+  {
+   "id": "CHM-045",
+   "topic": "chm-11",
+   "subtopic": "Entropy and spontaneity",
+   "difficulty": "hard",
+   "question": "Entropy is best described as a measure of the",
+   "options": {
+    "A": "degree of disorder in a system",
+    "B": "concentration of reactants",
+    "C": "rate of a reaction",
+    "D": "energy content of a system"
+   },
+   "answer": "A",
+   "explanation": "Entropy measures randomness or disorder. It increases when a solid melts or a liquid vaporises, because the particles become more freely arranged.",
+   "objective": "Define entropy and relate it to changes of state."
+  },
+  {
+   "id": "CHM-046",
+   "topic": "chm-12",
+   "subtopic": "Factors affecting rate",
+   "difficulty": "easy",
+   "question": "Which of the following will NOT increase the rate of a chemical reaction?",
+   "options": {
+    "A": "Increasing the temperature",
+    "B": "Adding a suitable catalyst",
+    "C": "Increasing the concentration of reactants",
+    "D": "Decreasing the surface area of a solid reactant"
+   },
+   "answer": "D",
+   "explanation": "Decreasing the surface area means fewer particles are exposed for collision, so the rate falls. Powdering a solid increases surface area and speeds the reaction up.",
+   "objective": "State the factors that affect the rate of reaction."
+  },
+  {
+   "id": "CHM-047",
+   "topic": "chm-12",
+   "subtopic": "Catalysts",
+   "difficulty": "medium",
+   "question": "A catalyst increases the rate of a reaction by",
+   "options": {
+    "A": "increasing the activation energy",
+    "B": "providing an alternative path of lower activation energy",
+    "C": "increasing the concentration of the products",
+    "D": "raising the temperature of the reaction"
+   },
+   "answer": "B",
+   "explanation": "A catalyst offers a different reaction pathway requiring less activation energy, so a greater proportion of collisions are successful. The catalyst is unchanged at the end.",
+   "objective": "Explain catalysis in terms of activation energy."
+  },
+  {
+   "id": "CHM-048",
+   "topic": "chm-12",
+   "subtopic": "Collision theory",
+   "difficulty": "medium",
+   "question": "According to collision theory, a reaction occurs only when particles collide with",
+   "options": {
+    "A": "any speed and in any direction",
+    "B": "low energy but high frequency",
+    "C": "sufficient energy and correct orientation",
+    "D": "equal masses"
+   },
+   "answer": "C",
+   "explanation": "Colliding particles must possess at least the activation energy and must be correctly oriented for bonds to break and new ones to form.",
+   "objective": "Explain reaction rates using collision theory."
+  },
+  {
+   "id": "CHM-049",
+   "topic": "chm-13",
+   "subtopic": "Le Chatelier's principle",
+   "difficulty": "medium",
+   "question": "For the equilibrium N2(g) + 3H2(g) in balance with 2NH3(g), an increase in pressure will",
+   "options": {
+    "A": "shift the equilibrium to the left",
+    "B": "stop the reaction",
+    "C": "have no effect",
+    "D": "shift the equilibrium to the right"
+   },
+   "answer": "D",
+   "explanation": "There are 4 moles of gas on the left and 2 on the right. Increasing the pressure shifts the equilibrium towards the side with fewer gas molecules, favouring ammonia.",
+   "objective": "Apply Le Chatelier's principle to changes in pressure."
+  },
+  {
+   "id": "CHM-050",
+   "topic": "chm-13",
+   "subtopic": "Reversible reactions",
+   "difficulty": "medium",
+   "question": "At equilibrium in a reversible reaction,",
+   "options": {
+    "A": "the concentrations of reactants and products are equal",
+    "B": "the reaction has stopped completely",
+    "C": "all reactants have been converted to products",
+    "D": "the rates of the forward and backward reactions are equal"
+   },
+   "answer": "D",
+   "explanation": "Equilibrium is dynamic: both reactions continue but at equal rates, so the concentrations remain constant. They are not necessarily equal to each other.",
+   "objective": "Describe the characteristics of dynamic equilibrium."
+  },
+  {
+   "id": "CHM-051",
+   "topic": "chm-13",
+   "subtopic": "Industrial applications",
+   "difficulty": "hard",
+   "question": "In the Haber process for manufacturing ammonia, the catalyst used is",
+   "options": {
+    "A": "platinum",
+    "B": "vanadium(V) oxide",
+    "C": "finely divided iron",
+    "D": "nickel"
+   },
+   "answer": "C",
+   "explanation": "Finely divided iron is the catalyst in the Haber process. Vanadium(V) oxide is used in the Contact process and nickel in the hydrogenation of oils.",
+   "objective": "Recall the conditions used in important industrial processes."
+  },
+  {
+   "id": "CHM-052",
+   "topic": "chm-14",
+   "subtopic": "Hydrogen",
+   "difficulty": "medium",
+   "question": "The gas produced when dilute hydrochloric acid reacts with zinc is",
+   "options": {
+    "A": "oxygen",
+    "B": "chlorine",
+    "C": "carbon dioxide",
+    "D": "hydrogen"
+   },
+   "answer": "D",
+   "explanation": "Zinc displaces hydrogen from the acid: Zn + 2HCl gives ZnCl2 + H2. The gas burns with a pop sound when tested with a lighted splint.",
+   "objective": "Predict the products of reactions between metals and acids."
+  },
+  {
+   "id": "CHM-053",
+   "topic": "chm-14",
+   "subtopic": "Carbon and its oxides",
+   "difficulty": "medium",
+   "question": "The gas that turns lime water milky is",
+   "options": {
+    "A": "hydrogen",
+    "B": "oxygen",
+    "C": "carbon dioxide",
+    "D": "ammonia"
+   },
+   "answer": "C",
+   "explanation": "Carbon dioxide reacts with calcium hydroxide solution to form insoluble calcium carbonate, which gives the milky appearance. This is the standard test for carbon dioxide.",
+   "objective": "Describe the laboratory tests for common gases."
+  },
+  {
+   "id": "CHM-054",
+   "topic": "chm-14",
+   "subtopic": "Nitrogen and its compounds",
+   "difficulty": "medium",
+   "question": "Ammonia gas can be dried using",
+   "options": {
+    "A": "quicklime",
+    "B": "concentrated sulphuric acid",
+    "C": "anhydrous calcium chloride",
+    "D": "phosphorus pentoxide"
+   },
+   "answer": "A",
+   "explanation": "Ammonia is basic, so it reacts with acidic drying agents such as concentrated sulphuric acid and phosphorus pentoxide, and forms a complex with calcium chloride. Quicklime (CaO) is used instead.",
+   "objective": "Select suitable drying agents for different gases."
+  },
+  {
+   "id": "CHM-055",
+   "topic": "chm-14",
+   "subtopic": "Halogens",
+   "difficulty": "hard",
+   "question": "Chlorine displaces bromine from a solution of potassium bromide because chlorine is",
+   "options": {
+    "A": "a stronger oxidising agent than bromine",
+    "B": "more soluble in water than bromine",
+    "C": "denser than bromine",
+    "D": "a weaker oxidising agent than bromine"
+   },
+   "answer": "A",
+   "explanation": "Oxidising power decreases down Group VII. Chlorine, being higher in the group, removes electrons from bromide ions more readily and displaces bromine from its salt.",
+   "objective": "Explain displacement reactions among the halogens."
+  },
+  {
+   "id": "CHM-056",
+   "topic": "chm-14",
+   "subtopic": "Oxygen and sulphur",
+   "difficulty": "medium",
+   "question": "Which of the following gases relights a glowing splint?",
+   "options": {
+    "A": "Hydrogen",
+    "B": "Carbon dioxide",
+    "C": "Sulphur dioxide",
+    "D": "Oxygen"
+   },
+   "answer": "D",
+   "explanation": "Oxygen supports combustion, so it rekindles a glowing splint. Hydrogen pops with a lighted splint, while carbon dioxide and sulphur dioxide extinguish flames.",
+   "objective": "Describe laboratory tests for oxygen and other gases."
+  },
+  {
+   "id": "CHM-057",
+   "topic": "chm-15",
+   "subtopic": "Alkali and alkaline earth metals",
+   "difficulty": "medium",
+   "question": "Sodium is stored under kerosene because it",
+   "options": {
+    "A": "is a liquid at room temperature",
+    "B": "reacts vigorously with air and moisture",
+    "C": "dissolves in kerosene",
+    "D": "is lighter than kerosene"
+   },
+   "answer": "B",
+   "explanation": "Sodium reacts rapidly with oxygen and water vapour in the air. Kerosene excludes air and moisture, and sodium does not react with it.",
+   "objective": "Relate the storage of reactive metals to their chemical properties."
+  },
+  {
+   "id": "CHM-058",
+   "topic": "chm-15",
+   "subtopic": "Extraction of metals",
+   "difficulty": "hard",
+   "question": "Aluminium is extracted from its ore by electrolysis rather than by reduction with carbon because aluminium is",
+   "options": {
+    "A": "very dense",
+    "B": "more reactive than carbon",
+    "C": "a very soft metal",
+    "D": "found as a free element"
+   },
+   "answer": "B",
+   "explanation": "Carbon cannot reduce the oxides of metals that are more reactive than itself. Aluminium is above carbon in the reactivity series, so electrolysis of molten alumina is used.",
+   "objective": "Relate the method of metal extraction to the reactivity series."
+  },
+  {
+   "id": "CHM-059",
+   "topic": "chm-15",
+   "subtopic": "Alloys",
+   "difficulty": "medium",
+   "question": "Brass is an alloy of",
+   "options": {
+    "A": "lead and tin",
+    "B": "iron and carbon",
+    "C": "copper and zinc",
+    "D": "copper and tin"
+   },
+   "answer": "C",
+   "explanation": "Brass is made from copper and zinc. Bronze is copper and tin, steel is iron and carbon, and solder is lead and tin.",
+   "objective": "Identify the composition and uses of common alloys."
+  },
+  {
+   "id": "CHM-060",
+   "topic": "chm-15",
+   "subtopic": "Aluminium, iron, zinc and copper",
+   "difficulty": "medium",
+   "question": "Galvanising is the coating of iron with",
+   "options": {
+    "A": "zinc",
+    "B": "chromium",
+    "C": "tin",
+    "D": "copper"
+   },
+   "answer": "A",
+   "explanation": "Zinc is more reactive than iron, so it corrodes in preference and protects the iron underneath even if the coating is scratched. This is sacrificial protection.",
+   "objective": "Describe methods of preventing corrosion."
+  },
+  {
+   "id": "CHM-061",
+   "topic": "chm-16",
+   "subtopic": "Alkanes",
+   "difficulty": "easy",
+   "question": "The general molecular formula for alkanes is",
+   "options": {
+    "A": "CnH2n+2",
+    "B": "CnH2n+1OH",
+    "C": "CnH2n-2",
+    "D": "CnH2n"
+   },
+   "answer": "A",
+   "explanation": "Alkanes are saturated hydrocarbons with the formula CnH2n+2. Alkenes are CnH2n and alkynes CnH2n-2.",
+   "objective": "State the general formulae of homologous series."
+  },
+  {
+   "id": "CHM-062",
+   "topic": "chm-16",
+   "subtopic": "Alkenes and alkynes",
+   "difficulty": "medium",
+   "question": "A hydrocarbon that decolourises bromine water is likely to be",
+   "options": {
+    "A": "a saturated compound",
+    "B": "a noble gas",
+    "C": "an alkene",
+    "D": "an alkane"
+   },
+   "answer": "C",
+   "explanation": "Alkenes contain a carbon-carbon double bond and undergo addition with bromine, removing its colour. Alkanes are saturated and do not react under these conditions.",
+   "objective": "Distinguish between saturated and unsaturated hydrocarbons."
+  },
+  {
+   "id": "CHM-063",
+   "topic": "chm-16",
+   "subtopic": "Isomerism",
+   "difficulty": "medium",
+   "question": "Compounds having the same molecular formula but different structural formulae are called",
+   "options": {
+    "A": "homologues",
+    "B": "isotopes",
+    "C": "allotropes",
+    "D": "isomers"
+   },
+   "answer": "D",
+   "explanation": "Isomers share a molecular formula but differ in the arrangement of their atoms, which gives them different properties. Allotropes are different forms of the same element.",
+   "objective": "Define isomerism and identify isomers."
+  },
+  {
+   "id": "CHM-064",
+   "topic": "chm-16",
+   "subtopic": "Petroleum and cracking",
+   "difficulty": "medium",
+   "question": "The process of breaking long-chain hydrocarbons into shorter, more useful ones is called",
+   "options": {
+    "A": "cracking",
+    "B": "reforming",
+    "C": "fractional distillation",
+    "D": "polymerisation"
+   },
+   "answer": "A",
+   "explanation": "Cracking uses heat and a catalyst to break long alkane chains, producing petrol-range alkanes and alkenes that are in greater demand.",
+   "objective": "Describe the refining and cracking of petroleum."
+  },
+  {
+   "id": "CHM-065",
+   "topic": "chm-16",
+   "subtopic": "Alkanes",
+   "difficulty": "hard",
+   "question": "The number of structural isomers of butane, C4H10, is",
+   "options": {
+    "A": "1",
+    "B": "2",
+    "C": "3",
+    "D": "4"
+   },
+   "answer": "B",
+   "explanation": "C4H10 exists as the straight chain n-butane and the branched 2-methylpropane, giving two structural isomers.",
+   "objective": "Determine the number of isomers of simple alkanes."
+  },
+  {
+   "id": "CHM-066",
+   "topic": "chm-17",
+   "subtopic": "Alkanols",
+   "difficulty": "medium",
+   "question": "The functional group present in alkanols is",
+   "options": {
+    "A": "-CHO",
+    "B": "-OH",
+    "C": "-NH2",
+    "D": "-COOH"
+   },
+   "answer": "B",
+   "explanation": "Alkanols, also called alcohols, contain the hydroxyl group -OH. The -COOH group belongs to alkanoic acids and -CHO to aldehydes.",
+   "objective": "Identify functional groups in organic compounds."
+  },
+  {
+   "id": "CHM-067",
+   "topic": "chm-17",
+   "subtopic": "Alkanoic acids",
+   "difficulty": "medium",
+   "question": "Ethanoic acid can be distinguished from ethanol using",
+   "options": {
+    "A": "distilled water",
+    "B": "sodium metal",
+    "C": "a lighted splint",
+    "D": "sodium hydrogen trioxocarbonate(IV)"
+   },
+   "answer": "D",
+   "explanation": "Only the acid reacts with sodium hydrogen carbonate, giving effervescence of carbon dioxide. Both ethanol and ethanoic acid react with sodium metal, so that test cannot distinguish them.",
+   "objective": "Describe chemical tests for organic functional groups."
+  },
+  {
+   "id": "CHM-068",
+   "topic": "chm-17",
+   "subtopic": "Alkanoates and esters",
+   "difficulty": "medium",
+   "question": "The reaction between an alkanoic acid and an alkanol in the presence of concentrated sulphuric acid produces",
+   "options": {
+    "A": "an ester",
+    "B": "an alkene",
+    "C": "a polymer",
+    "D": "a soap"
+   },
+   "answer": "A",
+   "explanation": "This is esterification. The acid and alcohol combine to form an ester and water, and esters are responsible for many fruity smells.",
+   "objective": "Describe esterification and its products."
+  },
+  {
+   "id": "CHM-069",
+   "topic": "chm-17",
+   "subtopic": "Soaps and detergents",
+   "difficulty": "hard",
+   "question": "The process by which soap is manufactured from fats and oils is called",
+   "options": {
+    "A": "hydrogenation",
+    "B": "fermentation",
+    "C": "esterification",
+    "D": "saponification"
+   },
+   "answer": "D",
+   "explanation": "Saponification is the alkaline hydrolysis of fats and oils with sodium or potassium hydroxide, producing soap and glycerol.",
+   "objective": "Describe the manufacture of soap."
+  },
+  {
+   "id": "CHM-070",
+   "topic": "chm-17",
+   "subtopic": "Polymers",
+   "difficulty": "medium",
+   "question": "Polythene is formed from ethene by",
+   "options": {
+    "A": "cracking",
+    "B": "condensation polymerisation",
+    "C": "addition polymerisation",
+    "D": "hydrolysis"
+   },
+   "answer": "C",
+   "explanation": "Many ethene molecules join together by addition across their double bonds, with no other product formed. Condensation polymerisation also releases a small molecule such as water.",
+   "objective": "Distinguish between addition and condensation polymerisation."
+  },
+  {
+   "id": "CHM-071",
+   "topic": "chm-18",
+   "subtopic": "Fertilisers",
+   "difficulty": "medium",
+   "question": "The element supplied by NPK fertiliser that is most directly responsible for leaf growth is",
+   "options": {
+    "A": "phosphorus",
+    "B": "calcium",
+    "C": "potassium",
+    "D": "nitrogen"
+   },
+   "answer": "D",
+   "explanation": "Nitrogen is a component of proteins and chlorophyll, and promotes vegetative growth of leaves and stems. Phosphorus aids root development and potassium improves disease resistance.",
+   "objective": "Relate fertiliser components to plant nutrition."
+  },
+  {
+   "id": "CHM-072",
+   "topic": "chm-18",
+   "subtopic": "Water treatment",
+   "difficulty": "medium",
+   "question": "Chlorine is added to public water supplies in order to",
+   "options": {
+    "A": "remove suspended particles",
+    "B": "kill harmful microorganisms",
+    "C": "improve the taste",
+    "D": "soften the water"
+   },
+   "answer": "B",
+   "explanation": "Chlorination disinfects the water by killing bacteria and other pathogens. Suspended matter is removed earlier by sedimentation and filtration.",
+   "objective": "Describe the stages of water treatment."
+  },
+  {
+   "id": "CHM-073",
+   "topic": "chm-18",
+   "subtopic": "Environmental pollution",
+   "difficulty": "medium",
+   "question": "Which of the following gases is the main contributor to the greenhouse effect from burning fossil fuels?",
+   "options": {
+    "A": "Nitrogen",
+    "B": "Argon",
+    "C": "Carbon dioxide",
+    "D": "Oxygen"
+   },
+   "answer": "C",
+   "explanation": "Carbon dioxide absorbs and re-radiates infrared radiation, trapping heat in the atmosphere. Burning fossil fuels is the main source of the additional carbon dioxide.",
+   "objective": "Discuss the chemical causes of environmental problems."
+  },
+  {
+   "id": "CHM-074",
+   "topic": "chm-03",
+   "subtopic": "Electron configuration",
+   "difficulty": "medium",
+   "question": "An element with electron configuration 2, 8, 2 belongs to",
+   "options": {
+    "A": "Group III, Period 2",
+    "B": "Group II, Period 3",
+    "C": "Group VIII, Period 3",
+    "D": "Group II, Period 2"
+   },
+   "answer": "B",
+   "explanation": "There are two electrons in the outermost shell, giving Group II, and three occupied shells, giving Period 3. The element is magnesium.",
+   "objective": "Deduce group and period from electron configuration."
+  },
+  {
+   "id": "CHM-075",
+   "topic": "chm-05",
+   "subtopic": "Relative atomic mass",
+   "difficulty": "hard",
+   "question": "An element has two isotopes of mass numbers 35 and 37 occurring in the ratio 3:1. Its relative atomic mass is",
+   "options": {
+    "A": "35.0",
+    "B": "35.5",
+    "C": "36.0",
+    "D": "36.5"
+   },
+   "answer": "B",
+   "explanation": "Relative atomic mass = ((35 x 3) + (37 x 1))/4 = (105 + 37)/4 = 142/4 = 35.5. This is chlorine.",
+   "objective": "Calculate relative atomic mass from isotopic abundances."
+  },
+  {
+   "id": "CHM-076",
+   "topic": "chm-07",
+   "subtopic": "Volumetric analysis",
+   "difficulty": "hard",
+   "question": "In a titration, 25.0 cm3 of 0.1 mol/dm3 NaOH required 20.0 cm3 of HCl for complete neutralisation. The concentration of the acid is",
+   "options": {
+    "A": "0.080 mol/dm3",
+    "B": "0.100 mol/dm3",
+    "C": "0.125 mol/dm3",
+    "D": "0.200 mol/dm3"
+   },
+   "answer": "C",
+   "explanation": "Moles of NaOH = 0.1 x 25/1000 = 0.0025 mol. The reaction is 1:1, so moles of HCl = 0.0025. Concentration = 0.0025/(20/1000) = 0.125 mol/dm3.",
+   "objective": "Carry out titration calculations."
+  },
+  {
+   "id": "CHM-077",
+   "topic": "chm-08",
+   "subtopic": "pH and indicators",
+   "difficulty": "medium",
+   "question": "The indicator most suitable for titrating a strong acid against a weak base is",
+   "options": {
+    "A": "universal indicator",
+    "B": "litmus",
+    "C": "methyl orange",
+    "D": "phenolphthalein"
+   },
+   "answer": "C",
+   "explanation": "The equivalence point for a strong acid and weak base lies in the acidic range, which matches the colour-change range of methyl orange. Phenolphthalein suits strong base and weak acid titrations.",
+   "objective": "Select appropriate indicators for different titrations."
+  },
+  {
+   "id": "CHM-078",
+   "topic": "chm-09",
+   "subtopic": "Oxidation numbers",
+   "difficulty": "medium",
+   "question": "The oxidation number of manganese in KMnO4 is",
+   "options": {
+    "A": "+6",
+    "B": "+7",
+    "C": "+4",
+    "D": "+2"
+   },
+   "answer": "B",
+   "explanation": "Potassium is +1 and each oxygen is -2. Let Mn be x: 1 + x + 4(-2) = 0, so x - 7 = 0 and x = +7.",
+   "objective": "Calculate oxidation numbers in polyatomic compounds."
+  },
+  {
+   "id": "CHM-079",
+   "topic": "chm-06",
+   "subtopic": "General gas equation",
+   "difficulty": "hard",
+   "question": "A gas occupies 500 cm3 at 2 atm and 300 K. What volume will it occupy at 1 atm and 300 K?",
+   "options": {
+    "A": "250 cm3",
+    "B": "500 cm3",
+    "C": "1000 cm3",
+    "D": "1500 cm3"
+   },
+   "answer": "C",
+   "explanation": "Temperature is constant, so Boyle's law applies: P1V1 = P2V2. V2 = (2 x 500)/1 = 1000 cm3.",
+   "objective": "Apply the gas laws to numerical problems."
+  },
+  {
+   "id": "CHM-080",
+   "topic": "chm-10",
+   "subtopic": "Electrochemical cells",
+   "difficulty": "medium",
+   "question": "In an electrochemical cell, oxidation always occurs at the",
+   "options": {
+    "A": "anode",
+    "B": "cathode",
+    "C": "electrolyte",
+    "D": "salt bridge"
+   },
+   "answer": "A",
+   "explanation": "Oxidation occurs at the anode and reduction at the cathode, in both electrolytic and galvanic cells. A useful memory aid is AN OX and RED CAT.",
+   "objective": "Identify the electrode processes in electrochemical cells."
+  },
+  {
+   "id": "CHM-081",
+   "topic": "chm-14",
+   "subtopic": "Nitrogen and its compounds",
+   "difficulty": "medium",
+   "question": "The gas that turns damp red litmus paper blue is",
+   "options": {
+    "A": "chlorine",
+    "B": "ammonia",
+    "C": "sulphur dioxide",
+    "D": "carbon dioxide"
+   },
+   "answer": "B",
+   "explanation": "Ammonia is the only common alkaline gas, so it turns damp red litmus blue. Carbon dioxide and sulphur dioxide are acidic and chlorine bleaches litmus.",
+   "objective": "Describe the laboratory identification of gases."
+  },
+  {
+   "id": "CHM-082",
+   "topic": "chm-04",
+   "subtopic": "Periodic trends",
+   "difficulty": "hard",
+   "question": "Down a group in the periodic table, the ionisation energy of the elements generally",
+   "options": {
+    "A": "decreases",
+    "B": "increases",
+    "C": "remains the same",
+    "D": "first increases then decreases"
+   },
+   "answer": "A",
+   "explanation": "Atomic size increases down a group and the outer electrons are further from the nucleus and shielded by inner shells, so less energy is needed to remove them.",
+   "objective": "Explain group trends in ionisation energy."
+  },
+  {
+   "id": "CHM-083",
+   "topic": "chm-02",
+   "subtopic": "Chemical symbols and formulae",
+   "difficulty": "easy",
+   "question": "The chemical formula of calcium trioxocarbonate(IV) is",
+   "options": {
+    "A": "CaCO3",
+    "B": "Ca2CO3",
+    "C": "Ca(CO3)2",
+    "D": "CaC2O3"
+   },
+   "answer": "A",
+   "explanation": "Calcium forms Ca2+ and the carbonate ion is CO3 2-. The charges balance one to one, giving CaCO3.",
+   "objective": "Write chemical formulae from ionic charges."
+  },
+  {
+   "id": "CHM-084",
+   "topic": "chm-12",
+   "subtopic": "Activation energy",
+   "difficulty": "medium",
+   "question": "Activation energy is the",
+   "options": {
+    "A": "energy released during a reaction",
+    "B": "total energy of the products",
+    "C": "minimum energy colliding particles must possess for a reaction to occur",
+    "D": "energy stored in the catalyst"
+   },
+   "answer": "C",
+   "explanation": "Particles that collide with less than the activation energy simply bounce apart. Raising the temperature increases the proportion of particles possessing this minimum energy.",
+   "objective": "Define activation energy."
+  },
+  {
+   "id": "CHM-085",
+   "topic": "chm-16",
+   "subtopic": "Benzene",
+   "difficulty": "hard",
+   "question": "Benzene, C6H6, undergoes substitution rather than addition reactions because",
+   "options": {
+    "A": "it is saturated like the alkanes",
+    "B": "it has no double bonds",
+    "C": "it is insoluble in water",
+    "D": "its delocalised electron system gives it unusual stability"
+   },
+   "answer": "D",
+   "explanation": "The six delocalised electrons form a stable ring system. Addition would destroy this stability, so benzene prefers substitution, which preserves the aromatic ring.",
+   "objective": "Explain the characteristic reactions of benzene."
+  },
+  {
+   "id": "CHM-086",
+   "topic": "chm-11",
+   "subtopic": "Enthalpy change",
+   "difficulty": "medium",
+   "question": "The heat change when one mole of a substance is completely burnt in oxygen is the heat of",
+   "options": {
+    "A": "solution",
+    "B": "formation",
+    "C": "neutralisation",
+    "D": "combustion"
+   },
+   "answer": "D",
+   "explanation": "Heat of combustion refers to the complete burning of one mole in excess oxygen, and is always exothermic.",
+   "objective": "Define the different types of enthalpy change."
+  },
+  {
+   "id": "CHM-087",
+   "topic": "chm-15",
+   "subtopic": "Alkali and alkaline earth metals",
+   "difficulty": "medium",
+   "question": "Which of the following metals will NOT displace hydrogen from dilute hydrochloric acid?",
+   "options": {
+    "A": "Zinc",
+    "B": "Iron",
+    "C": "Copper",
+    "D": "Magnesium"
+   },
+   "answer": "C",
+   "explanation": "Copper is below hydrogen in the reactivity series, so it cannot displace hydrogen from dilute acids. Zinc, magnesium and iron all lie above hydrogen.",
+   "objective": "Use the reactivity series to predict reactions with acids."
+  },
+  {
+   "id": "CHM-088",
+   "topic": "chm-01",
+   "subtopic": "Distillation and chromatography",
+   "difficulty": "medium",
+   "question": "Chromatography is used mainly to",
+   "options": {
+    "A": "dry a wet gas",
+    "B": "measure the density of a liquid",
+    "C": "determine the melting point of a solid",
+    "D": "separate and identify components of a mixture of coloured substances"
+   },
+   "answer": "D",
+   "explanation": "In chromatography, components travel at different rates through a stationary phase, separating into distinct spots or bands that can be identified.",
+   "objective": "Describe the principle and uses of chromatography."
+  },
+  {
+   "id": "CHM-089",
+   "topic": "chm-03",
+   "subtopic": "Ionic, covalent and metallic bonding",
+   "difficulty": "medium",
+   "question": "Which of the following compounds has a giant covalent (network) structure?",
+   "options": {
+    "A": "Iodine",
+    "B": "Diamond",
+    "C": "Carbon dioxide",
+    "D": "Sodium chloride"
+   },
+   "answer": "B",
+   "explanation": "In diamond, each carbon is covalently bonded to four others in a continuous three-dimensional network, giving great hardness and a very high melting point.",
+   "objective": "Relate structure to physical properties."
+  },
+  {
+   "id": "CHM-090",
+   "topic": "chm-05",
+   "subtopic": "The mole",
+   "difficulty": "medium",
+   "question": "The mass of 0.25 mole of calcium carbonate is (Ca = 40, C = 12, O = 16)",
+   "options": {
+    "A": "20 g",
+    "B": "25 g",
+    "C": "40 g",
+    "D": "100 g"
+   },
+   "answer": "B",
+   "explanation": "Molar mass of CaCO3 = 40 + 12 + 48 = 100 g/mol. Mass = moles x molar mass = 0.25 x 100 = 25 g.",
+   "objective": "Convert between moles and mass."
+  },
+  {
+   "id": "CHM-091",
+   "topic": "chm-08",
+   "subtopic": "Properties of acids and bases",
+   "difficulty": "medium",
+   "question": "A substance that can act both as an acid and as a base is described as",
+   "options": {
+    "A": "deliquescent",
+    "B": "neutral",
+    "C": "amphoteric",
+    "D": "basic"
+   },
+   "answer": "C",
+   "explanation": "Amphoteric substances such as aluminium oxide and zinc oxide react with both acids and bases to form salts.",
+   "objective": "Define amphoterism with examples."
+  },
+  {
+   "id": "CHM-092",
+   "topic": "chm-13",
+   "subtopic": "Le Chatelier's principle",
+   "difficulty": "hard",
+   "question": "For an exothermic reversible reaction, increasing the temperature will",
+   "options": {
+    "A": "have no effect on the equilibrium",
+    "B": "favour the backward reaction",
+    "C": "favour the forward reaction",
+    "D": "stop the reaction entirely"
+   },
+   "answer": "B",
+   "explanation": "By Le Chatelier's principle the system opposes the added heat by favouring the endothermic direction, which for an exothermic forward reaction is the reverse reaction.",
+   "objective": "Apply Le Chatelier's principle to temperature changes."
+  },
+  {
+   "id": "CHM-093",
+   "topic": "chm-17",
+   "subtopic": "Alkanols",
+   "difficulty": "medium",
+   "question": "Ethanol is produced industrially from sugar by",
+   "options": {
+    "A": "electrolysis",
+    "B": "cracking of petroleum",
+    "C": "fermentation using yeast",
+    "D": "saponification"
+   },
+   "answer": "C",
+   "explanation": "Yeast enzymes convert glucose into ethanol and carbon dioxide in the absence of air. Ethanol is also made industrially by the hydration of ethene.",
+   "objective": "Describe the preparation of ethanol."
+  },
+  {
+   "id": "CHM-094",
+   "topic": "chm-14",
+   "subtopic": "Oxygen and sulphur",
+   "difficulty": "hard",
+   "question": "In the Contact process for manufacturing sulphuric acid, sulphur(IV) oxide is oxidised to sulphur(VI) oxide over a catalyst of",
+   "options": {
+    "A": "nickel",
+    "B": "vanadium(V) oxide",
+    "C": "manganese(IV) oxide",
+    "D": "iron"
+   },
+   "answer": "B",
+   "explanation": "Vanadium(V) oxide catalyses the oxidation of SO2 to SO3 at around 450 degrees Celsius. Iron is used in the Haber process.",
+   "objective": "Describe the industrial manufacture of sulphuric acid."
+  },
+  {
+   "id": "CHM-095",
+   "topic": "chm-04",
+   "subtopic": "Periods and groups",
+   "difficulty": "easy",
+   "question": "The elements of Group I of the periodic table are known as",
+   "options": {
+    "A": "noble gases",
+    "B": "alkaline earth metals",
+    "C": "alkali metals",
+    "D": "halogens"
+   },
+   "answer": "C",
+   "explanation": "Group I elements such as lithium, sodium and potassium form strongly alkaline hydroxides and are called the alkali metals. Group II are the alkaline earth metals.",
+   "objective": "Name the main groups of the periodic table."
+  },
+  {
+   "id": "CHM-096",
+   "topic": "chm-09",
+   "subtopic": "Redox reactions",
+   "difficulty": "medium",
+   "question": "Which of the following is a redox reaction?",
+   "options": {
+    "A": "Mg + 2HCl gives MgCl2 + H2",
+    "B": "CaCO3 gives CaO + CO2",
+    "C": "AgNO3 + NaCl gives AgCl + NaNO3",
+    "D": "NaOH + HCl gives NaCl + H2O"
+   },
+   "answer": "A",
+   "explanation": "Magnesium is oxidised from 0 to +2 while hydrogen is reduced from +1 to 0. The others involve no change in oxidation number.",
+   "objective": "Recognise redox reactions from oxidation number changes."
+  },
+  {
+   "id": "CHM-097",
+   "topic": "chm-06",
+   "subtopic": "Kinetic theory",
+   "difficulty": "medium",
+   "question": "According to the kinetic theory, the particles of a gas",
+   "options": {
+    "A": "vibrate about fixed points",
+    "B": "are closely packed in fixed positions",
+    "C": "move randomly at high speed with negligible forces between them",
+    "D": "are held by strong attractive forces"
+   },
+   "answer": "C",
+   "explanation": "Gas particles are far apart, move rapidly and randomly in all directions, and exert negligible attractive forces on one another. Particles in solids vibrate about fixed positions.",
+   "objective": "Describe the arrangement and motion of particles in the three states of matter."
+  },
+  {
+   "id": "CHM-098",
+   "topic": "chm-18",
+   "subtopic": "Environmental pollution",
+   "difficulty": "medium",
+   "question": "Carbon monoxide is dangerous to human health because it",
+   "options": {
+    "A": "combines irreversibly with haemoglobin, reducing oxygen transport",
+    "B": "dissolves in water to form an acid",
+    "C": "is highly flammable",
+    "D": "has a strong irritating smell"
+   },
+   "answer": "A",
+   "explanation": "Carbon monoxide binds to haemoglobin far more strongly than oxygen does, forming carboxyhaemoglobin and starving the tissues of oxygen. It is also odourless, which makes it more dangerous.",
+   "objective": "Explain the health effects of common air pollutants."
+  },
+  {
+   "id": "CHM-099",
+   "topic": "chm-07",
+   "subtopic": "Concentration",
+   "difficulty": "easy",
+   "question": "A saturated solution is one that",
+   "options": {
+    "A": "can dissolve no more solute at a given temperature",
+    "B": "always conducts electricity",
+    "C": "is always coloured",
+    "D": "contains no solute"
+   },
+   "answer": "A",
+   "explanation": "A saturated solution holds the maximum amount of solute that will dissolve at that temperature, and is in equilibrium with any undissolved solute present.",
+   "objective": "Define saturated, unsaturated and supersaturated solutions."
+  },
+  {
+   "id": "CHM-100",
+   "topic": "chm-16",
+   "subtopic": "Alkenes and alkynes",
+   "difficulty": "hard",
+   "question": "The IUPAC name of the compound CH3-CH=CH-CH3 is",
+   "options": {
+    "A": "but-1-ene",
+    "B": "but-2-ene",
+    "C": "butane",
+    "D": "but-2-yne"
+   },
+   "answer": "B",
+   "explanation": "The chain has four carbons and a double bond, so it is a butene. Numbering from the nearer end places the double bond at carbon 2, giving but-2-ene.",
+   "objective": "Name simple organic compounds using IUPAC rules."
+  }
+ ]
+}

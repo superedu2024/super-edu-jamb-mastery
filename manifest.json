@@ -1,0 +1,17 @@
+{
+  "name": "Super Edu JAMB Science Mastery",
+  "short_name": "Super Edu",
+  "description": "Free JAMB UTME Biology and Chemistry preparation: notes, practice questions with explanations, and timed CBT examinations. 2027 Edition.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F4F7FB",
+  "theme_color": "#0B2342",
+  "lang": "en",
+  "categories": ["education"],
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

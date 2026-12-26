@@ -1,0 +1,1608 @@
+{
+ "subject": "Biology",
+ "edition": "2027",
+ "author": "Super Edu",
+ "note": "Original questions written for Super Edu against the JAMB UTME Biology syllabus. These are not past examination questions and are not reproduced from any examination body.",
+ "questions": [
+  {
+   "id": "BIO-001",
+   "topic": "bio-01",
+   "subtopic": "Characteristics of living things",
+   "difficulty": "easy",
+   "question": "Which of the following is NOT a characteristic of living things?",
+   "options": {
+    "A": "Reproduction",
+    "B": "Respiration",
+    "C": "Crystallisation",
+    "D": "Irritability"
+   },
+   "answer": "C",
+   "explanation": "Crystallisation is a physical process shown by some non-living substances such as salts. Respiration, irritability (response to stimuli) and reproduction are all characteristics of life.",
+   "objective": "Identify the characteristics that distinguish living from non-living things."
+  },
+  {
+   "id": "BIO-002",
+   "topic": "bio-01",
+   "subtopic": "Differences between plants and animals",
+   "difficulty": "easy",
+   "question": "A feature present in a typical plant cell but absent in a typical animal cell is the",
+   "options": {
+    "A": "nucleus",
+    "B": "mitochondrion",
+    "C": "cell wall",
+    "D": "cell membrane"
+   },
+   "answer": "C",
+   "explanation": "The cellulose cell wall is found only in plant cells. The nucleus, cell membrane and mitochondrion occur in both plant and animal cells.",
+   "objective": "Distinguish between plant and animal cells."
+  },
+  {
+   "id": "BIO-003",
+   "topic": "bio-01",
+   "subtopic": "Classification of living things",
+   "difficulty": "medium",
+   "question": "In the binomial system of nomenclature, the name Panthera leo indicates that leo is the",
+   "options": {
+    "A": "family",
+    "B": "species",
+    "C": "order",
+    "D": "genus"
+   },
+   "answer": "B",
+   "explanation": "In a binomial name the first word is the genus (written with a capital letter) and the second is the species. So Panthera is the genus and leo is the species.",
+   "objective": "Apply the rules of binomial nomenclature."
+  },
+  {
+   "id": "BIO-004",
+   "topic": "bio-01",
+   "subtopic": "Five kingdoms",
+   "difficulty": "medium",
+   "question": "Organisms whose cells lack a membrane-bound nucleus belong to the kingdom",
+   "options": {
+    "A": "Fungi",
+    "B": "Plantae",
+    "C": "Monera",
+    "D": "Protista"
+   },
+   "answer": "C",
+   "explanation": "Monera (bacteria) are prokaryotes: their genetic material is not enclosed in a nuclear membrane. Fungi, Protista and Plantae are all eukaryotic.",
+   "objective": "Classify organisms into the five kingdoms using cell structure."
+  },
+  {
+   "id": "BIO-005",
+   "topic": "bio-01",
+   "subtopic": "Classification of living things",
+   "difficulty": "hard",
+   "question": "Which of the following correctly arranges taxonomic ranks from the largest to the smallest?",
+   "options": {
+    "A": "Order, class, phylum, genus, family",
+    "B": "Class, phylum, family, order, genus",
+    "C": "Family, order, class, phylum, genus",
+    "D": "Phylum, class, order, family, genus"
+   },
+   "answer": "D",
+   "explanation": "The sequence runs kingdom, phylum, class, order, family, genus, species. Only option A follows that descending order.",
+   "objective": "Arrange taxonomic categories in the correct hierarchy."
+  },
+  {
+   "id": "BIO-006",
+   "topic": "bio-02",
+   "subtopic": "Cell organelles",
+   "difficulty": "easy",
+   "question": "The organelle responsible for the release of energy during respiration is the",
+   "options": {
+    "A": "mitochondrion",
+    "B": "Golgi body",
+    "C": "lysosome",
+    "D": "ribosome"
+   },
+   "answer": "A",
+   "explanation": "Mitochondria are the sites of aerobic respiration, where glucose is oxidised and energy is released as ATP. They are often called the powerhouse of the cell.",
+   "objective": "Relate the structure of cell organelles to their functions."
+  },
+  {
+   "id": "BIO-007",
+   "topic": "bio-02",
+   "subtopic": "Cell organelles",
+   "difficulty": "medium",
+   "question": "Protein synthesis in a cell takes place in the",
+   "options": {
+    "A": "ribosomes",
+    "B": "nucleolus",
+    "C": "vacuole",
+    "D": "chloroplast"
+   },
+   "answer": "A",
+   "explanation": "Ribosomes are the sites of protein synthesis, where amino acids are joined according to the sequence carried by messenger RNA.",
+   "objective": "Identify the organelle responsible for protein synthesis."
+  },
+  {
+   "id": "BIO-008",
+   "topic": "bio-02",
+   "subtopic": "Cell organelles",
+   "difficulty": "medium",
+   "question": "Lysosomes are described as suicide bags of the cell because they",
+   "options": {
+    "A": "contain digestive enzymes that can destroy the cell",
+    "B": "produce energy for cellular activities",
+    "C": "control all activities of the cell",
+    "D": "store water and dissolved salts"
+   },
+   "answer": "A",
+   "explanation": "Lysosomes contain powerful hydrolytic enzymes. If the lysosome membrane breaks, these enzymes are released into the cytoplasm and digest the cell itself.",
+   "objective": "Explain the function of lysosomes in the cell."
+  },
+  {
+   "id": "BIO-009",
+   "topic": "bio-02",
+   "subtopic": "Cell theory",
+   "difficulty": "medium",
+   "question": "Which statement forms part of the cell theory?",
+   "options": {
+    "A": "All cells contain chloroplasts",
+    "B": "All cells are the same size and shape",
+    "C": "All living organisms are composed of one or more cells",
+    "D": "Cells arise spontaneously from non-living matter"
+   },
+   "answer": "C",
+   "explanation": "The cell theory states that all living things are made of cells, that the cell is the basic unit of life, and that new cells arise from pre-existing cells.",
+   "objective": "State the main propositions of the cell theory."
+  },
+  {
+   "id": "BIO-010",
+   "topic": "bio-02",
+   "subtopic": "Plant and animal cells",
+   "difficulty": "hard",
+   "question": "The part of the cell that controls the movement of substances into and out of the cell is the",
+   "options": {
+    "A": "cell membrane",
+    "B": "nuclear membrane",
+    "C": "cell wall",
+    "D": "cytoplasm"
+   },
+   "answer": "A",
+   "explanation": "The cell membrane is selectively permeable, allowing some substances through while preventing others. The cell wall, where present, is fully permeable and gives support rather than control.",
+   "objective": "Explain the role of the cell membrane in regulating transport."
+  },
+  {
+   "id": "BIO-011",
+   "topic": "bio-03",
+   "subtopic": "Mitosis",
+   "difficulty": "easy",
+   "question": "Mitosis results in the production of",
+   "options": {
+    "A": "four genetically different cells",
+    "B": "four identical gametes",
+    "C": "two genetically identical cells",
+    "D": "two cells with half the chromosome number"
+   },
+   "answer": "C",
+   "explanation": "Mitosis produces two daughter cells with the same chromosome number and the same genetic information as the parent cell. Meiosis is the division that produces four non-identical cells with half the chromosome number.",
+   "objective": "Describe the outcome of mitotic cell division."
+  },
+  {
+   "id": "BIO-012",
+   "topic": "bio-03",
+   "subtopic": "Meiosis",
+   "difficulty": "medium",
+   "question": "Crossing over, which increases genetic variation, occurs during",
+   "options": {
+    "A": "interphase",
+    "B": "anaphase of mitosis",
+    "C": "telophase II of meiosis",
+    "D": "prophase I of meiosis"
+   },
+   "answer": "D",
+   "explanation": "During prophase I homologous chromosomes pair and exchange segments at the chiasmata. This recombination produces new combinations of alleles.",
+   "objective": "Identify the stage at which crossing over occurs and its significance."
+  },
+  {
+   "id": "BIO-013",
+   "topic": "bio-03",
+   "subtopic": "Significance of cell division",
+   "difficulty": "medium",
+   "question": "If a body cell of an organism contains 24 chromosomes, how many chromosomes will each of its gametes contain?",
+   "options": {
+    "A": "6",
+    "B": "12",
+    "C": "24",
+    "D": "48"
+   },
+   "answer": "B",
+   "explanation": "Gametes are formed by meiosis, which halves the chromosome number. Half of 24 is 12.",
+   "objective": "Calculate chromosome numbers in cells produced by meiosis."
+  },
+  {
+   "id": "BIO-014",
+   "topic": "bio-03",
+   "subtopic": "Mitosis",
+   "difficulty": "medium",
+   "question": "During which stage of mitosis do chromosomes line up along the equator of the cell?",
+   "options": {
+    "A": "Prophase",
+    "B": "Telophase",
+    "C": "Metaphase",
+    "D": "Anaphase"
+   },
+   "answer": "C",
+   "explanation": "In metaphase the chromosomes become arranged on the equatorial plate before the spindle fibres pull the chromatids apart in anaphase.",
+   "objective": "Describe the stages of mitosis in order."
+  },
+  {
+   "id": "BIO-015",
+   "topic": "bio-03",
+   "subtopic": "Significance of cell division",
+   "difficulty": "hard",
+   "question": "Meiosis is important in sexual reproduction mainly because it",
+   "options": {
+    "A": "increases the chromosome number in gametes",
+    "B": "maintains a constant chromosome number from generation to generation",
+    "C": "prevents variation among offspring",
+    "D": "produces identical offspring"
+   },
+   "answer": "B",
+   "explanation": "Because gametes carry half the chromosome number, fertilisation restores the full number. Without meiosis the chromosome number would double in every generation.",
+   "objective": "Explain the significance of meiosis in sexual reproduction."
+  },
+  {
+   "id": "BIO-016",
+   "topic": "bio-04",
+   "subtopic": "Osmosis",
+   "difficulty": "easy",
+   "question": "Osmosis is best defined as the movement of",
+   "options": {
+    "A": "water molecules against a concentration gradient using ATP",
+    "B": "any molecule across a membrane using energy",
+    "C": "water molecules from a dilute to a concentrated solution through a semi-permeable membrane",
+    "D": "solute molecules from a region of high to low concentration"
+   },
+   "answer": "C",
+   "explanation": "Osmosis is the movement of water from a region of higher water potential (more dilute) to a region of lower water potential (more concentrated) through a semi-permeable membrane.",
+   "objective": "Define osmosis correctly."
+  },
+  {
+   "id": "BIO-017",
+   "topic": "bio-04",
+   "subtopic": "Active transport",
+   "difficulty": "medium",
+   "question": "Which of the following processes requires energy in the form of ATP?",
+   "options": {
+    "A": "Osmosis",
+    "B": "Active transport",
+    "C": "Diffusion",
+    "D": "Plasmolysis"
+   },
+   "answer": "B",
+   "explanation": "Active transport moves substances against their concentration gradient and therefore requires metabolic energy. Diffusion and osmosis are passive processes.",
+   "objective": "Distinguish between passive and active transport."
+  },
+  {
+   "id": "BIO-018",
+   "topic": "bio-04",
+   "subtopic": "Plasmolysis and turgidity",
+   "difficulty": "medium",
+   "question": "A plant cell placed in a concentrated sugar solution will",
+   "options": {
+    "A": "become plasmolysed",
+    "B": "burst",
+    "C": "become turgid",
+    "D": "remain unchanged"
+   },
+   "answer": "A",
+   "explanation": "Water leaves the cell by osmosis into the more concentrated solution. The protoplasm shrinks away from the cell wall, and the cell is said to be plasmolysed.",
+   "objective": "Predict the effect of different solutions on plant cells."
+  },
+  {
+   "id": "BIO-019",
+   "topic": "bio-04",
+   "subtopic": "Diffusion",
+   "difficulty": "medium",
+   "question": "The smell of a perfume opened at one corner of a room spreads throughout the room by",
+   "options": {
+    "A": "transpiration",
+    "B": "diffusion",
+    "C": "osmosis",
+    "D": "active transport"
+   },
+   "answer": "B",
+   "explanation": "Diffusion is the movement of particles from a region of higher concentration to a region of lower concentration until they are evenly spread.",
+   "objective": "Identify everyday examples of diffusion."
+  },
+  {
+   "id": "BIO-020",
+   "topic": "bio-04",
+   "subtopic": "Plasmolysis and turgidity",
+   "difficulty": "hard",
+   "question": "An animal cell placed in distilled water will eventually",
+   "options": {
+    "A": "become plasmolysed",
+    "B": "become flaccid",
+    "C": "become turgid without bursting",
+    "D": "burst"
+   },
+   "answer": "D",
+   "explanation": "Water enters the animal cell by osmosis. Having no cell wall to resist the pressure, the cell swells and bursts, a process called haemolysis in red blood cells.",
+   "objective": "Compare the effects of osmosis on plant and animal cells."
+  },
+  {
+   "id": "BIO-021",
+   "topic": "bio-05",
+   "subtopic": "Photosynthesis",
+   "difficulty": "easy",
+   "question": "The raw materials required for photosynthesis are",
+   "options": {
+    "A": "carbon dioxide and water",
+    "B": "glucose and oxygen",
+    "C": "carbon dioxide and oxygen",
+    "D": "oxygen and water"
+   },
+   "answer": "A",
+   "explanation": "Green plants use carbon dioxide and water, in the presence of sunlight and chlorophyll, to make glucose and release oxygen.",
+   "objective": "State the raw materials and products of photosynthesis."
+  },
+  {
+   "id": "BIO-022",
+   "topic": "bio-05",
+   "subtopic": "Photosynthesis",
+   "difficulty": "medium",
+   "question": "In an experiment, a destarched leaf was partly covered with black paper and the plant left in sunlight for several hours. When tested with iodine solution, the covered part did NOT turn blue-black because",
+   "options": {
+    "A": "chlorophyll was absent from that part",
+    "B": "the leaf was still destarched",
+    "C": "carbon dioxide could not reach that part",
+    "D": "light was excluded from that part"
+   },
+   "answer": "D",
+   "explanation": "The black paper excluded light, so photosynthesis could not take place there and no starch was formed. The rest of the leaf had chlorophyll, carbon dioxide and light, and so stained blue-black.",
+   "objective": "Interpret experiments showing that light is necessary for photosynthesis."
+  },
+  {
+   "id": "BIO-023",
+   "topic": "bio-05",
+   "subtopic": "Classes of food",
+   "difficulty": "easy",
+   "question": "Which class of food is the body's primary source of energy?",
+   "options": {
+    "A": "Carbohydrates",
+    "B": "Mineral salts",
+    "C": "Vitamins",
+    "D": "Proteins"
+   },
+   "answer": "A",
+   "explanation": "Carbohydrates are oxidised readily during respiration and are the body's main and most immediate source of energy. Proteins are mainly for growth and repair.",
+   "objective": "Relate classes of food to their functions in the body."
+  },
+  {
+   "id": "BIO-024",
+   "topic": "bio-05",
+   "subtopic": "Digestive enzymes",
+   "difficulty": "medium",
+   "question": "The enzyme that digests proteins in the acidic medium of the stomach is",
+   "options": {
+    "A": "maltase",
+    "B": "ptyalin",
+    "C": "lipase",
+    "D": "pepsin"
+   },
+   "answer": "D",
+   "explanation": "Pepsin works best in the acidic conditions created by hydrochloric acid in the stomach, where it breaks proteins down into peptides.",
+   "objective": "Match digestive enzymes to their substrates and conditions."
+  },
+  {
+   "id": "BIO-025",
+   "topic": "bio-05",
+   "subtopic": "Mammalian digestive system",
+   "difficulty": "medium",
+   "question": "The main function of bile in digestion is to",
+   "options": {
+    "A": "digest proteins into amino acids",
+    "B": "convert starch into maltose",
+    "C": "absorb digested food",
+    "D": "emulsify fats into smaller droplets"
+   },
+   "answer": "D",
+   "explanation": "Bile contains no digestive enzymes. It emulsifies fats, increasing their surface area so that lipase can act on them more effectively, and it neutralises stomach acid.",
+   "objective": "Explain the role of bile in the digestion of fats."
+  },
+  {
+   "id": "BIO-026",
+   "topic": "bio-05",
+   "subtopic": "Classes of food",
+   "difficulty": "medium",
+   "question": "A deficiency of vitamin C in the diet results in",
+   "options": {
+    "A": "rickets",
+    "B": "scurvy",
+    "C": "night blindness",
+    "D": "beri-beri"
+   },
+   "answer": "B",
+   "explanation": "Vitamin C (ascorbic acid) is needed for healthy connective tissue. Its deficiency causes scurvy, with bleeding gums and poor wound healing. Rickets is vitamin D deficiency and night blindness is vitamin A deficiency.",
+   "objective": "Associate vitamin deficiencies with their diseases."
+  },
+  {
+   "id": "BIO-027",
+   "topic": "bio-05",
+   "subtopic": "Modes of nutrition",
+   "difficulty": "hard",
+   "question": "An organism that feeds on dead and decaying organic matter is described as",
+   "options": {
+    "A": "saprophytic",
+    "B": "autotrophic",
+    "C": "parasitic",
+    "D": "holozoic"
+   },
+   "answer": "A",
+   "explanation": "Saprophytes, such as many fungi and bacteria, secrete enzymes onto dead organic matter and absorb the digested products. Parasites feed on living hosts.",
+   "objective": "Classify organisms by their mode of nutrition."
+  },
+  {
+   "id": "BIO-028",
+   "topic": "bio-06",
+   "subtopic": "Xylem and phloem",
+   "difficulty": "easy",
+   "question": "The tissue that conducts water and mineral salts from the roots to the leaves is the",
+   "options": {
+    "A": "xylem",
+    "B": "cambium",
+    "C": "cortex",
+    "D": "phloem"
+   },
+   "answer": "A",
+   "explanation": "Xylem vessels carry water and dissolved mineral salts upwards from the roots. Phloem transports manufactured food in both directions.",
+   "objective": "Distinguish between the functions of xylem and phloem."
+  },
+  {
+   "id": "BIO-029",
+   "topic": "bio-06",
+   "subtopic": "Transpiration",
+   "difficulty": "medium",
+   "question": "Which of the following conditions will increase the rate of transpiration in a plant?",
+   "options": {
+    "A": "Absence of light",
+    "B": "Low temperature",
+    "C": "Windy conditions",
+    "D": "High humidity"
+   },
+   "answer": "C",
+   "explanation": "Wind carries away the water vapour that collects around the leaf, keeping the diffusion gradient steep and increasing transpiration. High humidity and low temperature both reduce it.",
+   "objective": "Explain the factors affecting the rate of transpiration."
+  },
+  {
+   "id": "BIO-030",
+   "topic": "bio-06",
+   "subtopic": "The mammalian heart",
+   "difficulty": "medium",
+   "question": "The blood vessel that carries oxygenated blood from the lungs to the heart is the",
+   "options": {
+    "A": "pulmonary vein",
+    "B": "vena cava",
+    "C": "pulmonary artery",
+    "D": "aorta"
+   },
+   "answer": "A",
+   "explanation": "The pulmonary vein is the only vein that carries oxygenated blood, taking it from the lungs to the left atrium. The pulmonary artery carries deoxygenated blood to the lungs.",
+   "objective": "Trace the path of blood through the heart and lungs."
+  },
+  {
+   "id": "BIO-031",
+   "topic": "bio-06",
+   "subtopic": "Blood and circulation",
+   "difficulty": "medium",
+   "question": "The component of blood responsible for the transport of oxygen is the",
+   "options": {
+    "A": "red blood cell",
+    "B": "platelet",
+    "C": "white blood cell",
+    "D": "plasma"
+   },
+   "answer": "A",
+   "explanation": "Red blood cells contain haemoglobin, which combines reversibly with oxygen to form oxyhaemoglobin. White blood cells defend the body and platelets help in clotting.",
+   "objective": "Relate the components of blood to their functions."
+  },
+  {
+   "id": "BIO-032",
+   "topic": "bio-06",
+   "subtopic": "The mammalian heart",
+   "difficulty": "hard",
+   "question": "The left ventricle of the mammalian heart has a thicker wall than the right ventricle because it",
+   "options": {
+    "A": "contains more blood",
+    "B": "pumps blood to the whole body",
+    "C": "pumps blood only to the lungs",
+    "D": "receives blood from the lungs"
+   },
+   "answer": "B",
+   "explanation": "The left ventricle must generate enough pressure to drive blood round the entire body, so its muscular wall is thicker. The right ventricle pumps only as far as the lungs.",
+   "objective": "Relate heart structure to function."
+  },
+  {
+   "id": "BIO-033",
+   "topic": "bio-07",
+   "subtopic": "Aerobic respiration",
+   "difficulty": "easy",
+   "question": "The complete oxidation of one molecule of glucose during aerobic respiration yields carbon dioxide, water and",
+   "options": {
+    "A": "glucose",
+    "B": "energy",
+    "C": "lactic acid",
+    "D": "ethanol"
+   },
+   "answer": "B",
+   "explanation": "Aerobic respiration releases energy, stored as ATP, together with carbon dioxide and water. Ethanol and lactic acid are products of anaerobic respiration.",
+   "objective": "State the products of aerobic respiration."
+  },
+  {
+   "id": "BIO-034",
+   "topic": "bio-07",
+   "subtopic": "Anaerobic respiration",
+   "difficulty": "medium",
+   "question": "Anaerobic respiration in muscles during vigorous exercise produces",
+   "options": {
+    "A": "water and carbon dioxide",
+    "B": "ethanol and carbon dioxide",
+    "C": "glucose and oxygen",
+    "D": "lactic acid"
+   },
+   "answer": "D",
+   "explanation": "When oxygen supply is insufficient, muscle cells convert glucose to lactic acid, releasing a small amount of energy. The accumulation of lactic acid causes muscle fatigue.",
+   "objective": "Compare anaerobic respiration in animals and in yeast."
+  },
+  {
+   "id": "BIO-035",
+   "topic": "bio-07",
+   "subtopic": "Respiratory organs",
+   "difficulty": "medium",
+   "question": "The respiratory organ of a fish is the",
+   "options": {
+    "A": "lung",
+    "B": "skin",
+    "C": "trachea",
+    "D": "gill"
+   },
+   "answer": "D",
+   "explanation": "Fish use gills, which are richly supplied with blood capillaries and present a large surface area for the exchange of gases dissolved in water.",
+   "objective": "Match organisms to their respiratory organs."
+  },
+  {
+   "id": "BIO-036",
+   "topic": "bio-07",
+   "subtopic": "Gaseous exchange",
+   "difficulty": "medium",
+   "question": "Gaseous exchange in the leaves of a plant takes place mainly through the",
+   "options": {
+    "A": "cuticle",
+    "B": "stomata",
+    "C": "xylem",
+    "D": "epidermis"
+   },
+   "answer": "B",
+   "explanation": "Stomata are pores, usually on the lower surface of the leaf, that open and close under the control of guard cells to allow the exchange of carbon dioxide, oxygen and water vapour.",
+   "objective": "Describe how plants exchange gases with the atmosphere."
+  },
+  {
+   "id": "BIO-037",
+   "topic": "bio-07",
+   "subtopic": "Aerobic respiration",
+   "difficulty": "hard",
+   "question": "Which of the following features of the alveolus is LEAST important for efficient gaseous exchange?",
+   "options": {
+    "A": "Rich network of blood capillaries",
+    "B": "Moist inner surface",
+    "C": "Thin, one-cell-thick wall",
+    "D": "Presence of cartilage rings"
+   },
+   "answer": "D",
+   "explanation": "Cartilage rings support the trachea and bronchi and keep them open; they are not a feature of alveoli. Thin walls, good blood supply and a moist surface all speed up diffusion.",
+   "objective": "Relate the structure of the alveolus to efficient gaseous exchange."
+  },
+  {
+   "id": "BIO-038",
+   "topic": "bio-08",
+   "subtopic": "Excretory organs",
+   "difficulty": "easy",
+   "question": "The main nitrogenous waste product excreted by mammals is",
+   "options": {
+    "A": "uric acid",
+    "B": "ammonia",
+    "C": "urea",
+    "D": "carbon dioxide"
+   },
+   "answer": "C",
+   "explanation": "Mammals convert the ammonia produced by deamination into the less toxic urea in the liver, and excrete it in urine. Birds and insects excrete uric acid.",
+   "objective": "Identify the main excretory products of different organisms."
+  },
+  {
+   "id": "BIO-039",
+   "topic": "bio-08",
+   "subtopic": "The kidney and nephron",
+   "difficulty": "medium",
+   "question": "Ultrafiltration in the kidney takes place in the",
+   "options": {
+    "A": "ureter",
+    "B": "loop of Henle",
+    "C": "Bowman's capsule",
+    "D": "collecting duct"
+   },
+   "answer": "C",
+   "explanation": "Blood under high pressure in the glomerulus is filtered into the Bowman's capsule. Small molecules pass through while blood cells and large proteins remain in the blood.",
+   "objective": "Describe urine formation in the nephron."
+  },
+  {
+   "id": "BIO-040",
+   "topic": "bio-08",
+   "subtopic": "Osmoregulation",
+   "difficulty": "medium",
+   "question": "The hormone that controls the reabsorption of water in the kidney tubules is",
+   "options": {
+    "A": "thyroxine",
+    "B": "adrenaline",
+    "C": "insulin",
+    "D": "antidiuretic hormone"
+   },
+   "answer": "D",
+   "explanation": "Antidiuretic hormone (ADH), released by the pituitary gland, increases the permeability of the collecting ducts to water, so more water is reabsorbed and less urine is produced.",
+   "objective": "Explain hormonal control of osmoregulation."
+  },
+  {
+   "id": "BIO-041",
+   "topic": "bio-08",
+   "subtopic": "Excretory organs",
+   "difficulty": "medium",
+   "question": "Which of the following is an excretory organ in plants?",
+   "options": {
+    "A": "Root hair",
+    "B": "Xylem",
+    "C": "Cambium",
+    "D": "Leaf"
+   },
+   "answer": "D",
+   "explanation": "Plants lose excretory products such as oxygen, carbon dioxide and water vapour through the stomata of the leaves, and store others in leaves that are later shed.",
+   "objective": "Identify excretory structures in plants."
+  },
+  {
+   "id": "BIO-042",
+   "topic": "bio-08",
+   "subtopic": "Temperature regulation",
+   "difficulty": "hard",
+   "question": "When the body temperature of a mammal rises above normal, the body responds by",
+   "options": {
+    "A": "raising the hair and reducing sweating",
+    "B": "dilating the skin arterioles and sweating",
+    "C": "constricting the skin arterioles and shivering",
+    "D": "increasing the metabolic rate"
+   },
+   "answer": "B",
+   "explanation": "Vasodilation brings more blood to the skin surface so that heat is lost by radiation, while the evaporation of sweat removes latent heat. Shivering and vasoconstriction are responses to cold.",
+   "objective": "Describe the mechanisms of temperature regulation in mammals."
+  },
+  {
+   "id": "BIO-043",
+   "topic": "bio-09",
+   "subtopic": "Skeleton and skeletal materials",
+   "difficulty": "easy",
+   "question": "The skeleton of an insect is an example of",
+   "options": {
+    "A": "a hydrostatic skeleton",
+    "B": "a cartilaginous skeleton",
+    "C": "an endoskeleton",
+    "D": "an exoskeleton"
+   },
+   "answer": "D",
+   "explanation": "Insects have a hard outer covering of chitin called an exoskeleton, which supports the body and protects it, and must be shed during moulting for growth.",
+   "objective": "Identify types of skeleton in different animals."
+  },
+  {
+   "id": "BIO-044",
+   "topic": "bio-09",
+   "subtopic": "Types of joints",
+   "difficulty": "medium",
+   "question": "The type of joint found at the elbow, allowing movement in one plane only, is a",
+   "options": {
+    "A": "hinge joint",
+    "B": "gliding joint",
+    "C": "ball and socket joint",
+    "D": "immovable joint"
+   },
+   "answer": "A",
+   "explanation": "A hinge joint permits movement in one plane, like the opening and closing of a door. The hip and shoulder are ball and socket joints, which allow movement in many planes.",
+   "objective": "Classify joints according to the movement they permit."
+  },
+  {
+   "id": "BIO-045",
+   "topic": "bio-09",
+   "subtopic": "Muscles",
+   "difficulty": "medium",
+   "question": "Muscles that work in opposition to each other, such as the biceps and triceps, are described as",
+   "options": {
+    "A": "voluntary muscles",
+    "B": "cardiac muscles",
+    "C": "antagonistic muscles",
+    "D": "smooth muscles"
+   },
+   "answer": "C",
+   "explanation": "Antagonistic muscles work in pairs: as one contracts the other relaxes. Muscles can only pull, not push, so pairs are needed to move a bone in both directions.",
+   "objective": "Explain how antagonistic muscles bring about movement."
+  },
+  {
+   "id": "BIO-046",
+   "topic": "bio-09",
+   "subtopic": "Support in plants",
+   "difficulty": "hard",
+   "question": "Support in young herbaceous plants is provided mainly by",
+   "options": {
+    "A": "turgidity of the cells",
+    "B": "lignified xylem vessels",
+    "C": "the root cap",
+    "D": "the waxy cuticle"
+   },
+   "answer": "A",
+   "explanation": "In soft, young plants the cells are kept firm by turgor pressure as water presses the protoplasm against the cell wall. When the plant loses water it wilts.",
+   "objective": "Explain the mechanisms of support in plants."
+  },
+  {
+   "id": "BIO-047",
+   "topic": "bio-10",
+   "subtopic": "Nervous system",
+   "difficulty": "easy",
+   "question": "The basic structural and functional unit of the nervous system is the",
+   "options": {
+    "A": "axon",
+    "B": "nephron",
+    "C": "synapse",
+    "D": "neurone"
+   },
+   "answer": "D",
+   "explanation": "A neurone, or nerve cell, is the unit of the nervous system. The axon is part of a neurone and the synapse is the junction between two neurones.",
+   "objective": "Identify the structural unit of the nervous system."
+  },
+  {
+   "id": "BIO-048",
+   "topic": "bio-10",
+   "subtopic": "Reflex action",
+   "difficulty": "medium",
+   "question": "Withdrawing the hand quickly from a hot object is an example of",
+   "options": {
+    "A": "a simple reflex action",
+    "B": "a voluntary action",
+    "C": "a conditioned reflex",
+    "D": "a tropic response"
+   },
+   "answer": "A",
+   "explanation": "A simple reflex is rapid, automatic and does not involve the conscious part of the brain. The impulse passes through a reflex arc involving the spinal cord.",
+   "objective": "Distinguish between reflex and voluntary actions."
+  },
+  {
+   "id": "BIO-049",
+   "topic": "bio-10",
+   "subtopic": "Hormones in animals",
+   "difficulty": "medium",
+   "question": "Insulin, which lowers blood sugar level, is secreted by the",
+   "options": {
+    "A": "adrenal gland",
+    "B": "thyroid gland",
+    "C": "liver",
+    "D": "pancreas"
+   },
+   "answer": "D",
+   "explanation": "The islets of Langerhans in the pancreas secrete insulin, which causes the liver and muscles to take up glucose and store it as glycogen.",
+   "objective": "Match hormones to the glands that produce them."
+  },
+  {
+   "id": "BIO-050",
+   "topic": "bio-10",
+   "subtopic": "Plant hormones and tropisms",
+   "difficulty": "medium",
+   "question": "The growth of a plant shoot towards a source of light is called",
+   "options": {
+    "A": "geotropism",
+    "B": "hydrotropism",
+    "C": "phototropism",
+    "D": "thigmotropism"
+   },
+   "answer": "C",
+   "explanation": "Phototropism is a growth response to the direction of light. Shoots are positively phototropic because auxin accumulates on the shaded side, causing it to elongate faster.",
+   "objective": "Identify types of tropism and their stimuli."
+  },
+  {
+   "id": "BIO-051",
+   "topic": "bio-10",
+   "subtopic": "Sense organs",
+   "difficulty": "hard",
+   "question": "The part of the eye that controls the amount of light entering it is the",
+   "options": {
+    "A": "iris",
+    "B": "cornea",
+    "C": "retina",
+    "D": "lens"
+   },
+   "answer": "A",
+   "explanation": "The iris is the coloured muscular ring that adjusts the size of the pupil: it constricts in bright light and dilates in dim light. The retina detects light and the lens focuses it.",
+   "objective": "Relate the parts of the eye to their functions."
+  },
+  {
+   "id": "BIO-052",
+   "topic": "bio-11",
+   "subtopic": "Asexual reproduction",
+   "difficulty": "easy",
+   "question": "Reproduction in which a new organism develops from a single parent without the fusion of gametes is",
+   "options": {
+    "A": "cross pollination",
+    "B": "fertilisation",
+    "C": "sexual reproduction",
+    "D": "asexual reproduction"
+   },
+   "answer": "D",
+   "explanation": "Asexual reproduction involves one parent only and produces offspring genetically identical to that parent. Binary fission, budding and vegetative propagation are examples.",
+   "objective": "Distinguish between sexual and asexual reproduction."
+  },
+  {
+   "id": "BIO-053",
+   "topic": "bio-11",
+   "subtopic": "Reproduction in flowering plants",
+   "difficulty": "medium",
+   "question": "The male reproductive part of a flower is the",
+   "options": {
+    "A": "ovary",
+    "B": "stamen",
+    "C": "carpel",
+    "D": "sepal"
+   },
+   "answer": "B",
+   "explanation": "The stamen consists of the anther, which produces pollen grains, and the filament that supports it. The carpel, comprising stigma, style and ovary, is the female part.",
+   "objective": "Identify the parts of a flower and their functions."
+  },
+  {
+   "id": "BIO-054",
+   "topic": "bio-11",
+   "subtopic": "Pollination and fertilisation",
+   "difficulty": "medium",
+   "question": "Which of the following is a feature of a wind-pollinated flower?",
+   "options": {
+    "A": "Feathery stigma and light pollen",
+    "B": "Sticky pollen in small quantity",
+    "C": "Scented nectar",
+    "D": "Brightly coloured petals"
+   },
+   "answer": "A",
+   "explanation": "Wind-pollinated flowers produce large amounts of small, light, smooth pollen and have large feathery stigmas that trap it. Bright colours and scent attract insects instead.",
+   "objective": "Compare adaptations for wind and insect pollination."
+  },
+  {
+   "id": "BIO-055",
+   "topic": "bio-11",
+   "subtopic": "Reproduction in mammals",
+   "difficulty": "medium",
+   "question": "Fertilisation in the human female normally occurs in the",
+   "options": {
+    "A": "uterus",
+    "B": "vagina",
+    "C": "oviduct",
+    "D": "ovary"
+   },
+   "answer": "C",
+   "explanation": "The sperm meets and fuses with the ovum in the oviduct, also called the fallopian tube. The resulting zygote then moves to the uterus to implant.",
+   "objective": "Describe fertilisation and implantation in mammals."
+  },
+  {
+   "id": "BIO-056",
+   "topic": "bio-11",
+   "subtopic": "Reproduction in flowering plants",
+   "difficulty": "hard",
+   "question": "The transfer of pollen from the anther of one flower to the stigma of another flower on a different plant of the same species is called",
+   "options": {
+    "A": "germination",
+    "B": "double fertilisation",
+    "C": "self pollination",
+    "D": "cross pollination"
+   },
+   "answer": "D",
+   "explanation": "Cross pollination involves two separate plants of the same species and increases genetic variation among the offspring.",
+   "objective": "Distinguish between self and cross pollination."
+  },
+  {
+   "id": "BIO-057",
+   "topic": "bio-12",
+   "subtopic": "Germination",
+   "difficulty": "easy",
+   "question": "Which of the following is NOT a condition necessary for seed germination?",
+   "options": {
+    "A": "Suitable temperature",
+    "B": "Light",
+    "C": "Oxygen",
+    "D": "Water"
+   },
+   "answer": "B",
+   "explanation": "Most seeds germinate equally well in darkness. Water, oxygen and a suitable temperature are essential, but light is not a general requirement.",
+   "objective": "State the conditions necessary for germination."
+  },
+  {
+   "id": "BIO-058",
+   "topic": "bio-12",
+   "subtopic": "Germination",
+   "difficulty": "medium",
+   "question": "In epigeal germination, the cotyledons are",
+   "options": {
+    "A": "converted into roots",
+    "B": "absent from the seed",
+    "C": "left below the soil surface",
+    "D": "brought above the soil surface"
+   },
+   "answer": "D",
+   "explanation": "In epigeal germination the hypocotyl elongates and pushes the cotyledons above the ground, as in cowpea and castor oil. In hypogeal germination they remain below the soil, as in maize.",
+   "objective": "Distinguish between epigeal and hypogeal germination."
+  },
+  {
+   "id": "BIO-059",
+   "topic": "bio-12",
+   "subtopic": "Metamorphosis",
+   "difficulty": "medium",
+   "question": "The correct sequence of stages in the complete metamorphosis of a butterfly is",
+   "options": {
+    "A": "larva, egg, pupa, adult",
+    "B": "egg, larva, pupa, adult",
+    "C": "egg, pupa, larva, adult",
+    "D": "egg, nymph, pupa, adult"
+   },
+   "answer": "B",
+   "explanation": "Complete metamorphosis passes through four distinct stages: egg, larva (caterpillar), pupa (chrysalis) and adult. Insects with incomplete metamorphosis have a nymph stage instead.",
+   "objective": "Describe the stages of complete and incomplete metamorphosis."
+  },
+  {
+   "id": "BIO-060",
+   "topic": "bio-12",
+   "subtopic": "Growth curves",
+   "difficulty": "hard",
+   "question": "The typical growth curve of an organism plotted against time is described as",
+   "options": {
+    "A": "U-shaped",
+    "B": "a straight line",
+    "C": "a horizontal line",
+    "D": "S-shaped (sigmoid)"
+   },
+   "answer": "D",
+   "explanation": "Growth is slow at first (lag phase), then rapid (exponential phase), then slows and levels off as the organism matures, giving a sigmoid or S-shaped curve.",
+   "objective": "Interpret growth curves."
+  },
+  {
+   "id": "BIO-061",
+   "topic": "bio-13",
+   "subtopic": "Mendel's work",
+   "difficulty": "easy",
+   "question": "The scientist regarded as the father of genetics is",
+   "options": {
+    "A": "Jean Lamarck",
+    "B": "Gregor Mendel",
+    "C": "Charles Darwin",
+    "D": "Louis Pasteur"
+   },
+   "answer": "B",
+   "explanation": "Gregor Mendel's experiments on garden peas established the basic laws of inheritance, earning him the title father of genetics.",
+   "objective": "Recall the contributions of key scientists in genetics."
+  },
+  {
+   "id": "BIO-062",
+   "topic": "bio-13",
+   "subtopic": "Monohybrid inheritance",
+   "difficulty": "medium",
+   "question": "A cross between two heterozygous tall pea plants (Tt x Tt) produces offspring in the phenotypic ratio",
+   "options": {
+    "A": "all tall",
+    "B": "3 tall : 1 short",
+    "C": "1 tall : 1 short",
+    "D": "2 tall : 2 short"
+   },
+   "answer": "B",
+   "explanation": "The offspring are 1 TT : 2 Tt : 1 tt. Since T is dominant, three of the four are tall and one is short, giving the classic 3:1 phenotypic ratio.",
+   "objective": "Predict the outcome of a monohybrid cross."
+  },
+  {
+   "id": "BIO-063",
+   "topic": "bio-13",
+   "subtopic": "Sex determination",
+   "difficulty": "medium",
+   "question": "In humans, the sex of a child is determined by the",
+   "options": {
+    "A": "father's sperm cell",
+    "B": "number of chromosomes in the zygote",
+    "C": "mother's egg cell",
+    "D": "age of the parents"
+   },
+   "answer": "A",
+   "explanation": "All eggs carry an X chromosome, while sperm may carry either X or Y. The sperm that fertilises the egg therefore determines whether the child is XX (female) or XY (male).",
+   "objective": "Explain the chromosomal basis of sex determination."
+  },
+  {
+   "id": "BIO-064",
+   "topic": "bio-13",
+   "subtopic": "Sex-linked traits",
+   "difficulty": "hard",
+   "question": "Haemophilia and red-green colour blindness are more common in males than females because",
+   "options": {
+    "A": "females cannot inherit the alleles",
+    "B": "males have only one X chromosome, so a single recessive allele is expressed",
+    "C": "the genes are carried on the Y chromosome",
+    "D": "the conditions are dominant in males only"
+   },
+   "answer": "B",
+   "explanation": "These recessive alleles are carried on the X chromosome. A male has only one X, so one copy of the allele shows in his phenotype, while a female needs two copies to be affected.",
+   "objective": "Explain the inheritance pattern of sex-linked characters."
+  },
+  {
+   "id": "BIO-065",
+   "topic": "bio-13",
+   "subtopic": "Variation",
+   "difficulty": "medium",
+   "question": "Which of the following shows continuous variation in humans?",
+   "options": {
+    "A": "Sex",
+    "B": "Ability to roll the tongue",
+    "C": "Height",
+    "D": "ABO blood group"
+   },
+   "answer": "C",
+   "explanation": "Height varies gradually over a range of values and is controlled by many genes together with the environment. Blood group, tongue rolling and sex fall into distinct categories.",
+   "objective": "Distinguish between continuous and discontinuous variation."
+  },
+  {
+   "id": "BIO-066",
+   "topic": "bio-13",
+   "subtopic": "Applications of genetics",
+   "difficulty": "medium",
+   "question": "A person with blood group AB can receive blood from a donor of blood group",
+   "options": {
+    "A": "AB only",
+    "B": "A, B, AB or O",
+    "C": "A only",
+    "D": "B only"
+   },
+   "answer": "B",
+   "explanation": "Group AB plasma contains neither anti-A nor anti-B antibodies, so no donor red cells are agglutinated. This is why AB is called the universal recipient.",
+   "objective": "Apply knowledge of blood groups to transfusion."
+  },
+  {
+   "id": "BIO-067",
+   "topic": "bio-14",
+   "subtopic": "Lamarck and Darwin",
+   "difficulty": "medium",
+   "question": "The theory that organisms with favourable variations survive and reproduce more successfully than others is known as",
+   "options": {
+    "A": "inheritance of acquired characters",
+    "B": "use and disuse",
+    "C": "natural selection",
+    "D": "spontaneous generation"
+   },
+   "answer": "C",
+   "explanation": "Darwin's theory of natural selection states that individuals best adapted to their environment are more likely to survive and pass on their characteristics. Use and disuse is Lamarck's idea.",
+   "objective": "Compare the theories of Lamarck and Darwin."
+  },
+  {
+   "id": "BIO-068",
+   "topic": "bio-14",
+   "subtopic": "Evidence of evolution",
+   "difficulty": "medium",
+   "question": "Structures with the same basic plan and origin but performing different functions, such as the forelimbs of a whale and a bat, are described as",
+   "options": {
+    "A": "homologous structures",
+    "B": "vestibular structures",
+    "C": "vestigial structures",
+    "D": "analogous structures"
+   },
+   "answer": "A",
+   "explanation": "Homologous structures share a common ancestral origin even though they have been adapted for different uses. Analogous structures have similar functions but different origins.",
+   "objective": "Interpret anatomical evidence for evolution."
+  },
+  {
+   "id": "BIO-069",
+   "topic": "bio-14",
+   "subtopic": "Adaptation",
+   "difficulty": "medium",
+   "question": "The appendix in humans is best described as",
+   "options": {
+    "A": "a vestigial structure",
+    "B": "an analogous structure",
+    "C": "a homologous structure",
+    "D": "an adaptive structure"
+   },
+   "answer": "A",
+   "explanation": "A vestigial structure is one that has been reduced during the course of evolution and no longer performs its original function, as the appendix has in humans.",
+   "objective": "Recognise vestigial structures as evidence of evolution."
+  },
+  {
+   "id": "BIO-070",
+   "topic": "bio-14",
+   "subtopic": "Natural selection",
+   "difficulty": "hard",
+   "question": "The development of resistance to an antibiotic in a population of bacteria is best explained by",
+   "options": {
+    "A": "the antibiotic becoming weaker over time",
+    "B": "bacteria passing on characters acquired during their lifetime",
+    "C": "the survival and multiplication of resistant individuals already present",
+    "D": "bacteria deliberately changing to survive"
+   },
+   "answer": "C",
+   "explanation": "Resistance arises by chance mutation before the antibiotic is applied. The antibiotic then kills the susceptible bacteria, leaving the resistant ones to reproduce. This is natural selection in action.",
+   "objective": "Apply the principle of natural selection to a modern example."
+  },
+  {
+   "id": "BIO-071",
+   "topic": "bio-15",
+   "subtopic": "Ecological terms",
+   "difficulty": "easy",
+   "question": "All the organisms of different species living together in a particular area constitute a",
+   "options": {
+    "A": "community",
+    "B": "population",
+    "C": "habitat",
+    "D": "biome"
+   },
+   "answer": "A",
+   "explanation": "A population is one species in an area; a community is all the populations of different species living together there; the ecosystem adds the non-living environment.",
+   "objective": "Define the basic terms used in ecology."
+  },
+  {
+   "id": "BIO-072",
+   "topic": "bio-15",
+   "subtopic": "Food chains and webs",
+   "difficulty": "easy",
+   "question": "In the food chain grass to grasshopper to lizard to hawk, the lizard is a",
+   "options": {
+    "A": "primary consumer",
+    "B": "secondary consumer",
+    "C": "decomposer",
+    "D": "producer"
+   },
+   "answer": "B",
+   "explanation": "Grass is the producer, the grasshopper that eats it is the primary consumer, the lizard that eats the grasshopper is the secondary consumer and the hawk is the tertiary consumer.",
+   "objective": "Assign organisms to trophic levels in a food chain."
+  },
+  {
+   "id": "BIO-073",
+   "topic": "bio-15",
+   "subtopic": "Energy flow",
+   "difficulty": "medium",
+   "question": "The amount of energy available decreases from one trophic level to the next mainly because",
+   "options": {
+    "A": "organisms at higher levels are larger",
+    "B": "energy is destroyed as it is transferred",
+    "C": "energy is lost as heat during respiration and in undigested matter",
+    "D": "producers absorb all the energy"
+   },
+   "answer": "C",
+   "explanation": "Only about ten per cent of the energy at one trophic level is passed on. The rest is used in respiration, lost as heat, or never consumed or digested. Energy is never destroyed, only transferred.",
+   "objective": "Explain why energy decreases along a food chain."
+  },
+  {
+   "id": "BIO-074",
+   "topic": "bio-15",
+   "subtopic": "Ecological pyramids",
+   "difficulty": "medium",
+   "question": "A pyramid of numbers may be inverted when",
+   "options": {
+    "A": "the producers are grasses",
+    "B": "there are more producers than consumers",
+    "C": "energy is lost between trophic levels",
+    "D": "a single large tree supports many insects"
+   },
+   "answer": "D",
+   "explanation": "One large producer such as a tree can support very many primary consumers, so the base of the pyramid becomes narrower than the level above it and the pyramid appears inverted.",
+   "objective": "Interpret ecological pyramids."
+  },
+  {
+   "id": "BIO-075",
+   "topic": "bio-15",
+   "subtopic": "Food chains and webs",
+   "difficulty": "hard",
+   "question": "Organisms that break down dead organic matter and return nutrients to the soil are called",
+   "options": {
+    "A": "herbivores",
+    "B": "producers",
+    "C": "decomposers",
+    "D": "carnivores"
+   },
+   "answer": "C",
+   "explanation": "Decomposers, mainly bacteria and fungi, break down dead plants and animals, releasing nutrients back into the soil for producers to use again.",
+   "objective": "Explain the role of decomposers in an ecosystem."
+  },
+  {
+   "id": "BIO-076",
+   "topic": "bio-16",
+   "subtopic": "Nutrient cycles",
+   "difficulty": "medium",
+   "question": "Nitrogen-fixing bacteria found in the root nodules of leguminous plants belong to the genus",
+   "options": {
+    "A": "Rhizobium",
+    "B": "Pseudomonas",
+    "C": "Nitrosomonas",
+    "D": "Nitrobacter"
+   },
+   "answer": "A",
+   "explanation": "Rhizobium lives symbiotically in the root nodules of legumes such as cowpea and groundnut, converting atmospheric nitrogen into compounds the plant can use.",
+   "objective": "Describe the role of microorganisms in the nitrogen cycle."
+  },
+  {
+   "id": "BIO-077",
+   "topic": "bio-16",
+   "subtopic": "Symbiosis and other associations",
+   "difficulty": "medium",
+   "question": "An association in which both organisms benefit is called",
+   "options": {
+    "A": "commensalism",
+    "B": "parasitism",
+    "C": "predation",
+    "D": "mutualism"
+   },
+   "answer": "D",
+   "explanation": "In mutualism both partners gain, as in the lichen formed by an alga and a fungus. In commensalism one benefits and the other is unaffected; in parasitism one benefits at the other's expense.",
+   "objective": "Classify biological associations between organisms."
+  },
+  {
+   "id": "BIO-078",
+   "topic": "bio-16",
+   "subtopic": "Abiotic and biotic factors",
+   "difficulty": "medium",
+   "question": "Which of the following is an abiotic factor in an ecosystem?",
+   "options": {
+    "A": "Parasites",
+    "B": "Predators",
+    "C": "Soil pH",
+    "D": "Competitors"
+   },
+   "answer": "C",
+   "explanation": "Abiotic factors are the non-living components of the environment such as temperature, light, rainfall and soil pH. Predators, competitors and parasites are biotic factors.",
+   "objective": "Distinguish between abiotic and biotic factors."
+  },
+  {
+   "id": "BIO-079",
+   "topic": "bio-16",
+   "subtopic": "Nutrient cycles",
+   "difficulty": "hard",
+   "question": "The process by which nitrates in the soil are converted back to atmospheric nitrogen is called",
+   "options": {
+    "A": "ammonification",
+    "B": "nitrification",
+    "C": "denitrification",
+    "D": "nitrogen fixation"
+   },
+   "answer": "C",
+   "explanation": "Denitrifying bacteria convert nitrates to nitrogen gas, which returns to the atmosphere. Nitrification is the reverse, converting ammonia to nitrites and then nitrates.",
+   "objective": "Describe the stages of the nitrogen cycle."
+  },
+  {
+   "id": "BIO-080",
+   "topic": "bio-16",
+   "subtopic": "Adaptation to habitats",
+   "difficulty": "medium",
+   "question": "Plants adapted to live in very dry habitats are described as",
+   "options": {
+    "A": "xerophytes",
+    "B": "halophytes",
+    "C": "hydrophytes",
+    "D": "mesophytes"
+   },
+   "answer": "A",
+   "explanation": "Xerophytes such as cacti have thick cuticles, sunken stomata and reduced leaves, all of which limit water loss in arid conditions.",
+   "objective": "Relate plant adaptations to their habitats."
+  },
+  {
+   "id": "BIO-081",
+   "topic": "bio-17",
+   "subtopic": "Pollution",
+   "difficulty": "easy",
+   "question": "Which of the following gases is mainly responsible for acid rain?",
+   "options": {
+    "A": "Oxygen",
+    "B": "Sulphur dioxide",
+    "C": "Nitrogen",
+    "D": "Helium"
+   },
+   "answer": "B",
+   "explanation": "Sulphur dioxide, released mainly by burning fossil fuels, dissolves in rain water to form sulphurous and sulphuric acids. Oxides of nitrogen contribute as well.",
+   "objective": "Identify the causes and effects of air pollution."
+  },
+  {
+   "id": "BIO-082",
+   "topic": "bio-17",
+   "subtopic": "Conservation measures",
+   "difficulty": "medium",
+   "question": "Which of the following is a method of conserving wildlife?",
+   "options": {
+    "A": "Bush burning",
+    "B": "Overgrazing",
+    "C": "Indiscriminate logging",
+    "D": "Establishment of game reserves"
+   },
+   "answer": "D",
+   "explanation": "Game reserves and national parks protect animals and their habitats from hunting and destruction. The other options all damage wildlife and their habitats.",
+   "objective": "Describe methods of conserving natural resources."
+  },
+  {
+   "id": "BIO-083",
+   "topic": "bio-17",
+   "subtopic": "Natural resources",
+   "difficulty": "medium",
+   "question": "Which of the following is a renewable natural resource?",
+   "options": {
+    "A": "Forest",
+    "B": "Crude oil",
+    "C": "Coal",
+    "D": "Natural gas"
+   },
+   "answer": "A",
+   "explanation": "Forests can be replaced by replanting within a human timescale, so they are renewable if managed properly. Fossil fuels take millions of years to form and are non-renewable.",
+   "objective": "Classify natural resources as renewable or non-renewable."
+  },
+  {
+   "id": "BIO-084",
+   "topic": "bio-17",
+   "subtopic": "Human population",
+   "difficulty": "hard",
+   "question": "Which of the following is a likely consequence of rapid human population growth in a city?",
+   "options": {
+    "A": "Improved air quality",
+    "B": "Reduced demand for housing",
+    "C": "Increased pressure on social amenities",
+    "D": "Decreased waste generation"
+   },
+   "answer": "C",
+   "explanation": "A rapidly growing population increases the demand for housing, water, schools, hospitals and transport, while also generating more waste and pollution.",
+   "objective": "Discuss the effects of population growth on the environment."
+  },
+  {
+   "id": "BIO-085",
+   "topic": "bio-18",
+   "subtopic": "Types of microorganisms",
+   "difficulty": "easy",
+   "question": "Which of the following is NOT a microorganism?",
+   "options": {
+    "A": "Virus",
+    "B": "Mushroom",
+    "C": "Amoeba",
+    "D": "Bacterium"
+   },
+   "answer": "B",
+   "explanation": "A mushroom is the large fruiting body of a fungus and is visible to the naked eye. Bacteria, viruses and Amoeba can be seen only with a microscope.",
+   "objective": "Identify the main groups of microorganisms."
+  },
+  {
+   "id": "BIO-086",
+   "topic": "bio-18",
+   "subtopic": "Beneficial microorganisms",
+   "difficulty": "medium",
+   "question": "The microorganism used in the brewing and baking industries is",
+   "options": {
+    "A": "yeast",
+    "B": "Plasmodium",
+    "C": "Rhizopus",
+    "D": "Vibrio"
+   },
+   "answer": "A",
+   "explanation": "Yeast is a unicellular fungus that ferments sugar to ethanol and carbon dioxide. The ethanol is used in brewing and the carbon dioxide makes bread rise.",
+   "objective": "State the economic importance of microorganisms."
+  },
+  {
+   "id": "BIO-087",
+   "topic": "bio-18",
+   "subtopic": "Diseases and vectors",
+   "difficulty": "medium",
+   "question": "Malaria is transmitted by the bite of",
+   "options": {
+    "A": "the tsetse fly",
+    "B": "the housefly",
+    "C": "the female Anopheles mosquito",
+    "D": "the male Anopheles mosquito"
+   },
+   "answer": "C",
+   "explanation": "Only the female Anopheles mosquito takes blood meals, which she needs to develop her eggs, and in doing so transmits the Plasmodium parasite. The tsetse fly transmits sleeping sickness.",
+   "objective": "Match diseases to their vectors."
+  },
+  {
+   "id": "BIO-088",
+   "topic": "bio-18",
+   "subtopic": "Immunity",
+   "difficulty": "medium",
+   "question": "The type of immunity acquired when a person is vaccinated is",
+   "options": {
+    "A": "natural passive immunity",
+    "B": "artificial passive immunity",
+    "C": "artificial active immunity",
+    "D": "natural active immunity"
+   },
+   "answer": "C",
+   "explanation": "A vaccine introduces a harmless form of the antigen, so the body makes its own antibodies. It is active because the body responds, and artificial because it was deliberately induced.",
+   "objective": "Classify the types of immunity."
+  },
+  {
+   "id": "BIO-089",
+   "topic": "bio-18",
+   "subtopic": "Diseases and vectors",
+   "difficulty": "hard",
+   "question": "Which of the following diseases is caused by a virus?",
+   "options": {
+    "A": "Tuberculosis",
+    "B": "Cholera",
+    "C": "Typhoid fever",
+    "D": "Measles"
+   },
+   "answer": "D",
+   "explanation": "Measles is caused by a virus and cannot be treated with antibiotics. Cholera, tuberculosis and typhoid fever are all caused by bacteria.",
+   "objective": "Distinguish between bacterial and viral diseases."
+  },
+  {
+   "id": "BIO-090",
+   "topic": "bio-05",
+   "subtopic": "Photosynthesis",
+   "difficulty": "hard",
+   "question": "The chemical equation for photosynthesis shows that for every molecule of glucose formed, the number of oxygen molecules released is",
+   "options": {
+    "A": "1",
+    "B": "3",
+    "C": "6",
+    "D": "12"
+   },
+   "answer": "C",
+   "explanation": "The balanced equation is 6CO2 + 6H2O gives C6H12O6 + 6O2. Six molecules of oxygen are released for each molecule of glucose formed.",
+   "objective": "Interpret the balanced equation for photosynthesis."
+  },
+  {
+   "id": "BIO-091",
+   "topic": "bio-02",
+   "subtopic": "Cell organelles",
+   "difficulty": "medium",
+   "question": "Which organelle is responsible for packaging and secreting cell products?",
+   "options": {
+    "A": "Nucleus",
+    "B": "Golgi apparatus",
+    "C": "Ribosome",
+    "D": "Mitochondrion"
+   },
+   "answer": "B",
+   "explanation": "The Golgi apparatus modifies, packages and dispatches proteins made by the ribosomes, releasing them in vesicles for secretion or use within the cell.",
+   "objective": "Relate organelle structure to secretory function."
+  },
+  {
+   "id": "BIO-092",
+   "topic": "bio-06",
+   "subtopic": "Blood and circulation",
+   "difficulty": "medium",
+   "question": "The process by which white blood cells engulf and destroy bacteria is called",
+   "options": {
+    "A": "agglutination",
+    "B": "phagocytosis",
+    "C": "haemolysis",
+    "D": "pinocytosis"
+   },
+   "answer": "B",
+   "explanation": "Phagocytes flow around the bacterium, enclose it in a vacuole and digest it with enzymes from lysosomes. Pinocytosis is the uptake of liquid droplets.",
+   "objective": "Describe the defensive role of white blood cells."
+  },
+  {
+   "id": "BIO-093",
+   "topic": "bio-10",
+   "subtopic": "Hormones in animals",
+   "difficulty": "medium",
+   "question": "The hormone released in large amounts during fear or anger, preparing the body for action, is",
+   "options": {
+    "A": "thyroxine",
+    "B": "insulin",
+    "C": "adrenaline",
+    "D": "oestrogen"
+   },
+   "answer": "C",
+   "explanation": "Adrenaline, from the adrenal medulla, raises heart rate, breathing rate and blood sugar, preparing the body for fight or flight.",
+   "objective": "Relate hormones to the physiological responses they produce."
+  },
+  {
+   "id": "BIO-094",
+   "topic": "bio-13",
+   "subtopic": "Monohybrid inheritance",
+   "difficulty": "hard",
+   "question": "A test cross is carried out to determine whether an organism showing a dominant trait is",
+   "options": {
+    "A": "young or mature",
+    "B": "homozygous or heterozygous",
+    "C": "male or female",
+    "D": "haploid or diploid"
+   },
+   "answer": "B",
+   "explanation": "The organism is crossed with a homozygous recessive individual. If any offspring show the recessive trait, the unknown parent must be heterozygous.",
+   "objective": "Explain the purpose and interpretation of a test cross."
+  },
+  {
+   "id": "BIO-095",
+   "topic": "bio-15",
+   "subtopic": "Ecological terms",
+   "difficulty": "medium",
+   "question": "The place where an organism naturally lives is called its",
+   "options": {
+    "A": "niche",
+    "B": "biome",
+    "C": "population",
+    "D": "habitat"
+   },
+   "answer": "D",
+   "explanation": "A habitat is the physical place where an organism lives. Its niche is the role it plays there, including what it eats and how it interacts with other organisms.",
+   "objective": "Distinguish between habitat and ecological niche."
+  },
+  {
+   "id": "BIO-096",
+   "topic": "bio-08",
+   "subtopic": "The kidney and nephron",
+   "difficulty": "medium",
+   "question": "Glucose is normally absent from the urine of a healthy person because it is",
+   "options": {
+    "A": "too large to pass through the nephron",
+    "B": "completely reabsorbed in the proximal convoluted tubule",
+    "C": "not filtered at the glomerulus",
+    "D": "broken down in the bladder"
+   },
+   "answer": "B",
+   "explanation": "Glucose is small enough to be filtered, but it is a useful nutrient and is entirely reabsorbed by active transport in the proximal convoluted tubule. Its presence in urine may indicate diabetes.",
+   "objective": "Explain selective reabsorption in the nephron."
+  },
+  {
+   "id": "BIO-097",
+   "topic": "bio-11",
+   "subtopic": "Reproduction in mammals",
+   "difficulty": "medium",
+   "question": "The structure through which the developing foetus obtains nutrients and oxygen from the mother is the",
+   "options": {
+    "A": "cervix",
+    "B": "uterus",
+    "C": "amnion",
+    "D": "placenta"
+   },
+   "answer": "D",
+   "explanation": "The placenta allows the exchange of nutrients, oxygen and wastes between the maternal and foetal blood without the two bloodstreams mixing.",
+   "objective": "Describe the role of the placenta in mammalian development."
+  },
+  {
+   "id": "BIO-098",
+   "topic": "bio-07",
+   "subtopic": "Anaerobic respiration",
+   "difficulty": "medium",
+   "question": "Anaerobic respiration in yeast is of industrial importance because it produces",
+   "options": {
+    "A": "ethanol and carbon dioxide",
+    "B": "lactic acid and oxygen",
+    "C": "urea and ammonia",
+    "D": "water and glucose"
+   },
+   "answer": "A",
+   "explanation": "Yeast ferments sugar to ethanol and carbon dioxide. This reaction underpins brewing, wine making and bread making.",
+   "objective": "State the products and uses of fermentation."
+  },
+  {
+   "id": "BIO-099",
+   "topic": "bio-01",
+   "subtopic": "Characteristics of living things",
+   "difficulty": "medium",
+   "question": "Irritability in living organisms refers to the ability to",
+   "options": {
+    "A": "produce offspring",
+    "B": "respond to changes in the environment",
+    "C": "release energy from food",
+    "D": "increase permanently in size"
+   },
+   "answer": "B",
+   "explanation": "Irritability, also called sensitivity, is the ability to detect and respond to stimuli such as light, heat, touch and chemicals.",
+   "objective": "Define the characteristics of living things precisely."
+  },
+  {
+   "id": "BIO-100",
+   "topic": "bio-14",
+   "subtopic": "Evidence of evolution",
+   "difficulty": "hard",
+   "question": "The best direct evidence that organisms have changed over long periods of time comes from",
+   "options": {
+    "A": "comparative embryology",
+    "B": "geographical distribution",
+    "C": "comparative anatomy",
+    "D": "the fossil record"
+   },
+   "answer": "D",
+   "explanation": "Fossils preserved in dated rock layers give a direct historical record of the organisms that lived at different times, showing how forms have changed. The other lines of evidence are indirect.",
+   "objective": "Evaluate the different lines of evidence for evolution."
+  }
+ ]
+}
